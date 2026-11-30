@@ -25,5 +25,32 @@
    "cause": true,
    "commentaire": "Le JavaScript ne m'intéresse pas, je n'en fais pas."
   }
+ },
+ {
+  "date_avis": "2026-11-30",
+  "jour": "2026-11-30",
+  "id": "p3",
+  "titre": "Quand le langage ubiquitaire n'est pas l'anglais",
+  "categories": [
+   "architecture"
+  ],
+  "tags": [
+   "ddd"
+  ],
+  "source": "2027.dddeurope.com",
+  "statut": "publie",
+  "reponses": {
+   "note": 5,
+   "plus": 5,
+   "theme": 5,
+   "utile": 5,
+   "niveau": 3,
+   "source": 5,
+   "resume": true,
+   "moment": true,
+   "suivre": true,
+   "cause": null,
+   "commentaire": "Il s'agit de DDD et de DDD pratique en plus, c'est donc toujours très intéressant pour moi ! Et ça tombe sur un sujet que je vais devoir gérer bientôt donc il se trouve que ça tombe bien. (Suivre : oui pour le speaker William Bartlett et pour DDD Europe, sans que ça prenne le dessus sur le reste.)"
+  }
  }
 ]
