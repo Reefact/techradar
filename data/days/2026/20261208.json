@@ -133,7 +133,7 @@
   {
    "section": "urgent",
    "paragraphes": [
-    "Le CFP (appel à orateurs) de [DevSum 2027](#c8) ferme ce soir à 23 h 59 : c'est la dernière occasion de proposer un talk. Côté sécurité, [HashiCorp](#s15) a confirmé dimanche soir une intrusion dans ses systèmes CI : des identifiants de signature sont peut-être exposés, aucune version publiée n'est touchée à ce stade. Épingle tes versions de Terraform."
+    "Le CFP (appel à orateurs) de [DevSum 2027](#c8) ferme ce soir à 23 h 59 : c'est la dernière occasion de proposer un talk. Côté sécurité, [HashiCorp](#s15) a confirmé lundi une intrusion dans ses systèmes CI : des identifiants de signature sont peut-être exposés, aucune version publiée n'est touchée à ce stade. Épingle tes versions de Terraform."
    ],
    "sujets": [
     "c8",
@@ -4158,7 +4158,7 @@
    ],
    "date": "2026-12-08",
    "titre": "DevSum 2027 : le CFP ferme ce soir, 8 décembre à 23 h 59",
-   "choix": "Rappel prioritaire : dernier jour du CFP, confirmé sur le site officiel et sur Sessionize (« open, 18 hours left »). Déjà publié hier à J-1, mais c'est la dernière occasion d'agir.",
+   "choix": "Rappel prioritaire : dernier jour du CFP, confirmé sur le site officiel et sur Sessionize (Sessionize affichait le CFP ouvert ce matin). Déjà publié hier à J-1, mais c'est la dernière occasion d'agir.",
    "resume": "Le CFP (appel à orateurs) de DevSum 2027 ferme aujourd'hui, 8 décembre 2026, à 23 h 59 (heure d'Europe de l'Ouest, UTC+1). Sessionize l'affichait encore ouvert ce matin, avec une dizaine d'heures restantes.\n\nTu peux déposer jusqu'à cinq propositions de 50 minutes, ou un atelier d'une journée. Les thèmes suggérés incluent l'architecture logicielle, les API, le craftsmanship, les tests, ASP.NET Core et l'IA. Les sessions sont en anglais. L'édition a lieu les 27 et 28 mai 2027 au Södra Teatern de Stockholm ; les premiers orateurs seront annoncés fin décembre.",
    "pourquoi": {
     "type": "surveiller",
