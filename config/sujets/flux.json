@@ -53,6 +53,12 @@
       "pour": "Conception et DDD par un praticien reconnu (modélisation, événements, conception à l'ère des agents) : billets de fond, rares mais denses ; candidats naturels au tag « intemporel »."
     },
     {
+      "nom": "ThinkingLabs (Thierry de Pauw)",
+      "url": "https://thinkinglabs.io/feed.xml",
+      "depuis": "2026-12-09",
+      "pour": "Livraison continue, intégration continue, trunk-based development, programmation en binôme et critique des revues de code par Pull Request, par Thierry de Pauw : articles de fond, assez rares, en anglais ; candidats naturels au tag « intemporel »."
+    },
+    {
       "nom": "Thomas Pierrain (Medium)",
       "url": "https://medium.com/feed/@tpierrain",
       "pour": "Conception et DDD appliqués au développement avec des agents de code (usine agentique, harnais, retours d'expérience chiffrés), environ un article par semaine, en anglais et parfois en français. Le flux contient le texte complet : lis-le là, car les pages medium.com bloquent la lecture automatique. Un article réservé aux membres (texte tronqué) n'est pas publiable."
