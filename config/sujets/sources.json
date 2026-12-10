@@ -29,6 +29,7 @@
         "description": "Éditeurs (sur leurs propres produits) et organismes officiels",
         "domaines": [
           "cert.ssi.gouv.fr",
+          "cert.cyber.gouv.fr",
           "cyber.gouv.fr",
           "cybermalveillance.gouv.fr",
           "cnil.fr",
