@@ -48,6 +48,18 @@
       "pour": "Failles corrigées par Microsoft. Flux très large (Windows, Office…) : ne regarder que .NET, ASP.NET Core, Visual Studio, VS Code, NuGet et Azure DevOps ; ignorer le reste sans le consigner comme sujet."
     },
     {
+      "nom": "CERT-FR : alertes",
+      "url": "https://cert.cyber.gouv.fr/alerte/feed/",
+      "depuis": "2026-12-10",
+      "pour": "Alertes du CERT-FR (failles critiques ou exploitées activement, souvent avec une mise à jour datée). Le flux contient aussi tout l'historique depuis 2015 : ne regarder que les entrées récentes (publiées ou mises à jour depuis la dernière exécution). Une alerte qui touche .NET, Windows, ASP.NET, IIS, ton outillage ou tes projets est un sujet (tag « alerte ») ; les autres se comptent au journal. Une alerte déjà couverte par un sujet publié (par exemple NemesIIS) ne se republie pas : ajouter le CERT-FR comme source si utile."
+    },
+    {
+      "nom": "CERT-FR : avis (filtré)",
+      "url": "https://cert.cyber.gouv.fr/avis/feed/",
+      "depuis": "2026-12-10",
+      "pour": "Avis du CERT-FR : très nombreux (plusieurs dizaines par semaine, un par éditeur et par jour). Ne retenir QUE ceux qui touchent .NET, ASP.NET, Windows, Windows Server, IIS, Visual Studio, VS Code, Azure DevOps, NuGet ou un outil de ta pile (voir config/sujets/outils.json et projets.json). Ignorer tout le reste sans le consigner comme sujet ; au journal, une seule ligne de compte (« n avis examinés, m retenus »)."
+    },
+    {
       "nom": "Blog de Mathias Verraes",
       "url": "https://verraes.net/feed.atom",
       "pour": "Conception et DDD par un praticien reconnu (modélisation, événements, conception à l'ère des agents) : billets de fond, rares mais denses ; candidats naturels au tag « intemporel »."
