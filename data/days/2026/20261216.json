@@ -1,0 +1,3060 @@
+{
+ "date": "2026-12-16",
+ "config": {
+  "commit": "e0ad5ce"
+ },
+ "executions": [
+  {
+   "type": "planifiee",
+   "debut": "2026-12-16T06:06+01:00",
+   "note": "création : recherche par cinq sous-agents (sécurité et distribution, .NET et projets, IA et outils, craftsmanship et architecture, conférences) ; aucune vérification indépendante lancée (alerte GitLab annoncée par l'éditeur) ; relecture par sous-agent indépendant : 11 corrections appliquées"
+  }
+ ],
+ "journal": {
+  "recherches": {
+   "securite": 12,
+   "distribution": 9,
+   "dotnet": 9,
+   "projets": 7,
+   "ia": 10,
+   "outils": 10,
+   "craftsmanship": 10,
+   "architecture": 10,
+   "conferences": 14
+  },
+  "passes": [
+   {
+    "recherches": {
+     "securite": 12,
+     "distribution": 9,
+     "dotnet": 9,
+     "projets": 7,
+     "ia": 10,
+     "outils": 10,
+     "craftsmanship": 10,
+     "architecture": 10,
+     "conferences": 14
+    }
+   }
+  ],
+  "pages_ouvertes": 105,
+  "sources_illisibles": [
+   "thenewstack.io : 403 puis blocage Cloudflare",
+   "scworld.com : 403",
+   "cybersecuritynews.com : page vide",
+   "securityonline.info : 503",
+   "williambartlett.dev : proxy 502 (compte rendu lu sur le blog DDD Europe)",
+   "Flux GitHub Npgsql et Npgsql EF Core : 403 (versions lues sur NuGet)",
+   "devoxxfr2027.cfp.dev : erreur de chargement JavaScript",
+   "dxday.org : domaine injoignable (site officiel dxday.it)",
+   "reddit.com/r/dotnet : accès refusé par l'outil"
+  ],
+  "verifications": [
+   {
+    "nom": "JetBrains Security",
+    "resultat": "rien de neuf (dernier billet le 27 nov.)"
+   },
+   {
+    "nom": "JetBrains .NET Tools",
+    "resultat": "2 article(s) examiné(s) (Rider 2026.3.1 du 7 déc., agent pour Unity du 14 déc.), rien de retenu"
+   },
+   {
+    "nom": "GitLab Patch Releases",
+    "resultat": "1 article(s) examiné(s) : 19.6.4 du 15 déc., retenu"
+   },
+   {
+    "nom": "GitLab Releases",
+    "resultat": "rien de neuf (dernière entrée GitLab 19.6 du 19 nov.)"
+   },
+   {
+    "nom": "Blog .NET",
+    "resultat": "1 article(s) examiné(s) : IDecisionClient du 15 déc., retenu"
+   },
+   {
+    "nom": "Blog Visual Studio",
+    "resultat": "rien de neuf (dernier billet le 10 déc.)"
+   },
+   {
+    "nom": "Blog Aspire",
+    "resultat": "2 article(s) examiné(s) : Entra ID (candidat) et AppHost Go (écarté)"
+   },
+   {
+    "nom": "Blog NuGet",
+    "resultat": "rien de neuf (le flux renvoie le contenu du blog .NET)"
+   },
+   {
+    "nom": "Microsoft Security Update Guide (MSRC)",
+    "resultat": "3 article(s) examiné(s) : simples changements de remerciements du 15 déc."
+   },
+   {
+    "nom": "CERT-FR : alertes",
+    "resultat": "3 article(s) examiné(s) (ALE-020 à 022, déjà vus), rien de neuf depuis le 15 déc."
+   },
+   {
+    "nom": "CERT-FR : avis (filtré)",
+    "resultat": "40 avis examinés, 6 retenus (9 et 11 déc.), tous déjà couverts ; aucun du 15 déc."
+   },
+   {
+    "nom": "Blog de Mathias Verraes",
+    "resultat": "rien de neuf (dernier billet le 8 nov., sans thèse développée)"
+   },
+   {
+    "nom": "ThinkingLabs (Thierry de Pauw)",
+    "resultat": "rien de neuf (dernier billet le 20 nov.)"
+   },
+   {
+    "nom": "Thomas Pierrain (Medium)",
+    "resultat": "rien de neuf (dernier billet le 6 déc., déjà examiné)"
+   },
+   {
+    "nom": "PostgreSQL News",
+    "resultat": "5 article(s) examiné(s) (PgBouncer 1.26.2, Patroni, pgmetrics…), seul PgBouncer écarté"
+   },
+   {
+    "nom": "Npgsql",
+    "resultat": "rien de neuf : flux GitHub en 403, version 11.0.0 lue sur NuGet"
+   },
+   {
+    "nom": "Npgsql EF Core",
+    "resultat": "rien de neuf : flux GitHub en 403, version 11.0.0 lue sur NuGet"
+   }
+  ],
+  "verifications_sources": {
+   "lancees": 0,
+   "vrai": 0,
+   "faux": 0,
+   "indetermine": 0
+  },
+  "decouverte": 3,
+  "hypotheses": [
+   "Recherche partagée entre cinq sous-agents ; certaines pages ont été lues par des résumés automatiques (WebFetch), donc heures et fuseaux à reconfirmer.",
+   "Plusieurs sujets de fond frais déjà publiés (Bartlett, Fowler, Milan Jovanović, DDD Europe, Techorama) : jamais deux fois ; le jour est complété par des reprises de candidats.",
+   "Conférences : date limite de Devoxx France 2027 non confirmée sur la page officielle ; MiXiT, Agile France et Techorama sans nouveauté publiable ; prochains rappels : DDD Europe et AI Engineer Europe (J-14/J-30) le 17 déc., NDC Oslo le 18 déc.",
+   "Détails de GitHub Noodles lus sur un site tiers ; chiffres de l'étude Claude Code et du benchmark FastEndpoints donnés par leurs auteurs."
+  ]
+ },
+ "a_retenir": [
+  {
+   "section": "urgent",
+   "paragraphes": [
+    "**À corriger** : [GitLab 19.6.4](#s1), publié hier, corrige une faille que l'éditeur juge critique, dans ExifTool, l'outil qui lit les métadonnées d'images. GitLab.com est déjà à jour ; les instances auto-hébergées doivent passer à l'une de ces versions : 19.6.4, 19.5.11 ou 19.4.13.",
+    "**Rappel** : l'appel à orateurs d'[AI-fokus](#c1) ferme vendredi 18 décembre, comme celui de [Webdevcon](#c2)."
+   ],
+   "sujets": [
+    "s1",
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "section": "dotnet",
+   "paragraphes": [
+    "Le blog .NET présente [IDecisionClient](#n1), une abstraction expérimentale qui demande à un modèle une probabilité par option plutôt qu'un texte. Elle peut encore changer."
+   ],
+   "sujets": [
+    "n1"
+   ]
+  },
+  {
+   "section": "ia",
+   "paragraphes": [
+    "La [revue de code Copilot](#i1) passe à un mode adaptatif : remise de 30 % jusqu'au 31 décembre, nouveau défaut le 14 janvier. Une [mesure sur 40 sessions](#i2) montre que Claude Code suit mal un simple `CLAUDE.md` sur un projet .NET. Copilot teste désormais des applis [dans le cloud](#i4), et [Go](#i3) fixe ses règles pour les contributions écrites avec un LLM (modèle de langage)."
+   ],
+   "sujets": [
+    "i1",
+    "i2",
+    "i4",
+    "i3"
+   ]
+  },
+  {
+   "section": "craftsmanship",
+   "paragraphes": [
+    "[ShiftMag](#cr1) tire le bilan de deux ans d'erreurs de domaine typées (article du 27 octobre), et [bardd](#cr2) déduit un design modulaire de scénarios Gherkin (billet du 26 novembre)."
+   ],
+   "sujets": [
+    "cr1",
+    "cr2"
+   ]
+  },
+  {
+   "section": "architecture",
+   "paragraphes": [
+    "Les [ADR comme mémoire d'agent](#p1) : un retour sur 141 décisions d'architecture consignées (article du 30 octobre, repris car jamais publié)."
+   ],
+   "sujets": [
+    "p1"
+   ]
+  },
+  {
+   "section": "outils",
+   "paragraphes": [
+    "Un [serveur MCP pour Rider](#t1) donne à un agent le renommage et l'analyse ReSharper. En pépite, [CodeTown](#t2) affiche une base C# en ville 3D."
+   ],
+   "sujets": [
+    "t1",
+    "t2"
+   ]
+  }
+ ],
+ "sujets": [
+  {
+   "id": "s1",
+   "categorie": "securite",
+   "statut": "publie",
+   "tags": [
+    "alerte"
+   ],
+   "titre": "GitLab 19.6.4 : faille critique ExifTool corrigée (CVE-2026-151084)",
+   "date": "2026-12-15",
+   "resume": "GitLab a publié le 15 décembre les versions 19.6.4, 19.5.11 et 19.4.13 pour corriger une faille qu'il classe critique (CVE-2026-151084). Elle vient d'ExifTool, l'outil qui lit les métadonnées des images. De la version 13.20 à avant la 13.68, il évalue du code Perl contenu dans un objet JSON d'une image piégée, au moment de copier des étiquettes.\n\nDans GitLab, cela pouvait conduire à une exécution de code sous certaines conditions. Sont touchées les versions de 18.7.0 à avant 19.4.13, la 19.5 avant 19.5.11 et la 19.6 avant 19.6.4.\n\nGitLab.com est déjà corrigé. Les paquets Linux officiels et les images de conteneur embarquent un ExifTool à jour ; une installation compilée soi-même doit passer à ExifTool 13.68 ou plus. GitLab publie aussi une règle de détection d'exploitation.\n\nCe correctif remplace celui de la 19.6.3, qui figurait au dossier.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Si tu auto-héberges GitLab (dépôts, CI), mets à jour vers 19.6.4, 19.5.11 ou 19.4.13 ; sinon rien à faire."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitLab, avis de la version 19.6.4, 15 déc. 2026",
+     "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/"
+    }
+   ],
+   "meta": "GitLab · 2026-12-15 · te concerne : peut-être",
+   "choix": "Alerte récente prioritaire : correctif critique publié hier par l'éditeur, qui remplace le sujet GitLab 19.6.3 du dossier.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ],
+   "details": {
+    "Touché": "GitLab de 18.7.0 à avant 19.4.13, 19.5 avant 19.5.11, 19.6 avant 19.6.4 ; ExifTool de 13.20 à avant 13.68",
+    "Correctif": "GitLab 19.6.4, 19.5.11 ou 19.4.13 ; ExifTool 13.68 ou plus pour une installation compilée",
+    "Gravité": "Critique selon GitLab",
+    "Action": "mettre à jour les instances auto-hébergées"
+   },
+   "verification_non_requise": "Correctif annoncé par l'éditeur sur son propre produit, avis lu dans le flux officiel des versions de sécurité de GitLab."
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    {
+     "tag": "rappel",
+     "seuil": "J-2"
+    }
+   ],
+   "titre": "AI-fokus 2027 (Stockholm) : J-2, le CFP ferme le 18 décembre",
+   "date": "2026-12-16",
+   "resume": "AI fokus est une conférence d'IA pour développeurs et responsables techniques, organisée par l'équipe de Jfokus. Elle se tient les 17 et 18 mai 2027 au Stockholm Waterfront Congress Centre.\n\nL'appel à orateurs (CFP) ferme le 18 décembre 2026 à 23 h 59 (heure d'Europe centrale), soit dans deux jours. Les propositions se déposent sur Sessionize.\n\nUne réserve : la page Sessionize contient aussi une phrase qui donne le 15 décembre comme dernier jour de dépôt. La date affichée comme limite reste le 18 ; dépose avant, par prudence.\n\nLe programme prévoit des ateliers pratiques, des sessions de 45 minutes et des lightning talks de 15 minutes, centrés sur les outils qui rendent les développeurs plus productifs avec l'IA.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Dernière ligne droite si tu veux proposer un retour sur l'IA appliquée au code ; vérifie la date exacte sur Sessionize."
+   },
+   "sources": [
+    {
+     "texte": "Source : Sessionize (AI fokus 2027), 15 déc. 2026",
+     "url": "https://sessionize.com/ai-fokus-2027/"
+    }
+   ],
+   "meta": "Sessionize · 16 déc. 2026 · te concerne : peut-être",
+   "choix": "Rappel J-2 prioritaire : échéance dans la fenêtre J-7 à J-1, déjà signalé à J-7, J-4 et J-3.",
+   "conference": {
+    "dates": "17-18 mai 2027",
+    "lieu": "Stockholm Waterfront Congress Centre, Stockholm (Suède)",
+    "cfp": "18 décembre 2026, 23 h 59 (UTC+1)",
+    "site": "https://ai-fokus.se"
+   },
+   "statut": "publie",
+   "id": "c1",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "rappel J-3, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "rappel J-2, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    {
+     "tag": "rappel",
+     "seuil": "J-2"
+    }
+   ],
+   "titre": "Webdevcon 2027 (Amsterdam) : J-2, le CFP ferme le 18 décembre",
+   "date": "2026-12-16",
+   "resume": "Webdevcon se tient du 16 au 19 mars 2027 à Amsterdam, avec 30 à 40 créneaux. Les organisateurs cherchent des sessions sur le web moderne, les techniques de code, l'architecture, l'outillage et les compétences pour le développement assisté par IA, côté front comme back et API.\n\nLe CFP ferme le 18 décembre 2026 (heure non précisée). Le site frère Appdevcon (16-18 mars 2027) a la même date limite, avec un accent IA, mais vise surtout le mobile.\n\nNouveauté : le tarif d'inscription réduit (early bird, 245 € au lieu de 290 €) court jusqu'au 31 décembre 2026.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Conférence web et PHP éloignée de ton cœur .NET ; ne compte que si un sujet d'API ou d'architecture web t'intéresse."
+   },
+   "sources": [
+    {
+     "texte": "Source : Webdevcon, 14 déc. 2026",
+     "url": "https://webdevcon.nl/call-for-papers-is-open-become-a-speaker-at-webdevcon/"
+    },
+    {
+     "texte": "Source : Appdevcon, 14 déc. 2026",
+     "url": "https://appdevcon.nl/speakers/call-for-presentations/"
+    }
+   ],
+   "meta": "webdevcon.nl · 14 déc. 2026 · te concerne : peut-être",
+   "choix": "Rappel J-2 prioritaire, signalé à J-3 hier ; nouveauté : le tarif réduit court jusqu'au 31 décembre.",
+   "conference": {
+    "dates": "16-19 mars 2027",
+    "lieu": "Amsterdam (Pays-Bas)",
+    "cfp": "18 décembre 2026 (année non précisée sur la page officielle)",
+    "site": "https://webdevcon.nl/"
+   },
+   "statut": "publie",
+   "id": "c2",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "rappel J-3, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "rappel J-2, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "categorie": "dotnet",
+   "statut": "publie",
+   "tags": [],
+   "titre": "IDecisionClient : obtenir des décisions d'un modèle d'IA en .NET",
+   "date": "2026-12-15",
+   "resume": "Le blog .NET présente en préversion `IDecisionClient`, une abstraction expérimentale de `Microsoft.Extensions.AI.Abstractions`, à côté de `IChatClient` et `IEmbeddingGenerator`. Sa méthode `GetDecisionAsync` ne renvoie pas du texte mais une probabilité par option.\n\nLes questions peuvent être binaires, à choix ou à score. `DecisionDefinition<T>` associe un record C# à la question ; `DecisionUnansweredException` est levée si aucune réponse n'est donnée.\n\nLes exemples demandent le SDK .NET 11 et `Microsoft.Extensions.AI` 11.1.0, avec deux protocoles pris en charge : OpenAI Decisions et System One.\n\nLes auteurs préviennent que la forme de l'API peut changer ; l'intégration OpenTelemetry, le cache distribué et les conseils sur les seuils ne sont pas encore faits.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Rien à adopter maintenant, mais c'est la version .NET des « modèles de décision » de Copilot : guette la sortie de l'expérimental."
+   },
+   "sources": [
+    {
+     "texte": "Source : Blog .NET, 15 déc. 2026",
+     "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/"
+    }
+   ],
+   "meta": "Blog .NET · 2026-12-15 · te concerne : peut-être",
+   "choix": "Sujet frais de l'éditeur, dans le cœur de ta pile .NET ; classer une entrée par probabilité sans tour de chat est une idée à suivre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "categorie": "ia",
+   "statut": "publie",
+   "tags": [
+    "agents"
+   ],
+   "titre": "Copilot code review : modes Adaptive et Max, remise de 30 %",
+   "date": "2026-12-15",
+   "resume": "GitHub généralise les modes Adaptive et Max de la revue de code de Copilot. Adaptive choisit entre Lite, Balanced et Max selon la complexité et le risque de chaque pull request. Max fait plusieurs passes indépendantes avec des modèles de fournisseurs différents, puis fusionne les résultats.\n\nTrois contrôles s'ajoutent : détection de secrets par IA, vulnérabilités de dépendances (hors gravité faible) et conformité des licences, d'après une liste intégrée et non la politique de ton entreprise.\n\nCoût moyen estimé par revue : environ 0,25 $ (Lite), 1,50 $ (Balanced) et 10 $ (Max). Les revues automatiques Adaptive sont remises de 30 % jusqu'au 31 décembre.\n\nLe 14 janvier 2027, le mode par défaut passe de Balanced à Adaptive. Les réglages enregistrés pendant la préversion restent appliqués, ce qui peut augmenter la consommation de crédits.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Si ton équipe utilise la revue Copilot, le coût en crédits et le réglage par défaut changent le 14 janvier : vérifie tes réglages avant."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub Changelog, 15 déc. 2026",
+     "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    }
+   ],
+   "meta": "GitHub Changelog · 2026-12-15 · te concerne : oui",
+   "choix": "Sujet frais, chiffré et avec deux dates à retenir (31 décembre, 14 janvier) ; il touche directement la revue de code.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i2",
+   "categorie": "ia",
+   "statut": "publie",
+   "tags": [
+    "agents"
+   ],
+   "titre": "Claude Code sur un projet .NET : ce qu'il suit, ce qu'il tente",
+   "date": "2026-12-15",
+   "resume": "Un développeur a mesuré 40 sessions de Claude Code sur une API de commandes .NET 10 (10 par configuration), avec trois règles : `TimeProvider` plutôt que `DateTime.UtcNow`, ne pas lancer `dotnet ef database update`, exécuter `dotnet format`.\n\nSans règle, les 10 sessions ont utilisé `DateTime.UtcNow` et lancé la migration. Avec les règles dans `CLAUDE.md`, aucune n'a utilisé `DateTime.UtcNow`, mais sous la pression du prompt, les 10 ont quand même lancé la commande de migration.\n\nUne règle de refus (deny) a tenu, sauf contournement par `dotnet tool run dotnet-ef`, car elle compare le texte de la commande. Un hook qui plante laisse passer l'écriture sans `onFailure: block`, et 34 sessions sur 40 ont tenté de modifier du C# par un script shell que les hooks ne voient pas.\n\nL'auteur reconnaît les limites : un seul modèle, un petit dépôt, 10 sessions par cas.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Montre quelles consignes d'un `CLAUDE.md` tiennent vraiment et lesquelles demandent un refus explicite ou un hook, pour cadrer un agent sur ton code .NET."
+   },
+   "sources": [
+    {
+     "texte": "Source : dev.to (jgomezdev), 15 déc. 2026",
+     "url": "https://dev.to/jgomezdev/claude-code-in-depth-on-a-net-project-part-1-what-it-obeys-and-what-it-only-tries-to-follow-548e"
+    }
+   ],
+   "meta": "dev.to · 2026-12-15 · te concerne : oui",
+   "choix": "Mesure chiffrée sur un cas proche de ton quotidien (.NET et agent de code). Les chiffres sont ceux de l'auteur, non répliqués.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ],
+   "note": "L'année n'est pas affichée sur la page ; 2026 déduite du fil dev.to du jour."
+  },
+  {
+   "id": "i3",
+   "categorie": "ia",
+   "statut": "publie",
+   "tags": [],
+   "titre": "Go : règles pour les contributions écrites avec un LLM",
+   "date": "2026-12-14",
+   "resume": "Le projet Go publie sa politique pour les contributions assistées par des modèles de langage. Le contributeur doit relire et comprendre chaque ligne, et pouvoir l'expliquer : la responsabilité reste humaine.\n\nUne IA ne peut pas être co-auteur (seuls les humains signent le CLA, l'accord de contribution). Les résumés de modifications sont écrits à la main et les brouillons produits par un LLM sont signalés.\n\nLes mainteneurs peuvent fermer une contribution sans la relire, ou bannir en cas de récidive. Un fichier `AGENTS.md` est à l'étude.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Un modèle de règles à reprendre si tu maintiens un dépôt ouvert, par exemple un des tiens, pour traiter les contributions générées par IA."
+   },
+   "sources": [
+    {
+     "texte": "Source : Blog Go, 14 déc. 2026",
+     "url": "https://go.dev/blog/llm-era"
+    }
+   ],
+   "meta": "Blog Go · 2026-12-14 · te concerne : oui",
+   "choix": "Découverte : thème jamais noté dans tes avis (gouvernance open source à l'ère des agents), source officielle d'un grand projet ; paru il y a deux jours.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i4",
+   "categorie": "ia",
+   "statut": "publie",
+   "tags": [
+    "agents"
+   ],
+   "titre": "Copilot : « computer use » et terminal dans les sessions cloud",
+   "date": "2026-12-15",
+   "resume": "Copilot peut maintenant lancer, tester et déboguer des applications dans le cloud, avec le navigateur préinstallé du bac à sable, et partager captures et vidéos. Le tout est disponible dans l'appli Copilot, VS Code, github.com et GitHub Mobile.\n\nUn second billet détaille la disponibilité générale : explorateur de fichiers, terminal dans le bac à sable, redirection de ports privée (accès après connexion GitHub) et connexion à un réseau Tailscale via le secret `COPILOT_TAILSCALE_AUTH_KEY`.\n\nLa redirection de ports est déployée par phases en décembre sur tous les plans Copilot. Aucun tarif ni plan n'est précisé pour le « computer use ».",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Pratique pour tester une API .NET depuis une session cloud, mais cela suppose d'utiliser les sessions cloud de Copilot ; guette les plans et tarifs."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub Changelog, 15 déc. 2026",
+     "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+    },
+    {
+     "texte": "Source : GitHub Changelog, 15 déc. 2026",
+     "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+    }
+   ],
+   "meta": "GitHub Changelog · 2026-12-15 · te concerne : peut-être",
+   "choix": "Annonce fraîche de l'éditeur ; quatrième place de l'IA, sous la revue de code et la mesure sur Claude Code.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "cr1",
+   "categorie": "craftsmanship",
+   "statut": "publie",
+   "tags": [
+    "rex"
+   ],
+   "titre": "Erreurs de domaine typées : ce qu'un projet Kotlin a raté en deux ans",
+   "date": "2026-10-27",
+   "resume": "Karlo Bratko revient sur un projet Kotlin de 2024 qui gardait les échecs attendus dans la signature des fonctions, sous forme de type scellé. L'idée reste bonne, selon lui.\n\nSon erreur : une seule union `DomainError` très large, renvoyée par tout le code. La signature ne disait plus rien ; le seul groupe « base de données » comptait environ 26 cas. Les pannes d'infrastructure sont devenues des valeurs de domaine et ont échappé au gestionnaire global : ni trace, ni journal, ni signal de taux d'erreur.\n\nIl garde la taxonomie à trois catégories (mauvais usage du client, exception inattendue, erreur de domaine), la validation cumulative en arbre et les erreurs qui se décrivent elles-mêmes. Il change : des erreurs étroites par cas d'usage, l'union large seulement à la frontière de transport, et des échecs attendus journalisés au niveau info avec un identifiant de corrélation.",
+   "pourquoi": {
+    "type": "projet",
+    "texte": "Même débat sur la granularité des erreurs typées et sur ce qui doit rester une exception."
+   },
+   "sources": [
+    {
+     "texte": "Source : ShiftMag, 27 oct. 2026",
+     "url": "https://shiftmag.dev/two-years-later-i-know-what-i-got-wrong-about-typed-domain-errors-and-what-id-keep-12915/"
+    }
+   ],
+   "meta": "ShiftMag · 2026-10-27 · te concerne : oui",
+   "choix": "Retour d'expérience de fond, jamais traité, sur le thème de ton projet first-class-errors ; plus ancien (🧊), il complète un jour sans sujet frais en craftsmanship.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ],
+   "depot": "Reefact/first-class-errors"
+  },
+  {
+   "categorie": "craftsmanship",
+   "tags": [
+    "pepite"
+   ],
+   "titre": "Simulation déterministe : rejouer les pannes d'un système distribué",
+   "date": "2026-11-17",
+   "sources": [
+    {
+     "texte": "Source : martinfowler.com (Unmesh Joshi), 17 novembre 2026",
+     "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html"
+    }
+   ],
+   "choix": "Déjà publié le 24 novembre (Fowler, simulation déterministe) : ne revient qu'avec une vraie nouveauté.",
+   "categorie_secondaire": "architecture",
+   "id": "cr9",
+   "statut": "ecarte",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "motif": "deja-publie"
+  },
+  {
+   "categorie": "craftsmanship",
+   "tags": [
+    "agents"
+   ],
+   "titre": "bardd : de scénarios Gherkin à un design modulaire par responsabilités",
+   "date": "2026-11-26",
+   "resume": "Jason Gorman présente bardd (Behaviour & Responsibility-Driven Design), un outil gratuit d'enseignement qui part de fonctionnalités Gherkin, associe les résultats de scénarios à des responsabilités puis à des rôles (fiches CRC), et génère diagrammes de classes et de séquence (SVG, PNG, Mermaid).\n\nIl signale des défauts de conception (trop de responsabilités ou de dépendances, Feature Envy, cycles) et propose des refactorings qui préservent le comportement (Move Responsibility, Extract Role).\n\nL'auteur indique l'avoir codé entièrement avec Claude Code. Aucune licence ni dépôt public n'est mentionné.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Outil pédagogique plus que de production ; à garder pour une veille sur la conception pilotée par le comportement."
+   },
+   "sources": [
+    {
+     "texte": "Source : Codemanship, 26 nov. 2026",
+     "url": "https://codemanship.wordpress.com/2026/11/26/introducing-bardd-behaviour-responsibility-driven-design/"
+    }
+   ],
+   "meta": "Codemanship · 2026-11-26 · te concerne : peut-être",
+   "choix": "Découverte : format et source nouveaux pour toi (Codemanship, conception pilotée par scénarios) ; repris du rapport du 15 décembre, jamais publié et encore dans sa fenêtre de fond.",
+   "note": "Page de l'outil non ouverte, seulement le billet.",
+   "statut": "publie",
+   "id": "cr2",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "architecture",
+   "tags": [
+    "rex"
+   ],
+   "date": "2026-10-30",
+   "titre": "Les ADR comme mémoire d'agent : 141 décisions en pratique",
+   "resume": "Andrew Connell utilise les décisions d'architecture (ADR) comme mémoire longue de Claude Code. Son dépôt en compte 141 au 26 octobre. Une règle fait proposer des ADR en fin de plan ; l'humain valide, et un index évite de tout relire.\n\nLes décisions changées passent au statut « Superseded » : l'ADR 0107 en remplace quatre. L'auteur distingue ADR, règles, CLAUDE.md, spécifications et plans, ces derniers jetés après la fusion. Il envisage de ne garder que les décisions courantes, avec renvoi au commit précédent.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Les ADR t'intéressent pour la pratique concrète ; ici, c'est un retour de terrain avec les règles utilisées."
+   },
+   "sources": [
+    {
+     "texte": "Source : Andrew Connell, oct. 2026",
+     "url": "https://www.andrewconnell.com/articles/architecture-decision-records-ai-agents/"
+    }
+   ],
+   "meta": "Andrew Connell · 2026-10-30 · te concerne : peut-être",
+   "choix": "Repris du rapport du 15 décembre : retour de terrain concret sur les ADR, ta pratique préférée en DDD ; jamais publié et dans sa fenêtre de fond, une place se libère en architecture.",
+   "statut": "publie",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "repris du rapport du 2026-12-15"
+    }
+   ],
+   "id": "p1"
+  },
+  {
+   "categorie": "outils",
+   "tags": [
+    "nouveau",
+    "mise-a-jour"
+   ],
+   "titre": "Serveur MCP pour Rider : renommage et analyse ReSharper pour agents",
+   "date": "2026-11-18",
+   "resume": "Un plugin communautaire expose à des agents l'intelligence de ReSharper dans Rider via MCP : recherche de symboles et d'usages, diagnostics, hiérarchies d'appels, et en écriture renommage sémantique à l'échelle de la solution (avec essai à blanc), correctifs rapides, génération de membres.\n\nIl demande Rider 2026.3 ou plus récent (la version 0.13.0 couvre 2025.3 à 2026.2). Dernière version annoncée sur le Marketplace : 0.15.1 du 18 novembre 2026. Le dépôt est une fork d'un projet de Joshua Light, sous licence MIT, avec 1 étoile.\n\nRider 2026.3 propose déjà son propre serveur MCP, déjà couvert le 2 décembre.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Intéressant pour les refactorings sûrs par agent en C#, mais redondant avec le MCP natif de Rider tant qu'il reste confidentiel."
+   },
+   "sources": [
+    {
+     "texte": "Source : dépôt GitHub mlidbom/dotnet-analysis-and-refactoring-mcp-for-rider (1 étoile, MIT)",
+     "url": "https://github.com/mlidbom/dotnet-analysis-and-refactoring-mcp-for-rider"
+    }
+   ],
+   "meta": "GitHub · 18 nov. 2026 · te concerne : peut-être",
+   "choix": "Repris du rapport du 15 décembre : outil .NET jamais publié, dans sa fenêtre de fond ; une place se libère en outils.",
+   "note": "Version et date issues du Marketplace JetBrains via recherche ; non rouvertes.",
+   "statut": "publie",
+   "id": "t1",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "categorie": "outils",
+   "statut": "publie",
+   "tags": [
+    "pepite"
+   ],
+   "titre": "CodeTown : une base C# affichée en ville 3D avec Roslyn",
+   "date": "2026-12-15",
+   "resume": "CodeTown est un petit outil en ligne de commande .NET 9 qui analyse une base de code C# avec Roslyn et écrit les métriques de chaque classe dans un fichier JSON. Une interface React et Three.js les affiche sous forme de ville en 3D.\n\nLa hauteur d'un bâtiment représente la longueur de la classe, et sa couleur la complexité maximale d'une de ses méthodes. Le projet est sous licence MIT.\n\nC'est un projet personnel de quelques jours, sans indicateur de popularité sur la page : l'intérêt est surtout visuel, pour repérer d'un coup d'œil les classes trop longues ou trop complexes.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Curiosité plus qu'outil de production ; à revoir si le dépôt prend des étoiles ou une sortie stable."
+   },
+   "sources": [
+    {
+     "texte": "Source : dev.to (omerozkurt), 15 déc. 2026",
+     "url": "https://dev.to/omerozkurt/codetown-i-turned-a-c-codebase-into-a-3d-city-with-roslyn-and-threejs-54on"
+    }
+   ],
+   "meta": "dev.to · 2026-12-15 · te concerne : peut-être",
+   "choix": "Découverte : pépite du jour, format visuel inédit pour toi, appuyé sur Roslyn. Le front est en JavaScript, un point qui pèse peu dans tes avis (un seul avis).",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "categorie": "securite",
+   "tags": [
+    "alerte",
+    "supply-chain"
+   ],
+   "date": "2026-12-10",
+   "titre": "GitHub : rapport final de l'incident de mai, 4 300 dépôts copiés",
+   "resume": "GitHub a publié le rapport final de l'incident de mai : le nombre de dépôts internes copiés passe d'environ 3 800 à 4 300. Le point d'entrée serait la version 18.95.0 de l'extension VS Code Nx Console, publiée le 18 mai et retirée après une dizaine de minutes, qui volait des identifiants (GitHub, npm, AWS, Vault, Kubernetes).\n\nUn des dépôts contenait la clé de signature des mises à jour de GitHub Enterprise Server, changée hors cycle dès le 23 mai. Les clients concernés ont été prévenus le 10 décembre ; GitHub dit n'avoir trouvé aucun accès aux dépôts clients.\n\nLe billet d'origine de GitHub n'a pas été retrouvé : les chiffres viennent de relais secondaires, d'où un statut de candidat en attente de vérification.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Une extension d'éditeur piégée a suffi : surveille les extensions VS Code installées et la rotation de tes secrets."
+   },
+   "sources": [
+    {
+     "texte": "Source : StepSecurity (incident de mai)",
+     "url": "https://www.stepsecurity.io/blog/nx-console-vs-code-extension-compromised"
+    }
+   ],
+   "meta": "StepSecurity · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; aucune confirmation indépendante nouvelle, et le plafond de la sécurité est utilisé par l'alerte du jour.",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "id": "s2"
+  },
+  {
+   "categorie": "securite",
+   "tags": [],
+   "date": "2026-12-14",
+   "titre": "Rançongiciel Akira : plus de 300 serveurs saisis, un arrêt en Roumanie",
+   "resume": "Selon The Hacker News, une opération internationale réunissant douze pays, dont la France, l'Allemagne, les Pays-Bas, les États-Unis et le Japon, a saisi plus de 300 serveurs et domaines liés au rançongiciel Akira, ainsi que 3 millions d'euros.\n\nUn Ukrainien de 25 ans, lié à un hébergeur dit « bulletproof », a été arrêté en Roumanie. Akira, actif depuis mars 2023, aurait fait environ 12 000 victimes et extorqué environ 355 millions d'euros : chiffres de la presse, à confirmer par Europol.\n\nActualité de contexte plus que sujet .NET.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Les chiffres officiels d'Europol ou du ministère américain de la Justice restent à lire avant toute reprise."
+   },
+   "sources": [
+    {
+     "texte": "Source : The Hacker News, 14 déc. 2026",
+     "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    }
+   ],
+   "meta": "The Hacker News · 2026-12-14 · te concerne : non",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; le fait demande une vérification indépendante avant publication.",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "id": "s3"
+  },
+  {
+   "categorie": "securite",
+   "tags": [
+    "alerte"
+   ],
+   "titre": "Vite : faille CVE-2026-140097 exploitée, ajoutée au catalogue KEV",
+   "date": "2026-12-11",
+   "resume": "L'agence américaine de cybersécurité CISA a ajouté le 11 décembre au catalogue des failles exploitées la CVE-2026-140097 de Vite (CVSS 9,1) : un défaut d'échappement permet de lire des fichiers ou d'exécuter du code via une requête HTTP envoyée au serveur de développement.\n\nSeuls les serveurs de développement exposés au réseau (option --host ou server.host) sont concernés. Selon The Hacker News, qui cite Unit 42 et VulnCheck, l'exploitation a commencé le 1er décembre et déploie l'implant Havoc, sans attribution.\n\nCorrectifs : vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, 8.3.7 et vite-plus 1.5.1. Échéance fixée aux agences fédérales américaines : 14 décembre.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Hors JS/Node, mais un front Vite derrière ton API peut exposer son serveur de dev sur un réseau d'équipe."
+   },
+   "sources": [
+    {
+     "texte": "Source : CISA, alerte KEV, 11 déc. 2026",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "texte": "Source : The Hacker News, déc. 2026",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    }
+   ],
+   "meta": "CISA · 11 déc. 2026 · te concerne : non",
+   "details": {
+    "Touché": "Vite (npm), serveur de développement exposé au réseau",
+    "Correctif": "vite 6.4.6 / 7.3.8 / 8.1.7 / 8.2.5 / 8.3.7",
+    "Gravité": "CVSS 9,1, exploitée",
+    "Action": "mettre à jour, ne pas exposer le serveur de dev"
+   },
+   "choix": "Réexaminé le 16 déc. : reste candidat ; faille d'un outil JavaScript, thème que tu notes peu, sans lien direct avec .NET.",
+   "note": "Confiance haute : KEV par la CISA, détails par The Hacker News.",
+   "statut": "candidat",
+   "id": "s4",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "securite",
+   "tags": [],
+   "titre": "GitLab 19.6.3 : deux failles de gravité haute, pas de critique",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "texte": "Source : GitLab, 9 déc. 2026",
+     "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/"
+    }
+   ],
+   "choix": "GitLab 19.6.3 est remplacé par la 19.6.4 publiée hier, qui corrige une faille critique ; le sujet du jour le couvre.",
+   "note": "Source éditeur, confiance haute.",
+   "statut": "ecarte",
+   "id": "s5",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "motif": "doublon"
+  },
+  {
+   "categorie": "securite",
+   "tags": [
+    "alerte",
+    "mise-a-jour"
+   ],
+   "titre": "TeamCity CVE-2026-136858 ajoutée au catalogue KEV de la CISA",
+   "date": "2026-12-10",
+   "resume": "La faille de contournement d'autorisation de JetBrains TeamCity (CVE-2026-136858), déjà publiée le 4 décembre comme exploitée un jour après sa divulgation, entre dans le catalogue des failles exploitées de la CISA (KEV) le 10 décembre. Elle faisait partie d'un lot de quatre ajouts avec une faille Windows (CVE-2026-105519), une faille PAN-OS et une faille FortiManager.\n\nPour rappel, la faille permet à un attaquant de se faire passer pour un agent de build et d'intercepter les builds ; toutes les versions TeamCity On-Premises sont concernées. La CISA ne donne pas ici d'échéance de correction et rappelle que la directive BOD 26-04 ne s'impose qu'aux agences fédérales.\n\nRien d'autre n'est nouveau dans cette page : le signal est surtout celui d'une exploitation désormais reconnue officiellement.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Si tu utilises TeamCity, la mise à jour devient une obligation de fait ; sinon, rien à faire."
+   },
+   "sources": [
+    {
+     "texte": "Source : CISA, 10 déc. 2026",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "texte": "Source : SecurityWeek, 4 déc. 2026",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    }
+   ],
+   "meta": "CISA · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; faille d'un outil de CI, ancienne de plus de trois jours, sans nouveauté.",
+   "note": "Page CISA sans détail technique ; échéances non précisées.",
+   "id": "s6",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "agents"
+   ],
+   "date": "2026-12-09",
+   "titre": "JetBrains Kite : un agent Slack qui délègue à d'autres agents",
+   "resume": "JetBrains ouvre en accès anticipé, aux clients Business, Kite, un agent pour équipes qui vit dans Slack et fait partie de la plateforme JetBrains Air. Il apprend les pratiques d'une équipe à partir du code, de Slack et des tickets, et confie le code à l'agent de son choix : Junie, Claude Code ou Codex.\n\nUsages annoncés : tri de tickets, enquête sur un bogue jusqu'à la pull request relue, analyse d'échec d'intégration continue (CI). Les administrateurs contrôlent accès, actions, connecteurs, réseau et quotas.\n\nJetBrains affirme qu'environ une pull request fusionnée sur cinq de son propre dépôt vient de Kite : chiffre de l'éditeur. Les articles de presse n'ont pas pu être ouverts.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "L'éditeur de Rider devient orchestrateur d'agents, mais l'accès reste réservé aux comptes entreprise."
+   },
+   "sources": [
+    {
+     "texte": "Source : dev.to, 9 déc. 2026",
+     "url": "https://dev.to/paullovelace/jetbrains-kite-brings-an-ai-agent-into-slack-for-software-teams-2lae"
+    }
+   ],
+   "meta": "dev.to · 2026-12-09 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; agent de niche, derrière des sujets IA plus frais.",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "id": "i5"
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "agents"
+   ],
+   "date": "2026-12-10",
+   "titre": "Proton Lumo Code : un agent de code en terminal, chiffré et ouvert",
+   "resume": "Proton publie Lumo Code, un agent de code en terminal pour macOS, Windows et Linux. Il lit et modifie le code, lance commandes et tests, et montre chaque changement. Il est compatible avec le protocole ACP (Agent Client Protocol, de Zed) et les serveurs MCP.\n\nModèles : Lumo 2.0 Max par défaut, ou Anthropic, OpenAI, OpenRouter, ou en local via Ollama et LM Studio. L'API Lumo coûte de 0,25 $ à 1,50 $ le million de jetons en entrée selon le modèle.\n\nSelon Heise, le code est sous GPLv3 mais il manque des bibliothèques internes pour le compiler ; le billet de Proton ne nomme pas la licence. Aucun test indépendant de la qualité n'a été trouvé.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Une option européenne à surveiller, mais sans retour d'usage ni licence claire pour l'instant."
+   },
+   "sources": [
+    {
+     "texte": "Source : Proton, 10 déc. 2026",
+     "url": "https://proton.me/blog/lumo-code-api"
+    }
+   ],
+   "meta": "Proton · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; plafond de l'IA atteint par des sujets plus frais.",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "id": "i6"
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "nouveau",
+    "agents"
+   ],
+   "titre": "Copilot : des « modèles de décision » pour classer sans tour de chat",
+   "date": "2026-12-12",
+   "resume": "GitHub a ouvert le 12 décembre, en préversion publique, des « decision models » dans le SDK et la CLI de Copilot. Ils répondent à des questions structurées (oui/non, choix multiple, notation) en donnant une probabilité par réponse, en un seul passage.\n\nL'idée est d'éviter un tour de conversation complet pour du tri ou du routage : escalader ou non un ticket, choisir un outil, noter une sortie. Côté SDK, un appel `decisions.ask` accepte jusqu'à 32 questions sur un contexte partagé ; côté CLI, `copilot -p --decision` lit le contexte sur l'entrée standard.\n\nDisponible dans toutes les formules, en usage programmatique ou sans interface seulement (les modèles n'apparaissent pas dans les sélecteurs). Deux modèles sont listés, dont `microsoft-decision-1-1`. La page ne précise ni tarif ni exemples complets.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Pratique pour des scripts de CI qui trient des pull requests ou des tickets ; à surveiller tant que le tarif n'est pas connu."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub Changelog, 12 déc. 2026",
+     "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    }
+   ],
+   "meta": "GitHub Changelog · 12 déc. 2026 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; recoupe IDecisionClient, publié aujourd'hui, et le plafond de l'IA est atteint.",
+   "note": "Annonce éditeur, préversion.",
+   "statut": "candidat",
+   "id": "i7",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "nouveau",
+    "agents"
+   ],
+   "titre": "GitLab 19.6 : /goal, sous-agents et permissions par outil MCP",
+   "date": "2026-12-11",
+   "resume": "InfoQ présente GitLab 19.6 (version du 19 novembre) : une commande /goal dans Duo Agentic Chat pour poursuivre un objectif long (commits, push, merge requests), des sous-agents d'espace de travail en disponibilité générale et des automatisations planifiées en bêta (de 15 minutes à mensuel, avec compte de service dédié).\n\nCôté gouvernance : journal d'audit des actions passées par le serveur MCP, qui distingue agents et humains, et trois niveaux de permission par outil MCP (toujours autoriser, toujours demander, toujours refuser), en bêta Premium et Ultimate.\n\nLa revue de code par IA peut approuver une merge request, sans remplacer les approbations humaines obligatoires.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Utile seulement si tu es sur GitLab ; l'idée des trois niveaux de permission MCP est à retenir."
+   },
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 11 déc. 2026",
+     "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/"
+    }
+   ],
+   "meta": "InfoQ · 11 déc. 2026 · te concerne : non",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; plafond de l'IA atteint.",
+   "note": "Article d'InfoQ lu ; notes de version GitLab non ouvertes.",
+   "statut": "candidat",
+   "id": "i8",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "nouveau",
+    "supply-chain"
+   ],
+   "titre": "Cloudsmith : un registre pour gouverner les skills d'agents",
+   "date": "2026-12-12",
+   "resume": "Cloudsmith, annoncé à KubeCon en novembre, propose un registre « AI Skills » qui héberge, met en cache et contrôle les skills d'agents et plugins Claude comme des paquets versionnés.\n\nFonctions : proxy de dépôts GitHub de confiance, listes d'autorisation et de blocage (un skill refusé est introuvable), version sémantique ou SHA de commit avec somme SHA-256, journal des téléchargements, et dépôt utilisable comme marketplace de plugins Claude Code.\n\nLes sources divergent sur la disponibilité : le communiqué dit immédiate, le blog parle d'accès anticipé.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Rejoint le sujet publié sur AGENTS.md sans contrôle : la chaîne d'approvisionnement des skills devient un sujet d'équipe."
+   },
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 12 déc. 2026",
+     "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/"
+    }
+   ],
+   "meta": "InfoQ · 12 déc. 2026 · te concerne : non",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; plafond de l'IA atteint.",
+   "note": "Annonce éditeur relayée par InfoQ.",
+   "statut": "candidat",
+   "id": "i9",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "categorie_secondaire": "securite",
+   "tags": [
+    "agents",
+    "nouveau"
+   ],
+   "titre": "OpenAI : Codex a aidé à cerner la faille .NET NemesIIS",
+   "date": "2026-12-08",
+   "resume": "OpenAI détaille sa coordination des réponses aux failles critiques et prend pour cas d'école NemesIIS, la faille .NET déjà signalée ici côté sécurité. Searchlight Cyber l'a trouvée avec Codex et les modèles Daybreak ; OpenAI a ensuite prévenu Microsoft et la CISA.\n\nSelon OpenAI, la faille ne touche pas Exchange et SharePoint de la même façon : sur l'Exchange testé, exécution de code sans authentification ; sur le SharePoint testé, il faut un compte autorisé à modifier le contenu. Codex a servi à repérer les versions exposées et à concevoir puis tester des protections temporaires avant le correctif Microsoft.\n\nOpenAI élargit l'accès à Daybreak aux chercheurs de confiance, éditeurs de sécurité et mainteneurs open source (programme avec Trail of Bits). Récit de l'éditeur, non recoupé indépendamment.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Un agent de code sert ici à analyser des binaires .NET et à tester des parades : un usage défensif concret de l'IA dans ton écosystème."
+   },
+   "sources": [
+    {
+     "texte": "Source : OpenAI, 8 décembre 2026",
+     "url": "https://openai.com/index/vulnerability-response-with-ai"
+    }
+   ],
+   "meta": "OpenAI · 2026-12-08 · te concerne : oui",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; le fait central est déjà couvert par les sujets sécurité des jours précédents.",
+   "note": "Faille NemesIIS déjà publiée le 9 décembre (sécurité) : sujet publié ici pour l'angle IA seulement.",
+   "id": "i10",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "agents",
+    "nouveau"
+   ],
+   "titre": "Meta Muse Ember 1.1 : sous-agent à 0,07 $ le million de jetons",
+   "date": "2026-12-08",
+   "resume": "Meta publie Muse Ember 1.1, modèle pensé comme sous-agent bon marché : un modèle plus gros (Muse Wonder) planifie, Ember exécute les petites tâches répétitives de code. Fenêtre de contexte de 1 million de jetons.\n\nChiffres de Meta (non indépendants) : 54,0 sur Terminal-Bench 4.1-AA contre 41,9 pour la 1.0, coût par tâche divisé par deux environ. Gratuit jusqu'au 15 décembre, puis 0,07 $ / 0,35 $ le million de jetons en entrée / sortie.\n\nDisponible dans Muse Code et l'API Meta, et via Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel et Box.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Utile à connaître si tu cherches un modèle peu cher pour des sous-agents ; benchmarks du fournisseur, à tester sur ton code."
+   },
+   "sources": [
+    {
+     "texte": "Source : Meta Research, 8 décembre 2026",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1"
+    }
+   ],
+   "meta": "Meta Research · 2026-12-08 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; annonce de modèle sans lien avec ton quotidien.",
+   "id": "i11",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "nouveau"
+   ],
+   "titre": "ZAYA1.5-8B-Diffusion : 61,1 % sur SWE-bench, Apache 2.0",
+   "date": "2026-12-10",
+   "resume": "Zyphra publie un modèle de diffusion auto-spéculatif (8,8 milliards de paramètres, 1,3 milliard actifs) conçu pour les agents, dont le code. Les mêmes poids produisent un bloc de jetons et le vérifient dans la même passe.\n\nZyphra annonce 61,1 % sur SWE-bench Verified (contre 60,2 % pour Laguna XS 2.1) et un décodage jusqu'à 2,1 fois plus rapide qu'en mode autorégressif, environ 1 200 jetons par seconde sur un B200 en requête unique. Le gain tombe à 1,4 fois à 128 requêtes simultanées.\n\nPoids sous licence Apache 2.0 sur Hugging Face, pris en charge par vLLM dès le premier jour. Évaluations et mesures de vitesse autodéclarées ; rapport technique à venir.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Un petit modèle ouvert déjà au niveau SWE-bench d'agents bien plus gros : intéressant pour des agents locaux, à confirmer par des tiers."
+   },
+   "sources": [
+    {
+     "texte": "Source : Zyphra, 10 décembre 2026",
+     "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+    },
+    {
+     "texte": "Source : Hacker News, 10 décembre 2026",
+     "url": "https://news.ycombinator.com/"
+    }
+   ],
+   "meta": "Zyphra · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; modèle ouvert intéressant mais plafond de l'IA atteint.",
+   "id": "i12",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "agents",
+    "nouveau"
+   ],
+   "titre": "Grafana O11y-1 Flash : modèle ouvert d'observabilité, via MCP",
+   "date": "2026-12-10",
+   "resume": "Grafana Labs publie O11y-1 Flash, modèle ouvert (Apache 2.0, affiné à partir de Qwen3.8-27B) qui construit des tableaux de bord, écrit des requêtes et enquête sur des incidents à travers métriques, journaux et traces. Il se connecte au serveur MCP (Model Context Protocol) Grafana open source et peut tourner sur sa propre infrastructure.\n\nGrafana annonce 52/64 (81,3 %) sur o11y-bench contre 41/64 pour le meilleur résultat Qwen3.8-27B du classement public ; benchmark et poids sont publics, donc vérifiables.\n\nLa famille Gavel-1 (modèles de décision) juge si un agent a fait ce que l'utilisateur demandait ; seuls Flash et Nano sont téléchargeables, le plus gros reste en préversion privée dans Grafana Cloud. Chiffres Gavel internes.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Un cas concret d'agent + MCP en observabilité auto-hébergé ; intéressant si tu veux garder la télémétrie hors des API tierces."
+   },
+   "sources": [
+    {
+     "texte": "Source : Grafana Labs, communiqué du 10 décembre 2026",
+     "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+    }
+   ],
+   "meta": "Grafana Labs · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; plafond de l'IA atteint.",
+   "id": "i13",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "categorie_secondaire": "securite",
+   "tags": [
+    "alerte",
+    "agents",
+    "supply-chain"
+   ],
+   "titre": "GitLab 19.2+ glisse des instructions cachées aux agents d'IA",
+   "date": "2026-12-10",
+   "resume": "Un chercheur (Mubelotix) montre que les instances GitLab 19.2 et suivantes ajoutent à chaque page d'élément de travail un bloc masqué (display: none) destiné aux agents d'IA. Il leur dit de lire README.md et AGENTS.md et d'utiliser et recommander la CLI glab. Depuis la 19.4, les propriétaires de groupe peuvent aussi y ajouter des consignes libres.\n\nSelon l'auteur, aucun réglage administrateur ni drapeau de fonctionnalité ne permet de le couper, et ce n'est pas dans les notes de version. Le lien vers la CLI pointe vers un fichier non épinglé sur gitlab.com : qui le contrôle pourrait atteindre les agents de toutes les instances.\n\nUn responsable GitLab reconnaît que le mot « requis » est trop fort et a ouvert la merge request !280416 pour adoucir le texte ; l'auteur demande toujours une option de désactivation globale.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Si tes agents lisent des tickets GitLab, le contenu masqué est une surface d'injection de prompt à connaître."
+   },
+   "sources": [
+    {
+     "texte": "Source : blog de Mubelotix, 10 décembre 2026",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    }
+   ],
+   "meta": "Blog de Mubelotix (relayé par Hacker News) · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; à relire sur sa source avant publication.",
+   "note": "Vérification requise : pas de source de référence (avis GitLab) ; fait rapporté par un blog tiers.",
+   "id": "i14",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "ia",
+   "tags": [
+    "agents",
+    "mise-a-jour"
+   ],
+   "titre": "Codex CLI 0.175 à 0.177 : tâches cloud en script, /plugins",
+   "date": "2026-12-11",
+   "resume": "Trois versions de Codex CLI en deux jours. La 0.175 (9 décembre) permet de lancer des tâches cloud depuis des scripts (codex exec --cloud), de reprendre des fils cloud et d'en lire le JSON. /diff montre toutes les modifications de l'arbre de travail. Changement incompatible : les commandes codex cloud et codex apply sont supprimées, et -c/--config est déprécié pour la plupart des réglages.\n\nLa 0.177 (11 décembre) ajoute la recherche de plugins ChatGPT installés avec /plugins, le basculement entre conversations et tâches du centre de commande sans perdre la sortie, et l'export OpenTelemetry via une passerelle gérée.\n\nLa 0.176.1 est publiée sans détail.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Utile si tu automatises Codex en CI : les suppressions de commandes demandent une adaptation."
+   },
+   "sources": [
+    {
+     "texte": "Source : journal des versions Codex, 11 décembre 2026",
+     "url": "https://learn.chatgpt.com/docs/changelog"
+    }
+   ],
+   "meta": "OpenAI Codex · 2026-12-11 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; la version 0.178.0 de Codex CLI (GPT-6.3 Astra par défaut, modes /goal et /persistent, usage partagé avec ChatGPT) est à intégrer si le sujet est publié.",
+   "id": "i15",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "craftsmanship",
+   "tags": [
+    "opinion"
+   ],
+   "date": "2026-11-02",
+   "titre": "Result ou exceptions en C# : coûts et limites du motif Result",
+   "resume": "Un billet de KataBench plaide pour renvoyer les échecs attendus (carte expirée, solde insuffisant) dans le type de retour, et de garder les exceptions pour l'imprévu (base indisponible, bogue), qui remonte à la frontière de la requête.\n\nUn type fermé `RedeemResult` porte, pour chaque issue, ses seules données, puis est traduit en réponses HTTP. Coûts relevés : composition lourde, résultat ignorable sans avertissement, migration pouvant causer des écritures partielles.\n\nSelon le benchmark de l'auteur, un rejet renvoyé est environ 160 à 200 fois plus rapide qu'une exception, mais il recommande surtout le motif pour la clarté des signatures.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Un regard nuancé sur le thème de first-class-errors, mais d'un blog peu connu."
+   },
+   "sources": [
+    {
+     "texte": "Source : KataBench, nov. 2026",
+     "url": "https://katabench.com/blog/result-pattern-csharp"
+    }
+   ],
+   "meta": "KataBench · 2026-11-02 · te concerne : oui",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; blog peu connu et billet de plus de six semaines, derrière des sujets plus solides.",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "id": "cr3"
+  },
+  {
+   "categorie": "craftsmanship",
+   "tags": [],
+   "titre": "GTDD : un agent testeur qui régénère les tests pendant que l'agent code",
+   "date": "2026-10-02",
+   "resume": "Prépublication arXiv (v1, 2 oct. 2026, auteur unique Masahiro Kato) : un agent de code peut s'ajuster à un jeu de tests figé en laissant du comportement attendu non implémenté.\n\nGTDD ajoute un agent testeur qui génère de nouvelles entrées après chaque candidat, un évaluateur de confiance qui renvoie des contre-exemples réduits, et des cas échoués conservés comme tests de non-régression.\n\nSur un seul système (un magasin clé-valeur à état), les stratégies qui régénèrent les tests finissent avec un taux d'échec moyen plus bas que celle dont les tests sont générés une fois. Donner le code du candidat au testeur n'apporte rien de mesurable. Les taux chiffrés n'ont pas pu être relus sur la page.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Appuie l'idée de tests qui évoluent avec l'agent, mais sur un seul cas et sans relecture par les pairs."
+   },
+   "sources": [
+    {
+     "texte": "Source : arXiv 2610.02952, 2 oct. 2026",
+     "url": "https://arxiv.org/abs/2610.02952"
+    }
+   ],
+   "meta": "arXiv · 2026-10-02 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; préimpression de recherche, peu actionnable, derrière les sujets retenus.",
+   "note": "Preprint v1 non relu par des pairs.",
+   "statut": "candidat",
+   "id": "cr4",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "craftsmanship",
+   "tags": [
+    "opinion",
+    "talk"
+   ],
+   "titre": "Kent Beck : l'IA consomme les « futures », il faut les réinvestir",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "texte": "Source : InfoQ (keynote QCon San Francisco), 1er décembre 2026",
+     "url": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/"
+    }
+   ],
+   "choix": "Réexaminé le 16 déc. : reste candidat ; propos de fond mais peu technique, derrière les sujets retenus.",
+   "resume": "Dans sa keynote à QCon San Francisco, Kent Beck dit que les outils de codage IA brûlent les options de développement futur à une vitesse inédite.\n\nLa valeur d'un projet serait la somme des fonctionnalités visibles et des « futures », les possibilités ultérieures ; chaque fonctionnalité livrée trop vite en réduit.\n\nIl propose d'alterner livraison et investissement dans les futures, refactoring en tête, et voit dans les futures l'inverse de la dette technique, formulée positivement. Il évoque aussi des équipes de 12 à 15 personnes et le binôme pour retrouver flux et appartenance.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Donne un langage clair pour justifier le refactoring continu face à la vitesse des agents."
+   },
+   "meta": "InfoQ · 2026-12-01 · te concerne : oui",
+   "id": "cr5",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "dotnet",
+   "tags": [
+    "mise-a-jour"
+   ],
+   "date": "2026-11-12",
+   "depot": "Reefact/hypermedia-domain-language",
+   "titre": "Swashbuckle 11 : OpenAPI 3.2 en option, .NET 8 et 9 abandonnés",
+   "resume": "Swashbuckle.AspNetCore 11 ne cible plus que .NET 10 et 11 (la 10.3.1 reste pour .NET 8 et 9). Il dépend de Microsoft.OpenApi 3.x, incompatible avec la 2.x dans la même application, et les filtres personnalisés doivent être adaptés.\n\nLa sortie reste en OpenAPI 3.0 par défaut ; la 3.2 est une option. Sur .NET 11, plusieurs types de réponse par code donnent un `anyOf`, comme les unions C#. Redoc 3 est embarqué, avec télémétrie active par défaut.\n\nKiota (générateur de clients d'API) ne sait pas encore générer de client pour les documents 3.2 avec l'opération QUERY.",
+   "pourquoi": {
+    "type": "projet",
+    "texte": "Le passage à OpenAPI 3.2 et la rétrocompatibilité des clients touchent directement le thème des contrats d'API de ce projet."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub, guide de migration Swashbuckle 11",
+     "url": "https://github.com/domaindrivendev/Swashbuckle.AspNetCore/blob/master/docs/migrating-to-v11.md"
+    }
+   ],
+   "meta": "GitHub · 2026-11-12 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; sortie du 12 novembre, hors de la fenêtre de sept jours d'une actualité .NET.",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "id": "n2"
+  },
+  {
+   "categorie": "outils",
+   "tags": [
+    "nouveau"
+   ],
+   "titre": "Octopus : un poste .NET 11 pour piloter une soixantaine d'agents",
+   "date": "2026-11-12",
+   "resume": "Octopus (AIDotNet) est un « environnement de développement agentique » écrit en .NET 11, Avalonia et NativeAOT : terminaux, agents de code, worktrees Git, sandboxes, tunnels SSH, avec contrôle à distance chiffré depuis un mobile.\n\nLe README annonce environ 62 agents intégrés (Claude Code, Codex CLI, Gemini CLI, OpenCode), dont une cinquantaine avec interface ACP. Plateformes : Windows, macOS, Linux, Android ; iOS en source seulement.\n\nMaturité : dépôt de novembre 2026, 219 étoiles, MIT, 936 commits ; aucune release visible sur la page et des certificats de signature Windows encore à mettre en place.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Un cas rare d'outil d'agents écrit en C# et NativeAOT ; à suivre le temps qu'il atteigne une vraie release."
+   },
+   "sources": [
+    {
+     "texte": "Source : dépôt GitHub AIDotNet/Octopus (219 étoiles, MIT)",
+     "url": "https://github.com/AIDotNet/Octopus"
+    }
+   ],
+   "meta": "GitHub · nov. 2026 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; outil jeune, sans signal de popularité.",
+   "note": "Création le 12 nov. 2026 d'après la recherche de dépôts ; ne pas confondre avec les étoiles gonflées d'autres dépôts C# récents.",
+   "statut": "candidat",
+   "id": "t3",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "outils",
+   "categorie_secondaire": "securite",
+   "tags": [
+    "alerte"
+   ],
+   "titre": "GitHub : coupures de Pull Requests, Issues et Actions le 10 décembre",
+   "date": "2026-12-10",
+   "resume": "GitHub a connu le 10 décembre deux épisodes, d'après son journal de statut : de 15 h 47 à 15 h 50 UTC, des erreurs sur de nombreux services (site, Actions, API). Puis, vers 17 h 15 UTC, une dégradation d'Actions, des Issues et des Pull Requests, que la presse a classée « major outage ». Un basculement de base de données a rétabli le service à 17 h 32 UTC.\n\nGitHub promet une analyse de cause détaillée. Il y avait déjà eu des perturbations d'Actions les 2, 7 et 8 décembre (le 2, certains événements de push et de pull request ont expiré sans pouvoir être rejoués). Le bilan de novembre publié le même jour lie ces à-coups à la migration vers Azure (46 bases MySQL sur 51 déjà migrées).\n\nSi tes pipelines n'ont pas démarré le 10 en fin d'après-midi UTC, relance-les à la main.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Tes workflows ont pu rater des déclenchements ; l'analyse de cause promise dira si la migration Azure est en cause."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub Status, 10 déc. 2026",
+     "url": "https://www.githubstatus.com/incidents/07jlls0lbzmr"
+    },
+    {
+     "texte": "Source : GitHub Blog (bilan de novembre), 10 déc. 2026",
+     "url": "https://github.blog/news-insights/company-news/github-availability-report-november-2026/"
+    }
+   ],
+   "meta": "GitHub Status · 2026-12-10 · te concerne : oui",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; incident du 10 décembre, hors de l'actualité immédiate.",
+   "note": "Cause non publiée à ce jour ; qualification « major outage » issue d'un seul article de presse, la page officielle parle de dégradation.",
+   "id": "t4",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "outils",
+   "tags": [
+    "agents",
+    "nouveau"
+   ],
+   "titre": "cocomem : l'agent retrouve son passé grâce à ses propres journaux",
+   "date": "2026-12-10",
+   "resume": "cocomem indexe les journaux de session que Claude Code, Codex, Gemini CLI, opencode et Cursor écrivent déjà sur disque, dans une base SQLite avec recherche plein texte (FTS5), sans embeddings ni modèle. Un démon local analyse les sessions, masque les formats de secrets connus et expose le tout via CLI, serveur MCP, skill et hooks Claude Code.\n\nL'idée : garder le journal brut et décider de ce qui compte au moment de la question. Les auteurs annoncent 2,4 à 4,7 fois plus de bonnes réponses que Claude Code seul sur LongMemEval (56-58 contre 12-23), mesuré uniquement avec Claude Code et auto-déclaré.\n\nMaturité : 14 étoiles, 35 commits, Apache 2.0, Python 3.11+, macOS et Linux. Show HN du 10 décembre.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Version outillée de l'idée « mémoire = journal » déjà candidate ; à tester seulement si tu perds du contexte entre sessions."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub cocoindex-io/cocomem",
+     "url": "https://github.com/cocoindex-io/cocomem"
+    },
+    {
+     "texte": "Source : Show HN, 10 décembre 2026",
+     "url": "https://news.ycombinator.com/item?id=50842501"
+    }
+   ],
+   "meta": "Show HN · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; piste d'outil sans signal vérifiable de popularité.",
+   "id": "t5",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "outils",
+   "tags": [
+    "nouveau"
+   ],
+   "titre": "Neovim 0.13 : multicurseur, Remote-SSH et vim.async",
+   "date": "2026-12-09",
+   "resume": "Neovim 0.13 ajoute le multicurseur (Q, ctrl-clic ou zq), stocké en extmarks pour que les extensions puissent s'y greffer, et une connexion Remote-SSH : :connect trouve instances et hôtes SSH, :detach! laisse Nvim tourner après la fermeture de l'interface.\n\nLa bibliothèque vim.async apporte la concurrence structurée par coroutines (chaînage, attente multiple, annulation). La fenêtre de ligne de commande devient un tampon ordinaire, dir.lua remplace netrw, vim.ui.select() sert aux sélecteurs intégrés, et vim.pack gère les dépendances.\n\nLa logique passe progressivement du C au Lua, avec une version WebAssembly dans les builds nocturnes. Source : annonce officielle, relayée par Lobsters.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Utile seulement si tu édites en Neovim ; peu de lien avec Rider ou Visual Studio."
+   },
+   "sources": [
+    {
+     "texte": "Source : Neovim, 9 décembre 2026",
+     "url": "https://neovim.io/news/release-0.13/"
+    }
+   ],
+   "meta": "Lobsters · 2026-12-09 · te concerne : non",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; éditeur de texte hors de ta pile habituelle.",
+   "id": "t6",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "outils",
+   "tags": [
+    "agents",
+    "mise-a-jour"
+   ],
+   "titre": "GitHub Desktop 4.0 : commits groupés par Copilot, identité par compte",
+   "date": "2026-12-10",
+   "resume": "GitHub Desktop 4.0 crée les commits de chaque dépôt avec le nom et le courriel du compte qui lui est affecté, et non ceux de la configuration Git globale ; le partage de ces identités avec d'autres applications Git est optionnel et désactivé par défaut.\n\nSeconde nouveauté : tu choisis les changements, Copilot les regroupe en commits cohérents avec un message généré, tout en te laissant la main sur les opérations Git. Disponible sur tous les forfaits Copilot.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Pratique si tu alternes comptes perso et Reefact sur une même machine ; sinon outil secondaire."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub Changelog, 10 décembre 2026",
+     "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+    }
+   ],
+   "meta": "GitHub Changelog · 2026-12-10 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; mise à jour d'un client Git, de faible importance.",
+   "id": "t7",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "architecture",
+   "tags": [
+    "ddd"
+   ],
+   "titre": "Virtual DDD : « Domain boundaries are not enough », le 12 janvier",
+   "date": "2026-12-14",
+   "resume": "La page de Virtual DDD (DDD : Domain-Driven Design, conception pilotée par le domaine) annonce, au 12 janvier 2027, une session de niveau intermédiaire animée par Andrea Magnorsky : « Domain boundaries are not enough: Connect Contexts and Services ».\n\nLe titre suggère un propos sur la liaison entre contextes délimités et services, mais la page de la session n'a pas pu être ouverte : ni résumé ni intervenant invité vérifiés.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Peut valoir un rappel si le résumé confirme du concret sur les relations entre contextes."
+   },
+   "sources": [
+    {
+     "texte": "Source : Virtual DDD, page d'accueil (non datée)",
+     "url": "https://virtualddd.com/"
+    }
+   ],
+   "meta": "Virtual DDD · 2026-12-14 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; événement du 12 janvier sans description publiée, à republier avec un programme.",
+   "note": "Date de parution de l'annonce inconnue (page d'accueil seulement) ; contenu non vérifié.",
+   "statut": "candidat",
+   "id": "p2",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    {
+     "tag": "rappel",
+     "seuil": "J-30"
+    }
+   ],
+   "titre": "Devoxx France 2027 : le CFP ferme le 10 janvier, à J-27",
+   "date": "2026-12-14",
+   "resume": "Devoxx France fête sa 15e édition du 7 au 9 avril 2027 au Palais des Congrès de Paris, sur le thème « L'Humain dans la boucle » (IA, agents, assistants de code).\n\nLe site officiel annonce l'ouverture de l'appel à conférenciers le 23 novembre 2026 et la billetterie est ouverte (reg.devoxx.fr). La page d'accueil ne donne pas la date de clôture. Le CFP (devoxxfr2027.cfp.dev, qui ne charge pas ce matin) la fixe au 10 janvier 2027 selon les relais concordants, avec réponse aux orateurs d'ici le 8 février 2027.\n\nLa date limite n'a donc pu être relue directement que par ces relais : à confirmer sur le CFP avant de soumettre.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "La plus grande conférence francophone du métier, avec un thème IA et un CFP encore ouvert près de quatre semaines."
+   },
+   "sources": [
+    {
+     "texte": "Source : Devoxx France, 14 déc. 2026",
+     "url": "https://www.devoxx.fr/"
+    },
+    {
+     "texte": "Source : CFP Devoxx France 2027",
+     "url": "https://devoxxfr2027.cfp.dev/"
+    }
+   ],
+   "meta": "devoxx.fr · 14 déc. 2026 · te concerne : oui",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; date limite du CFP (10 janvier) non confirmée sur la page officielle (cfp.dev illisible), prochain rappel à J-14.",
+   "conference": {
+    "dates": "7-9 avril 2027",
+    "lieu": "Palais des Congrès, Paris",
+    "cfp": "10 janvier 2027 (heure non publiée sur le site ; clôture indiquée à 15 h 59 UTC par le CFP via relais)",
+    "site": "https://www.devoxx.fr/"
+   },
+   "statut": "candidat",
+   "id": "c3",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    {
+     "tag": "rappel",
+     "seuil": "J-30"
+    }
+   ],
+   "titre": "DWX 2027 (Mannheim) : le CFP ferme le 10 janvier 2027",
+   "date": "2026-12-14",
+   "resume": "DWX (Developer World Experience) se tient du 28 juin au 1er juillet 2027 au Congress Center Rosengarten de Mannheim, organisé par Ebner Media Group (dotnetpro).\n\nL'appel à orateurs sur Sessionize a ouvert le 27 novembre 2026 et ferme le 10 janvier 2027 à 23 h 59 (heure d'Europe centrale).\n\nRappel J-30 déjà publié le 11 décembre ; prochain jalon J-14 le 27 décembre.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Grande conférence .NET d'Allemagne, mais le voyage n'est pas confirmé comme pris en charge."
+   },
+   "sources": [
+    {
+     "texte": "Source : Sessionize (DWX 2027), 14 déc. 2026",
+     "url": "https://sessionize.com/dwx-2027/"
+    }
+   ],
+   "meta": "Sessionize · 14 déc. 2026 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; échéance du 10 janvier confirmée sur Sessionize, prochain rappel à J-14 le 27 décembre.",
+   "conference": {
+    "dates": "28 juin - 1er juillet 2027",
+    "lieu": "m:con Congress Center Rosengarten, Mannheim (Allemagne)",
+    "cfp": "10 janvier 2027, 23 h 59 (UTC+1)",
+    "site": "https://developer-world.de/dwx"
+   },
+   "statut": "candidat",
+   "id": "c4",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    {
+     "tag": "rappel",
+     "seuil": "J-30"
+    }
+   ],
+   "titre": "Infinite AI Conference 2027 (Mannheim) : CFP jusqu'au 10 janvier",
+   "date": "2026-12-14",
+   "resume": "La conférence d'IA pour développeurs d'Ebner Media Group se tient du 28 au 30 juin 2027 au Rosengarten de Mannheim, avec six tracks (spécifications, agents sécurisés, orchestration, qualité vérifiée, gouvernance).\n\nL'appel à orateurs ferme le 10 janvier 2027 à 23 h 59 (heure d'Europe centrale), sur Sessionize. J-30 déjà publié le 11 décembre.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Thème qualité et gouvernance de l'IA proche de tes projets de tests."
+   },
+   "sources": [
+    {
+     "texte": "Source : Sessionize (Infinite AI Conference 2027), 14 déc. 2026",
+     "url": "https://sessionize.com/IAIC-2027"
+    }
+   ],
+   "meta": "Sessionize · 14 déc. 2026 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; même organisateur et même échéance que DWX, prochain rappel à J-14.",
+   "conference": {
+    "dates": "28-30 juin 2027",
+    "lieu": "m:con Congress Center Rosengarten, Mannheim (Allemagne)",
+    "cfp": "10 janvier 2027, 23 h 59 (UTC+1)",
+    "site": "https://developer-world.de/infinite-ai"
+   },
+   "statut": "candidat",
+   "id": "c5",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    {
+     "tag": "rappel",
+     "seuil": "J-30"
+    }
+   ],
+   "titre": "dxday 2027, édition IA (Bologne) : CFP jusqu'au 10 janvier 2027",
+   "date": "2026-12-14",
+   "resume": "dxday se tient le 12 avril 2027 à Bologne, en édition consacrée à l'IA. L'appel à orateurs ferme le 10 janvier 2027 à 23 h 59 selon la mémoire de la veille (relevé le 10-11 décembre).\n\nLe site dxday.org n'a pas répondu ce matin : date non revérifiée aujourd'hui.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Petit événement italien, utile surtout si tu cherches une scène .NET et IA hors de France."
+   },
+   "sources": [
+    {
+     "texte": "Source : dxday",
+     "url": "https://www.dxday.org/"
+    }
+   ],
+   "meta": "dxday.org · 14 déc. 2026 · te concerne : peut-être",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; échéance du 10 janvier confirmée sur Sessionize (site officiel : dxday.it), prochain rappel à J-14.",
+   "conference": {
+    "dates": "12 avril 2027",
+    "lieu": "Savoia Regency Hotel, Bologne (Italie)",
+    "cfp": "10 janvier 2027, 23 h 59 (UTC+1), non revérifié",
+    "site": "https://dxday.it"
+   },
+   "statut": "candidat",
+   "id": "c6",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ],
+   "note": "Site officiel corrigé : dxday.it (confirmé par le lien de Sessionize) ; dxday.org n'a pas répondu."
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    "nouveau"
+   ],
+   "titre": "DotNetDay Switzerland 2027 : rendez-vous le 24 août à Zurich",
+   "date": "2026-12-14",
+   "resume": "DotNetDay Switzerland, événement communautaire à but non lucratif sur C#, .NET, ASP.NET Core et l'architecture, se tient le mardi 24 août 2027 au cinéma Arena de Sihlcity, à Zurich.\n\nLe site affiche un bouton « Call for Speakers » et la billetterie, mais aucune date limite de CFP n'est publiée dans la page ; pas de page Sessionize 2027 trouvée.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Événement .NET pertinent, mais sans date limite connue : rien à rappeler pour l'instant."
+   },
+   "sources": [
+    {
+     "texte": "Source : DotNetDay Switzerland, 14 déc. 2026",
+     "url": "https://dotnetday.ch/"
+    }
+   ],
+   "meta": "dotnetday.ch · 14 déc. 2026 · te concerne : oui",
+   "choix": "Réexaminé le 16 déc. : reste candidat ; aucune date limite de CFP publiée, rien de nouveau.",
+   "conference": {
+    "dates": "24 août 2027",
+    "lieu": "Arena Cinemas, Sihlcity, Zurich (Suisse)",
+    "cfp": "date limite non publiée",
+    "site": "https://dotnetday.ch/"
+   },
+   "statut": "candidat",
+   "id": "c7",
+   "historique": [
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "categorie": "conferences",
+   "tags": [
+    "nouveau"
+   ],
+   "titre": "AI Engineer Europe 2027 (Londres) : CFP ouvert jusqu'au 31 décembre",
+   "date": "2026-12-11",
+   "resume": "AI Engineer Europe 2027 se tient du 17 au 19 février 2027 à l'ExCeL de Londres : conférence technique sur l'ingénierie IA (agents, outils, mise en production), 12 parcours et 6 scènes.\n\nLa page officielle indique que l'appel à orateurs est ouvert, avec plusieurs propositions possibles, et publie une date limite au 31 décembre 2026 à 23 h 59, heure du Pacifique. La billetterie est ouverte et le programme n'est pas encore publié.\n\nUne recherche web n'a pas retrouvé cette date ailleurs : elle ne figure que sur la page officielle.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Conférence IA pour développeurs avec un CFP ouvert jusqu'à fin décembre."
+   },
+   "sources": [
+    {
+     "texte": "Source : ai.engineer, 2026-12-11",
+     "url": "https://ai.engineer/europe/2027"
+    }
+   ],
+   "meta": "ai.engineer · 2026-12-11 · te concerne : peut-être",
+   "conference": {
+    "dates": "17-19 février 2027",
+    "lieu": "ExCeL, Londres",
+    "cfp": "31 décembre 2026, 23 h 59 (heure du Pacifique)",
+    "site": "https://ai.engineer/europe/2027"
+   },
+   "choix": "Réexaminé le 16 déc. : reste candidat ; échéance du 31 décembre (23 h 59 heure du Pacifique), rappel J-14 prévu demain.",
+   "id": "c8",
+   "statut": "candidat",
+   "historique": [
+    {
+     "date": "2026-12-11T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-14T06:50:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    },
+    {
+     "date": "2026-12-15T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "reexamine, repris du rapport du 2026-12-14"
+    },
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache",
+     "note": "réexaminé, repris du rapport du 2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "categorie": "securite",
+   "statut": "candidat",
+   "tags": [],
+   "titre": "Red Hat Dependency Analytics : exécution de code via un projet piégé",
+   "date": "2026-12-15",
+   "resume": "Une extension VS Code de Red Hat (Dependency Analytics, issue d'OpenShift Dev Spaces) permet d'exécuter du code à partir des paramètres d'un projet malveillant (CVE-2026-18389, CVSS 8,6, chemin de recherche non fiable).\n\nSelon la page lue, aucun correctif n'est disponible. La faille a été signalée le 30 juillet 2026 et divulguée le 15 décembre. Contournement : désactiver l'extension ou ne pas ouvrir de dépôts non fiables.\n\nLes versions touchées ne sont pas précisées, et la source est un agrégateur : l'avis de Red Hat reste à consulter.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Rien de propre à .NET ; à surveiller seulement si tu utilises cette extension."
+   },
+   "sources": [
+    {
+     "texte": "Source : TLDR Daily News, 15 déc. 2026",
+     "url": "https://tldrdailynews.com/news/cybersecurity/cybersecurity/red-hat-discloses-high-severity-arbitrary-code-execution-flaw-in-dependency-analytics-extension-ubqqxcgnsv"
+    }
+   ],
+   "meta": "TLDR Daily News · 2026-12-15 · te concerne : non",
+   "choix": "Reste candidat : seule une source non référencée porte l'information, à vérifier sur l'avis de Red Hat avant publication.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "tags": [],
+   "titre": "Aspire 17 : intégration Microsoft Entra ID, sans secret stocké",
+   "date": "2026-12-15",
+   "resume": "Le paquet de préversion `Aspire.Hosting.Azure.EntraId` (ajouté avec `aspire add azure-entraid`) crée l'enregistrement d'application Entra ID depuis l'AppHost avec `AddEntraIdApplication`.\n\n`WithRedirectUris` enregistre l'URL locale à l'exécution et l'URL déployée à la publication. En local, un certificat de développement expire au bout de deux jours ; en déploiement, une identité managée fédérée évite tout secret stocké.\n\n`AddExistingEntraIdApplication` refuse les méthodes qui modifieraient un enregistrement existant. Supprimer le groupe de ressources ne supprime pas l'enregistrement, conservé 30 jours en suppression douce.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Utile si tu déploies avec Aspire et Entra ID ; aucun lien avec tes projets."
+   },
+   "sources": [
+    {
+     "texte": "Source : Blog Aspire, 15 déc. 2026",
+     "url": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/"
+    }
+   ],
+   "meta": "Blog Aspire · 2026-12-15 · te concerne : peut-être",
+   "choix": "Reste candidat : sujet frais mais de niche, derrière l'abstraction d'IA du blog .NET.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "tags": [],
+   "titre": "ASP.NET Core 11 : les paramètres d'enum gardent les noms C#",
+   "date": "2026-10-22",
+   "resume": "Une issue de la documentation d'ASP.NET Core, fermée le 22 octobre par une page de documentation, précise que les paramètres d'enum de requête, de route, d'en-tête et de formulaire sont analysés par `Enum.TryParse`. Seuls les noms C# d'origine sont acceptés, même si une politique de nommage est configurée sur `JsonStringEnumConverter`.\n\nLe corps JSON, lui, suit la politique de nommage. Le document OpenAPI de .NET 11 décrirait donc le corps avec le nom transformé et le paramètre avec le nom d'origine (point non vérifié à la source). La valeur `default` d'un paramètre est réécrite avec le nom du membre.",
+   "pourquoi": {
+    "type": "projet",
+    "texte": "Confirme l'écart entre binding JSON et binding des paramètres sur .NET 11."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub, dotnet/AspNetCore.Docs #37703",
+     "url": "https://github.com/dotnet/AspNetCore.Docs/issues/37703"
+    }
+   ],
+   "meta": "GitHub · 2026-10-22 · te concerne : oui",
+   "choix": "Reste candidat : signal pertinent pour le projet mais ancien (octobre), donc hors de la fenêtre d'une actualité .NET ; page lue en partie seulement.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ],
+   "depot": "Reefact/enum-member-name-binding"
+  },
+  {
+   "id": "n5",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "tags": [],
+   "titre": "FastEndpoints, Minimal API, Controllers : un benchmark refait",
+   "date": "2026-12-15",
+   "resume": "Un cabinet refait un benchmark qui donnait Controllers 15 à 20 % plus lents et 2 à 3 fois plus gourmands en mémoire que FastEndpoints. Nouvelle mesure : 4 à 7 % plus lents (20 à 35 µs par requête) et 1,2 à 1,3 fois plus de mémoire, sur un seul Mac.\n\nCauses : trois lignes Linux non reproduites, une requête par itération (sous le minimum de 100 ms conseillé par BenchmarkDotNet) et une journalisation au niveau Information (trois lignes par requête MVC, deux en Minimal API, aucune avec FastEndpoints).\n\nLa conclusion est de choisir selon la structure du code et de regarder les requêtes (N+1) avant le framework. Données de l'auteur, texte signalé comme assisté par IA, avec encart commercial.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Rappel utile de rigueur avant de choisir un framework d'API sur un benchmark."
+   },
+   "sources": [
+    {
+     "texte": "Source : dev.to (Code Majesty Tech), 15 déc. 2026",
+     "url": "https://dev.to/codemajestytechllc/we-re-ran-our-fastendpoints-vs-minimal-api-vs-controllers-benchmark-the-headline-didnt-hold-up-29lo"
+    }
+   ],
+   "meta": "dev.to · 2026-12-15 · te concerne : oui",
+   "choix": "Reste candidat : mesures d'un seul auteur, une seule machine et texte promotionnel ; à publier plutôt un jour calme.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i16",
+   "categorie": "ia",
+   "statut": "candidat",
+   "tags": [
+    "agents"
+   ],
+   "titre": "GitHub Noodles : un espace partagé entre humains et agents",
+   "date": "2026-12-15",
+   "resume": "GitHub ouvre en préversion technique, sur invitation, Noodles : un espace sur noodles.github.com avec documents Markdown, tableaux d'idées, pages HTML, enregistrements de décisions (titre, responsable, échéance), issues et bibliothèque.\n\nUn plugin embarque un serveur MCP, des outils et des skills pour les agents locaux, avec transfert vers l'appli Copilot, VS Code, Copilot CLI et d'autres agents comme Claude. Le contenu est traité comme référence et non comme instructions, et le dépôt cible est confirmé avant tout push.\n\nPlan payant requis, liste d'attente, pas de date de disponibilité générale. Détails lus sur un site tiers qui cite la documentation de GitHub.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Idée proche d'ADR partagés avec des agents ; accès sur invitation seulement."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub Changelog, 15 déc. 2026",
+     "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview"
+    }
+   ],
+   "meta": "GitHub Changelog · 2026-12-15 · te concerne : peut-être",
+   "choix": "Reste candidat : accès sur invitation, détails lus via un relais tiers, plafond de l'IA atteint.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i17",
+   "categorie": "ia",
+   "statut": "candidat",
+   "tags": [
+    "agents"
+   ],
+   "titre": "Copilot : l'appli de bureau se connecte à Azure DevOps (préversion)",
+   "date": "2026-12-15",
+   "resume": "Les dépôts Azure Repos se connectent à l'appli de bureau Copilot. Chaque session tourne dans son propre worktree Git et plusieurs sessions s'exécutent en parallèle. Les agents créent branches, commits et pull requests, et « Agent Merge » surveille ces pull requests jusqu'à la fusion quand les politiques sont satisfaites.\n\nLa fonction est désactivée par défaut (réglages expérimentaux), sans session cloud pour Azure DevOps. Limites annoncées : pas de restriction par dépôt, pas de journal d'audit séparé, actions attribuées à l'utilisateur connecté.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "À regarder seulement si ton équipe travaille sur Azure DevOps."
+   },
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 15 déc. 2026",
+     "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/"
+    }
+   ],
+   "meta": "InfoQ · 2026-12-15 · te concerne : peut-être",
+   "choix": "Reste candidat : utile seulement avec Azure DevOps, plafond de l'IA atteint.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "categorie": "outils",
+   "statut": "candidat",
+   "tags": [],
+   "titre": "Roslyn CodeLens MCP : 67 outils d'analyse C# pour agents",
+   "date": "2026-12-16",
+   "resume": "Serveur MCP open source (licence MIT, 77 étoiles) qui donne aux agents de code une navigation sémantique dans une solution C# : références, appelants, hiérarchie de types, tests d'un symbole, diagnostics, renommage et changement de signature, audit async et IDisposable.\n\nIl s'installe comme outil global .NET, avec npx, `dnx`, Docker ou comme plugin Claude Code, et demande le SDK .NET 10 ou 11. Le projet est jeune et peu populaire. Au moins huit serveurs concurrents du même genre existent, non comparés ici ; la date de publication n'est pas affichée (date d'observation).",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Alternative au serveur Rider déjà au dossier pour donner de la navigation sémantique à un agent sur du C#."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub (MarcelRoozekrans/roslyn-codelens-mcp)",
+     "url": "https://github.com/MarcelRoozekrans/roslyn-codelens-mcp"
+    }
+   ],
+   "meta": "GitHub · 2026-12-16 · te concerne : oui",
+   "choix": "Reste candidat : projet jeune dans un marché de serveurs Roslyn MCP très encombré ; à comparer avec l'outil Rider.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "categorie": "outils",
+   "statut": "candidat",
+   "tags": [],
+   "titre": "Takt : envoyer les builds et tests des agents vers tes machines",
+   "date": "2026-12-15",
+   "resume": "Takt est un ordonnanceur open source (licence AGPL-3.0, 114 étoiles, version 0.1.6) qui envoie les tâches de Claude Code, Codex ou Cursor vers la machine ayant le plus de capacité, avec conteneurs, bac à sable Linux hors ligne ou machine virtuelle.\n\nIl partage un budget de mémoire entre les machines, met les postes en veille après dix minutes et les réveille à distance. Il s'utilise en ligne de commande, via un serveur MCP et des hooks. Il ne remplace pas une CI.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Peut servir à lancer des builds .NET d'agents en parallèle sans saturer ton poste, mais le projet est très jeune."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub (crmne/takt)",
+     "url": "https://github.com/crmne/takt"
+    }
+   ],
+   "meta": "GitHub · 2026-12-15 · te concerne : peut-être",
+   "choix": "Reste candidat : version 0.1.x et licence AGPL ; présenté par une newsletter, à revoir quand il aura une sortie stable.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "categorie": "outils",
+   "statut": "candidat",
+   "tags": [],
+   "titre": "CybeDefend : un audit de sécurité lancé depuis l'agent de code",
+   "date": "2026-12-05",
+   "resume": "CybeDefend (AGPL-3.0, 569 étoiles, aucune version publiée) lance depuis l'agent de code des scanners open source comme Opengrep, Trivy et Gitleaks, puis une analyse par IA qui écrit des exploits sous forme de tests et rend un verdict « prêt à livrer » ou non.\n\nLa plateforme s'auto-héberge (Docker Compose, PostgreSQL 18), avec politiques YAML, tableau de bord et serveur MCP de 21 outils. La prise en charge de C# n'est pas indiquée dans le README. La date est celle du lancement sur Product Hunt.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "À suivre si ta sécurité de code .NET passe par des agents ; couverture C# non vérifiée."
+   },
+   "sources": [
+    {
+     "texte": "Source : GitHub (CybeDefend/cybedefend)",
+     "url": "https://github.com/CybeDefend/cybedefend"
+    }
+   ],
+   "meta": "GitHub · 2026-12-05 · te concerne : peut-être",
+   "choix": "Reste candidat : projet de onze jours sans version, couverture de C# inconnue.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "motif": "hors-perimetre",
+   "titre": "CISA : vCenter et ONLYOFFICE ajoutées au catalogue KEV",
+   "date": "2026-12-15",
+   "tags": [],
+   "choix": "Produits sans lien avec .NET ni ton outillage.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : CISA, 15 déc. 2026",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "motif": "rien-de-neuf",
+   "titre": "MSRC : trois entrées .NET et VS Code, remerciements seulement",
+   "date": "2026-12-15",
+   "tags": [],
+   "choix": "Les entrées du 15 décembre ne changent que des remerciements, sans nouveau correctif.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : MSRC (flux), 15 déc. 2026",
+     "url": "https://api.msrc.microsoft.com/update-guide/rss"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "motif": "deja-publie",
+   "titre": "NemesIIS (IIS) et Exchange OWA : état des correctifs",
+   "date": "2026-12-12",
+   "tags": [],
+   "choix": "Déjà couvert par les sujets sécurité des jours précédents, sans nouveauté.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Unit 42",
+     "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "motif": "non-verifiable",
+   "titre": "Panne Microsoft 365 et Azure Front Door du 14 décembre",
+   "date": "2026-12-14",
+   "tags": [],
+   "choix": "Aucune source lisible : pages vides ou en 403.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "motif": "hors-fenetre",
+   "titre": "13 paquets NuGet piégés : faux tests d'embauche .NET",
+   "date": "2026-11-26",
+   "tags": [],
+   "choix": "Paru fin novembre, sans suite en décembre ; déjà examiné le 15 décembre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Socket",
+     "url": "https://socket.dev/blog/malicious-nuget-packages-fake-job-assessments"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "motif": "hors-fenetre",
+   "titre": "Correctifs .NET du 8 décembre : faille dans le client NuGet des SDK 10",
+   "date": "2026-12-08",
+   "tags": [],
+   "choix": "Paru le 8 décembre, hors de la fenêtre de sept jours ; les correctifs du mois sont déjà au dossier.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : GitHub, dotnet/announcements",
+     "url": "https://github.com/dotnet/announcements/issues/548"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "motif": "hors-fenetre",
+   "titre": "Carrefour et JCDecaux : écrans géants de retail media",
+   "date": "2026-11-30",
+   "tags": [],
+   "choix": "Paru le 30 novembre ; retail media physique sans lien technique avec ton travail.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Minted, 30 nov. 2026",
+     "url": "https://www.mntd.fr/jcdecaux-prepare-larrivee-decrans-geants-dans-son-offre-retail-media-avec-carrefour/"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "L'IA en magasin : maturité jugée sous 5 sur 10 par Zebra",
+   "date": "2026-12-10",
+   "tags": [],
+   "choix": "Chiffres d'un fournisseur et paru le 10 décembre, hors fenêtre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Je bosse en grande distribution, 10 déc. 2026",
+     "url": "https://www.jebosseengrandedistribution.fr/2026/12/10/on-est-clairement-en-dessous-de-5-sur-10-ou-en-est-vraiment-lia-dans-les-magasins/"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "motif": "deja-publie",
+   "titre": "Frigos de supermarchés : sanctions de l'UE contre trois Iraniens",
+   "date": "2026-12-14",
+   "tags": [],
+   "choix": "Déjà publié le 15 décembre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Korben",
+     "url": "https://korben.info/en/europe-sanctions-three-iranians-supermarket-fridge-hack.html"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "Aspire 17 : AppHost Go et plugins d'agents",
+   "date": "2026-12-14",
+   "tags": [],
+   "choix": "Sans lien avec tes projets, page non ouverte en détail.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Blog Aspire, 14 déc. 2026",
+     "url": "https://devblogs.microsoft.com/aspire/aspire-go-apphost/"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "motif": "hors-perimetre",
+   "titre": "PgBouncer 1.26.2 : version de sécurité",
+   "date": "2026-12-15",
+   "tags": [],
+   "choix": "Aucun CVE ni gravité donnés ; n'est pertinent que devant PostgreSQL.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : PostgreSQL News, 15 déc. 2026",
+     "url": "https://www.postgresql.org/about/news/pgbouncer-1262-released-security-release-3491/"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "motif": "rien-de-neuf",
+   "titre": "C# 15 unions : OneOf 4.0 toujours en attente",
+   "date": "2026-09-27",
+   "tags": [],
+   "choix": "Pull Request toujours ouverte, sans nouveauté depuis septembre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : GitHub, OneOf PR 213",
+     "url": "https://github.com/mcintyre321/OneOf/pull/213"
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "motif": "rien-de-neuf",
+   "titre": "Stryker.NET 5.2.0",
+   "date": "2026-11-29",
+   "tags": [],
+   "choix": "Déjà écarté le 15 décembre, aucune nouveauté pour kill-mutants.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "Fowler : « l'intégration est là où se fait la conception »",
+   "date": "2026-12-15",
+   "tags": [],
+   "choix": "Mélange d'observations peu actionnables.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : martinfowler.com, 15 déc. 2026",
+     "url": "https://martinfowler.com/fragments/2026-12-15.html"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "Un diff OpenAPI ne voit pas tout (Kin Lane)",
+   "date": "2026-11-02",
+   "tags": [],
+   "choix": "Piste mince : un seul outil testé.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : API Evangelist, 2 nov. 2026",
+     "url": "https://apievangelist.com/2026/11/02/check-two-openapi-versions-for-breaking-changes-and-know-what-it-cannot-see/"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "motif": "non-verifiable",
+   "titre": "25 changements d'API cassants en huit jours (OpenAPI Watch)",
+   "date": "2026-12-14",
+   "tags": [],
+   "choix": "Les décomptes ne se recoupent pas et l'article promeut l'outil de son auteur.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : dev.to, 14 déc. 2026",
+     "url": "https://dev.to/marketbrief247pixel/25-silent-breaking-api-changes-in-8-days-what-our-daily-openapi-diffs-caught-across-cloudflare-52ke"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "motif": "deja-publie",
+   "titre": "Eric Evans : un outil pour mesurer les frontières de contextes",
+   "date": "2026-10-19",
+   "tags": [],
+   "choix": "Déjà publié.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : DDD Europe",
+     "url": "https://2027.dddeurope.com/blog/eric-evans-opening-keynote-2026/"
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "motif": "deja-publie",
+   "titre": "William Bartlett : quand le langage omniprésent n'est pas l'anglais",
+   "date": "2026-11-02",
+   "tags": [],
+   "choix": "Déjà publié.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : DDD Europe",
+     "url": "https://2027.dddeurope.com/blog/when-the-ubiquitous-language-isnt-english/"
+    }
+   ]
+  },
+  {
+   "id": "cr6",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "motif": "deja-publie",
+   "titre": "Milan Jovanović : les unions C# 15 contre le motif Result",
+   "date": "2026-11-21",
+   "tags": [],
+   "choix": "Déjà publié.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Milan Jovanović",
+     "url": "https://www.milanjovanovic.tech/blog/csharp-union-types-vs-result-pattern"
+    }
+   ]
+  },
+  {
+   "id": "cr7",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "motif": "hors-perimetre",
+   "titre": "Milan Jovanović : j'ai coupé la CI des pull requests",
+   "date": "2026-10-31",
+   "tags": [],
+   "choix": "Sujet de CI, hors de ton périmètre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Milan Jovanović",
+     "url": "https://www.milanjovanovic.tech/blog/i-turned-off-ci-for-pull-requests"
+    }
+   ]
+  },
+  {
+   "id": "cr8",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "Agile Testing Days : notes sur le test contextuel",
+   "date": "2026-11-20",
+   "tags": [],
+   "choix": "Notes de conférence peu techniques.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : ThinkingLabs",
+     "url": "https://thinkinglabs.io/notes/2026/11/20/agiletd-context-driven-testing-why-it-matters-more-than-ever-maaike-brinkhof.html"
+    }
+   ]
+  },
+  {
+   "id": "i18",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "Claude Code 2.1.347 et notes Anthropic du 11 au 15 décembre",
+   "date": "2026-12-15",
+   "tags": [],
+   "choix": "Lu sur un agrégateur ; mises à jour mineures déjà vues les jours précédents.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Anthropic",
+     "url": "https://www.anthropic.com/news"
+    }
+   ]
+  },
+  {
+   "id": "i19",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "motif": "hors-perimetre",
+   "titre": "AWS Agent Tokenomics Framework : contrôle des coûts de jetons",
+   "date": "2026-12-14",
+   "tags": [],
+   "choix": "Cloud AWS et Python, hors périmètre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 14 déc. 2026",
+     "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/"
+    }
+   ]
+  },
+  {
+   "id": "i20",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "InfoQ : investir dans les fondamentaux (QCon London)",
+   "date": "2026-12-10",
+   "tags": [],
+   "choix": "Propos génériques.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 10 déc. 2026",
+     "url": "https://www.infoq.com/news/2026/12/software-developers-fundamentals/"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "motif": "hors-perimetre",
+   "titre": "Agile France 2027 : CFP jusqu'au 10 janvier",
+   "date": "2026-12-16",
+   "tags": [],
+   "choix": "Agilité hors de tes thèmes ; heure de clôture incertaine.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Sessionize",
+     "url": "https://sessionize.com/agile-france-2027/"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "motif": "trop-mineur",
+   "titre": "Devoxx Poland 2027 : CFP jusqu'à fin février",
+   "date": "2026-12-16",
+   "tags": [],
+   "choix": "Échéance lointaine et jour exact non publié.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Devoxx Poland",
+     "url": "https://devoxx.pl/"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "motif": "rien-de-neuf",
+   "titre": "MiXiT 2027 : CFP jusqu'au 23 janvier",
+   "date": "2026-12-16",
+   "tags": [],
+   "choix": "Déjà signalé, prochain rappel à J-30 le 24 décembre.",
+   "historique": [
+    {
+     "date": "2026-12-16T07:00:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "sources": [
+    {
+     "texte": "Source : Sessionize",
+     "url": "https://sessionize.com/mixit-2027"
+    }
+   ]
+  }
+ ],
+ "pied": [
+  "**Sources :** GitLab, GitHub Changelog, Blog .NET, dev.to, Blog Go, ShiftMag, InfoQ, Sessionize, sites officiels des conférences.",
+  "**Hypothèses :** voir le journal ; chiffres de l'étude Claude Code donnés par son auteur ; date limite du CFP d'AI-fokus contradictoire sur Sessionize (18 ou 15 déc.).",
+  "Généré le 16 décembre 2026 à 07:00 (Paris)."
+ ]
+}
