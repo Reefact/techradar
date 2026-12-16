@@ -92,6 +92,24 @@
       "url": "https://github.com/npgsql/efcore.pg/releases.atom",
       "depuis": "2026-11-27",
       "pour": "Versions du fournisseur EF Core pour PostgreSQL (Npgsql.EntityFrameworkCore.PostgreSQL), à suivre avec les versions d'EF Core. Une faille corrigée est une alerte ; une version de patch sans impact se consigne seulement au journal."
+    },
+    {
+      "nom": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "depuis": "2026-12-17",
+      "pour": "Actualité sécurité : failles exploitées, attaques, chaîne d'approvisionnement des paquets. Le flux ne donne qu'un titre et un court résumé, et les pages du site refusent souvent la lecture automatique (403) : lis le même fait chez l'éditeur concerné ou une autre source avant de résumer."
+    },
+    {
+      "nom": "The New Stack",
+      "url": "https://thenewstack.io/feed/",
+      "depuis": "2026-12-17",
+      "pour": "Développement, architecture, cloud et IA pour développeurs. Beaucoup d'articles hors périmètre : ne retenir que ce qui touche ta pratique (.NET, conception, tests, agents de code). Les pages du site peuvent refuser la lecture automatique : passe alors par une autre source du même fait."
+    },
+    {
+      "nom": "CISA KEV (failles exploitées)",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "depuis": "2026-12-17",
+      "pour": "Catalogue officiel des failles activement exploitées (JSON, champ dateAdded par faille). Ne regarder que les ajouts depuis le rapport précédent qui touchent .NET, Visual Studio, NuGet, Java, les outils de développement, de CI ou d'hébergement de code : ce sont des alertes. Le reste se consigne seulement au journal."
     }
   ],
   "regles": [
