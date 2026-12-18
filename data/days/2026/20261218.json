@@ -1,0 +1,2994 @@
+{
+  "date": "2026-12-18",
+  "config": {
+    "commit": "32f7710"
+  },
+  "executions": [
+    {
+      "type": "planifiee",
+      "debut": "2026-12-18T06:06:00+01:00",
+      "note": "création : recherche par quatre sous-agents (sécurité et distribution, .NET et projets, IA et outils, craftsmanship, architecture et conférences) ; 1 vérification indépendante (Open VSX, vrai) ; relecture du français : 31 corrections appliquées par un sous-agent relecteur indépendant"
+    }
+  ],
+  "journal": {
+    "recherches": {
+      "securite": 14,
+      "distribution": 11,
+      "dotnet": 16,
+      "projets": 12,
+      "ia": 13,
+      "outils": 13,
+      "craftsmanship": 10,
+      "architecture": 12,
+      "conferences": 14
+    },
+    "passes": [
+      {
+        "recherches": {
+          "securite": 14,
+          "distribution": 11,
+          "dotnet": 16,
+          "projets": 12,
+          "ia": 13,
+          "outils": 13,
+          "craftsmanship": 10,
+          "architecture": 12,
+          "conferences": 14
+        }
+      }
+    ],
+    "pages_ouvertes": 131,
+    "sources_illisibles": [
+      "Npgsql et Npgsql EF Core (flux GitHub Atom) : 403 après curl, API GitHub non autorisée",
+      "LSA (article surveillance IA) : 403 via WebFetch",
+      "SecurityWeek (IIS2Bleed) : 403 via WebFetch",
+      "Cryptika : page d'attente anti-robot",
+      "BleepingComputer via WebFetch : 403, lu via curl",
+      "Npgsql et Npgsql EF Core releases.atom : 403 après curl (lu via NuGet : 11.0.0 et 10.0.4, 20 nov.)",
+      "GitHub (gh api, pages de releases) : accès au dépôt non activé ; lu via WebFetch ou NuGet",
+      "pulseaugur.com : 403",
+      "thenewstack.io/feed : 403 après curl avec User-Agent navigateur ; contenu repris via recherche et InfoQ",
+      "github.com/trending : 403 après curl ; remplacé par gitstock.org (agrégateur tiers) et la recherche de dépôts GitHub",
+      "reddit.com/r/dotnet : 403 après curl",
+      "hn.algolia.com API : page non JSON ; remplacé par l'API Firebase de Hacker News",
+      "TLDR Dev et Console.dev du jour : non indexés",
+      "thenewstack.io/feed : 403 puis page « Just a moment » (Cloudflare) après curl navigateur ; flux non lu",
+      "devoxxpl27.cfp.dev : « Unable to load CFP.DEV » (page vide) ; dates lues sur devoxx.pl",
+      "ai-fokus.se/hero.html : page sans date limite (formulaire seul) ; date lue sur Sessionize"
+    ],
+    "verifications": [
+      {
+        "nom": "JetBrains Security",
+        "resultat": "rien de neuf (dernier billet 27 nov.)"
+      },
+      {
+        "nom": "GitLab Patch Releases",
+        "resultat": "4 article(s) examiné(s), 19.6.4 critique du 15 déc. déjà publié"
+      },
+      {
+        "nom": "Microsoft Security Update Guide (MSRC)",
+        "resultat": "flux examiné ; entrées du 15-17 déc. sur .NET/VS Code = révisions informatives, rien de neuf"
+      },
+      {
+        "nom": "CERT-FR : alertes",
+        "resultat": "2 alerte(s) récente(s) examinée(s) : ALE-023 Cisco ASA/FTD retenue, ALE-022 Cisco ESA déjà couverte"
+      },
+      {
+        "nom": "CERT-FR : avis (filtré)",
+        "resultat": "environ 12 avis examinés, 2 retenus (Windows/Microsoft du 9 déc., déjà couverts)"
+      },
+      {
+        "nom": "BleepingComputer",
+        "resultat": "12 article(s) examiné(s) : IIS2Bleed, PHP, KB5135566 retenus ou notés ; Redis déjà publié"
+      },
+      {
+        "nom": "CISA KEV (failles exploitées)",
+        "resultat": "31 ajout(s) depuis le 10 déc. examiné(s) ; 22 du 16 déc. (Next.js, Argo CD, Tomcat, HTTP.sys, Cisco ASA) retenus"
+      },
+      {
+        "nom": "PostgreSQL News",
+        "resultat": "10 article(s) examiné(s) ; PgBouncer 1.26.2 déjà écarté, rien d'autre"
+      },
+      {
+        "nom": "Npgsql",
+        "resultat": "illisible (403), non vérifié"
+      },
+      {
+        "nom": "Npgsql EF Core",
+        "resultat": "illisible (403), non vérifié"
+      },
+      {
+        "nom": "Blog .NET",
+        "resultat": "10 article(s) examiné(s), 1 frais (synthèse IA .NET 11, 17 déc., trouvée sur la page d'accueil, absente du flux) ; les autres déjà publiés"
+      },
+      {
+        "nom": "Blog Visual Studio",
+        "resultat": "10 article(s) examiné(s), rien de frais (dernier : 10 déc.)"
+      },
+      {
+        "nom": "Blog Aspire",
+        "resultat": "10 article(s) examiné(s), rien de frais (dernier : 15 déc., Entra ID, déjà publié)"
+      },
+      {
+        "nom": "Blog NuGet",
+        "resultat": "flux redirigé vers le Blog .NET : 10 article(s) examiné(s), rien de frais"
+      },
+      {
+        "nom": "JetBrains .NET Tools",
+        "resultat": "12 article(s) examiné(s), rien de frais (dernier : 14 déc.)"
+      },
+      {
+        "nom": "GitLab Releases",
+        "resultat": "5 entrée(s) examinée(s), 1 fraîche : GitLab 19.7 du 17 déc., lue (candidat)"
+      },
+      {
+        "nom": "The New Stack",
+        "resultat": "flux 403 après curl ; titres lus via recherche (agentic-development-incident-math, ai-agents-outpacing-testing) : rien de neuf retenu"
+      },
+      {
+        "nom": "Thomas Pierrain (Medium)",
+        "resultat": "10 articles examinés, dernier le 6 déc. ; rien de neuf"
+      },
+      {
+        "nom": "GitHub Changelog (github.blog/changelog)",
+        "resultat": "10 entrées examinées, 2 retenues dans un candidat (dotfiles Copilot, Code Quality via MCP)"
+      },
+      {
+        "nom": "Anthropic (anthropic.com/news)",
+        "resultat": "liste lue, Conjectures du 17 déc. examiné (hors périmètre) ; rien d'autre de neuf pour développeurs"
+      },
+      {
+        "nom": "OpenAI (flux news)",
+        "resultat": "20 entrées examinées, Skydive du 14 déc. écarté, GPT-6.3 Astra déjà publié"
+      },
+      {
+        "nom": "Claude Code (CHANGELOG.md)",
+        "resultat": "version 2.1.352 examinée : candidat"
+      },
+      {
+        "nom": "Blog de Mathias Verraes",
+        "resultat": "rien de neuf (dernier billet 8 nov. 2026, déjà écarté)"
+      },
+      {
+        "nom": "ThinkingLabs (Thierry de Pauw)",
+        "resultat": "rien de neuf (8 entrées examinées, dernier billet 20 nov., hors périmètre ou déjà vu)"
+      }
+    ],
+    "verifications_sources": {
+      "lancees": 1,
+      "vrai": 1,
+      "faux": 0,
+      "indetermine": 0
+    },
+    "decouverte": 3,
+    "hypotheses": [
+      "Exécution planifiée un vendredi ouvré non férié à 06 h (Paris) : produite.",
+      "Rappels de CFP : seuils appliqués selon la règle (J-30, J-14, J-7 à J-1) ; AI-fokus (J-0, fermeture ce soir) n'a pas de seuil prévu : laissé en candidat ; date limite contradictoire (18 ou 15 déc.) selon les pages.",
+      "Ce n'est pas un jour calme (12 sujets publiés hors prioritaires) : seule la première passe a été menée ; les candidats des jours précédents n'ont pas été tous réexaminés un par un.",
+      "The New Stack, GitHub Trending, Reddit, flux Npgsql : illisibles (403) ; Hacker News lu via son API."
+    ]
+  },
+  "a_retenir": [
+    {
+      "section": "urgent",
+      "paragraphes": [
+        "**À traiter** : Microsoft confirme l'exploitation de [IIS2Bleed](#s1), la faille HTTP.sys corrigée le 8 décembre ; le correctif ne suffit pas, il faut aussi renouveler les clés machineKey qui ont pu fuiter. Autre alerte du jour : [Cisco ASA et FTD](#s2), une faille de gravité maximale déjà exploitée, sans contournement.",
+        "**Rappel** : l'appel à propositions (CFP) de [NDC Oslo](#c1) ferme le 17 janvier (J-30)."
+      ],
+      "sujets": [
+        "s1",
+        "s2",
+        "c1"
+      ]
+    },
+    {
+      "section": "securite",
+      "paragraphes": [
+        "Côté chaîne d'approvisionnement, [Unit 42](#s3) détaille 16 extensions Open VSX piégées qui lisaient leur cible dans un contrat Ethereum ; elles étaient déjà retirées, mais ton éditeur compatible VS Code mérite le même audit qu'un paquet."
+      ],
+      "sujets": [
+        "s3"
+      ]
+    },
+    {
+      "section": "dotnet",
+      "paragraphes": [
+        "Le Blog .NET publie hier la carte de la [pile IA de .NET 11](#n1). [FluentAssertions 8.12](#n2), sorti hier, touche ton projet unified-assertions : il ajoute des assertions Uri, mais aussi un skill d'agent copié à la compilation."
+      ],
+      "sujets": [
+        "n1",
+        "n2"
+      ]
+    },
+    {
+      "section": "ia",
+      "paragraphes": [
+        "[Mistral 5](#i1) ouvre ses poids pour des agents de code à bas prix. [GitLab 19.7](#i2) généralise la détection de secrets, et [Agent Host Protocol](#i3), publié en novembre par GitHub et Microsoft, permet de reprendre une session d'agent d'un client à l'autre."
+      ],
+      "sujets": [
+        "i1",
+        "i2",
+        "i3"
+      ]
+    },
+    {
+      "section": "craftsmanship",
+      "paragraphes": [
+        "[Rust Anything](#cr1) migre du code en rejouant son comportement enregistré."
+      ],
+      "sujets": [
+        "cr1"
+      ]
+    },
+    {
+      "section": "architecture",
+      "paragraphes": [
+        "[Vertical slices contre Clean Architecture](#p1) : 50 exécutions de Claude Code, avec des coûts très proches."
+      ],
+      "sujets": [
+        "p1"
+      ]
+    },
+    {
+      "section": "outils",
+      "paragraphes": [
+        "Trois outils pour agents : [TokenEconomizer](#t2) contre les coûts, [Ratchet](#t3) pour faire respecter CLAUDE.md, et la pépite [clove](#t4), des worktrees git prêts en une seconde."
+      ],
+      "sujets": [
+        "t2",
+        "t3",
+        "t4"
+      ]
+    },
+    {
+      "section": "distribution",
+      "paragraphes": [
+        "[Cdiscount](#d1) prévient ses clients d'une fuite de données et de mots de passe interceptés à la navigation."
+      ],
+      "sujets": [
+        "d1"
+      ]
+    }
+  ],
+  "sujets": [
+    {
+      "id": "s1",
+      "categorie": "securite",
+      "statut": "publie",
+      "tags": [
+        "alerte"
+      ],
+      "titre": "IIS2Bleed (CVE-2026-145705) : exploitation confirmée par Microsoft",
+      "date": "2026-12-17",
+      "details": {
+        "Touché": "Windows Server 2019/2022/2025, Windows 10 et 11 avec IIS (HTTP/2 ou HTTP/3 actifs)",
+        "Correctif": "Mises à jour du 8 décembre 2026 (Patch Tuesday)",
+        "Gravité": "CVSS 7.5, exploitée activement, dans le KEV de la CISA",
+        "Action": "Patcher, sinon désactiver HTTP/2 et HTTP/3 ; renouveler les machineKey ASP.NET exposées"
+      },
+      "resume": "Microsoft a mis à jour son avis. CVE-2026-145705 est une lecture hors limites dans le pilote HTTP.sys, corrigée au Patch Tuesday du 8 décembre. Son exploitation est désormais attestée au 16 décembre. La faille permet de lire la mémoire d'un serveur IIS et d'y voler les clés machineKey ASP.NET, des chaînes de connexion et des mots de passe. L'agence américaine CISA l'a ajoutée au catalogue des vulnérabilités exploitées (KEV) (échéance fédérale au 19 décembre). Le correctif ne rend pas caduques les clés déjà volées : il faut les renouveler. Contournement temporaire : désactiver HTTP/2 et HTTP/3 dans http.sys.",
+      "pourquoi": {
+        "type": "compte",
+        "texte": "Un serveur IIS/ASP.NET non patché depuis le 8 déc. peut avoir livré ses clés : patch puis rotation."
+      },
+      "meta": "BleepingComputer · 17 déc. 2026 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : BleepingComputer, 17 déc. 2026",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+        },
+        {
+          "texte": "Source : Security Affairs (ajouts KEV), 17 déc. 2026",
+          "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+      ],
+      "choix": "Déjà écarté le 11 déc. faute de source vérifiable ; désormais exploitation confirmée par Microsoft (relayée par BleepingComputer), avec tag alerte. Complète les sujets NemesIIS déjà publiés.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "categorie": "securite",
+      "statut": "publie",
+      "tags": [
+        "alerte"
+      ],
+      "titre": "Cisco ASA et FTD : faille CVSS 10 exploitée (CVE-2026-131524)",
+      "date": "2026-12-17",
+      "details": {
+        "Touché": "Cisco Secure Firewall ASA et FTD avec VPN SSL ou IKEv2 accès distant",
+        "Correctif": "ASA 9.20.4.54 / 9.22.3.50 / 9.24.10.3 ; FTD hot fixes (7.4.12-HZ-3, 7.6.10-ES-1…)",
+        "Gravité": "CVSS 10.0, exploitée activement, KEV",
+        "Action": "Mettre à jour sans délai, auditer les appareils restés exposés"
+      },
+      "resume": "Une faille dans le serveur web VPN des pare-feu Cisco ASA et FTD permet à un attaquant non authentifié d'exécuter du code en root ou de faire planter l'équipement. Cisco indique qu'elle est exploitée activement et la connaissait depuis novembre. Les appareils sont concernés si le VPN SSL ou l'accès distant IKEv2 avec services clients est activé. Aucun contournement n'existe ; des correctifs sont disponibles (ASA 9.20.4.54, 9.22.3.50, 9.24.10.3, hot fixes FTD). Le CERT-FR a publié une alerte le 17 décembre et l'agence américaine CISA l'a ajoutée au catalogue KEV des failles exploitées.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Alerte CERT-FR sur un équipement d'accès distant très répandu en entreprise."
+      },
+      "meta": "CERT-FR · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : CERT-FR, 17 déc. 2026",
+          "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
+        },
+        {
+          "texte": "Source : The Hacker News, 16 déc. 2026",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        }
+      ],
+      "choix": "Alerte CERT-FR du jour, hors pile .NET mais infrastructure d'accès fréquente côté entreprise ; deux sources dont l'officielle.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "categorie": "securite",
+      "statut": "publie",
+      "tags": [
+        "supply-chain"
+      ],
+      "titre": "16 extensions Open VSX piégées, pilotées via contrats Ethereum",
+      "date": "2026-12-15",
+      "details": {
+        "Touché": "Postes de développeurs avec des éditeurs compatibles Open VSX (Windows, macOS, Linux)",
+        "Correctif": "Extensions retirées de la place de marché avant avril 2026",
+        "Gravité": "Potentielle : exécution de code ; aucun vol confirmé",
+        "Action": "Comparer tes extensions aux indicateurs de compromission publiés par Unit 42"
+      },
+      "resume": "Unit 42 (Palo Alto Networks) décrit 16 extensions Open VSX qui imitaient des outils Solidity connus. Elles faisaient réellement office de linters, mais lisaient l'adresse de leur charge suivante dans un contrat intelligent Ethereum, donc impossible à bloquer par un simple filtre d'URL.\n\nSous Windows, un cheval de Troie .NET caché dans une image JPEG est chargé en mémoire. La persistance passe par une clé Run du Registre, un service systemd ou un LaunchAgent selon le système.\n\nLes extensions affichaient plus de 200 000 installations, un chiffre que Unit 42 juge gonflé par des robots. Elles étaient déjà retirées de la place de marché quand l'enquête a commencé, en avril 2026 : le billet est un compte rendu tardif, pas une attaque en cours. Aucun vol de secrets n'est confirmé.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Une extension d'éditeur compatible VS Code s'exécute avec tes droits : à auditer comme un paquet."
+      },
+      "meta": "Unit 42 · 15 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : Unit 42 (Palo Alto Networks), 15 déc. 2026",
+          "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+        }
+      ],
+      "choix": "Écarté le 17 déc. (non vérifiable) ; la source primaire a maintenant été lue. Source de l'éditeur de sécurité sur sa propre découverte ; tag supply-chain.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        },
+        {
+          "date": "2026-12-18T06:35:00+01:00",
+          "statut": "publie",
+          "par": "tache",
+          "note": "vérifié (vrai), repris du rapport du 2026-12-17 (écarté)"
+        }
+      ],
+      "verification": {
+        "date": "2026-12-18T06:35:00+01:00",
+        "verdict": "vrai",
+        "resume": "Le cœur est établi par la recherche primaire de Unit 42 : 16 extensions, adresse de la charge lue dans un contrat Ethereum, DLL dans un JPEG, persistance par système. Aucun recoupement indépendant (Eclipse/Open VSX) n'a été trouvé ; l'attribution des installations à des robots est une évaluation de Unit 42.",
+        "source": {
+          "nom": "Unit 42 (Palo Alto Networks)",
+          "nature": "équipe de recherche d'un éditeur de sécurité, source primaire de l'analyse ; publie ses indicateurs de compromission"
+        },
+        "affirmations": [
+          {
+            "texte": "16 extensions Open VSX malveillantes imitent des extensions Solidity et lisent l'adresse de leur charge dans un contrat Ethereum",
+            "preuves": [
+              {
+                "texte": "Unit 42, 15 déc. 2026",
+                "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+              }
+            ]
+          },
+          {
+            "texte": "Sous Windows, une DLL cachée dans un JPEG est chargée en mémoire ; persistance par OS",
+            "preuves": [
+              {
+                "texte": "Unit 42, 15 déc. 2026",
+                "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+              }
+            ]
+          },
+          {
+            "texte": "Plus de 200 000 installations affichées, jugées gonflées par Unit 42 ; extensions retirées avant avril 2026",
+            "preuves": [
+              {
+                "texte": "Unit 42, 15 déc. 2026",
+                "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+              }
+            ]
+          }
+        ],
+        "retirees": [
+          {
+            "texte": "Vol effectif d'identifiants ou de code",
+            "raison": "non confirmé, seulement une exposition possible"
+          },
+          {
+            "texte": "Confirmation du retrait par Eclipse/Open VSX",
+            "raison": "non trouvée"
+          }
+        ],
+        "ecarts": [
+          "Le retrait date d'avant avril 2026, plus de huit mois avant le billet"
+        ],
+        "recoupements": []
+      }
+    },
+    {
+      "id": "s4",
+      "categorie": "securite",
+      "statut": "candidat",
+      "tags": [],
+      "titre": "Exchange : script officiel pour renouveler les clés ASP.NET",
+      "date": "2026-12-15",
+      "details": {
+        "Touché": "Serveurs Exchange (SE surtout) dont les clés ASP.NET ont pu fuiter",
+        "Correctif": "Script Reset-ExchangeAspNetKeys.ps1",
+        "Gravité": "Mesure post-incident",
+        "Action": "Patcher puis lancer -Check, réinitialiser, vérifier"
+      },
+      "resume": "L'équipe Exchange publie la v2 de son billet et du script Reset-ExchangeAspNetKeys.ps1 (dépôt CSS-Exchange) qui remplace la machineKey et les clés Data Protection des applications web Exchange. Il se lance serveur par serveur, avec -Check avant et après, et coupe IIS temporairement. Testé sur Exchange SE RTM et CU1 ; 2016 et 2019 non bloqués mais non testés. Microsoft rappelle que la rotation ne remplace pas le correctif et qu'il faut relancer -Check après chaque mise à jour cumulative.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Mode d'emploi concret pour renouveler les clés après IIS2Bleed."
+      },
+      "meta": "Microsoft Tech Community · 15 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : Exchange Team (Microsoft Tech Community), 15 déc. 2026",
+          "url": "https://techcommunity.microsoft.com/blog/exchange/resetting-asp-net-keys-on-exchange-servers/4581608"
+        }
+      ],
+      "choix": "Utile mais spécifique à Exchange ; à fondre avec IIS2Bleed si publié.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "categorie": "securite",
+      "statut": "candidat",
+      "tags": [
+        "alerte"
+      ],
+      "titre": "Ajouts CISA KEV : Next.js, Argo CD, Tomcat parmi 22 failles",
+      "date": "2026-12-16",
+      "details": {
+        "Touché": "Next.js, Argo CD, Apache Tomcat, HTTP.sys, entre autres",
+        "Correctif": "Corrigés depuis longtemps pour la plupart (Tomcat 2023, Next.js 2025)",
+        "Gravité": "Exploitation attestée par la CISA",
+        "Action": "Vérifier les versions de Next.js, Argo CD et Tomcat"
+      },
+      "resume": "Le 16 décembre, l'agence américaine CISA a ajouté 22 failles à son catalogue des vulnérabilités exploitées (KEV), un record selon Security Affairs. On y trouve Next.js CVE-2025-29927 (contournement d'autorisation, CVSS 9.1), Argo CD CVE-2024-37152 (lecture du paramètre passwordPattern), Apache Tomcat CVE-2023-45648 et HTTP.sys CVE-2026-145705. Échéance pour les agences fédérales : 19 décembre pour 18 d'entre elles, 30 décembre pour les 4 autres.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Plusieurs briques d'outillage et d'hébergement (Tomcat, Argo CD) y figurent."
+      },
+      "meta": "Security Affairs · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : Security Affairs, 17 déc. 2026",
+          "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+        }
+      ],
+      "choix": "Données du KEV recoupées avec le flux ; liste utile mais fourre-tout.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "categorie": "securite",
+      "statut": "candidat",
+      "tags": [],
+      "titre": "Windows 11 : échec de KB5135566 (0x800f081f), réinstallation possible",
+      "date": "2026-12-17",
+      "details": {
+        "Touché": "Windows 11 24H2 et suivants",
+        "Correctif": "Réparation via Windows Update ; correctif définitif non daté",
+        "Gravité": "Panne de mise à jour de sécurité",
+        "Action": "Tenter la réparation automatique, sinon Réinstaller maintenant"
+      },
+      "resume": "Microsoft reconnaît que la mise à jour de décembre KB5135566 échoue (erreur 0x800f081f, parfois à 99 %) sur Windows 11 24H2 et suivants, surtout après une mise à jour du 28 octobre ou plus tard comme KB5127936. Une réparation automatique via Windows Update règle le cas pour certains ; sinon l'option « Réinstaller maintenant » dans Récupération conserve apps et fichiers. Aucune date pour un correctif définitif.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Peut bloquer le correctif de sécurité sur tes postes Windows 11."
+      },
+      "meta": "BleepingComputer · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : BleepingComputer, 17 déc. 2026",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+        }
+      ],
+      "choix": "Pas une faille mais un blocage de patch ; intérêt modéré.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "GitLab 19.6.4 : exiftool critique (CVE-2026-151084)",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "texte": "Source : GitLab, 15 déc. 2026",
+          "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/"
+        }
+      ],
+      "choix": "Déjà publié (s1 du 16 déc.).",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "Redis : fuite de sauvegardes clients et comptes GitHub compromis",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : BleepingComputer, 17 déc. 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+        }
+      ],
+      "choix": "Sujet Redis déjà publié, rien de nouveau lu.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "PgBouncer 1.26.2 : version de sécurité",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "texte": "Source : PostgreSQL News, 15 déc. 2026",
+          "url": "https://www.postgresql.org/about/news/pgbouncer-1262-released-security-release-3491/"
+        }
+      ],
+      "choix": "Déjà écarté le 16 déc. ; l'annonce officielle ne détaille ni CVE ni versions, le détail ne vient que de sources secondaires.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "hors-perimetre",
+      "tags": [
+        "alerte"
+      ],
+      "titre": "PHP : deux RCE critiques dans mod_php (CVE-2026-151113, -150630)",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : BleepingComputer, 17 déc. 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+        }
+      ],
+      "choix": "Lu en entier (CVSS 9.2, configurations non par défaut), mais PHP/Apache hors pile .NET.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "Booking.com : fuite chez un prestataire de vérification d'identité",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : BleepingComputer, 17 déc. 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+        }
+      ],
+      "choix": "Prestataire non nommé, page non lue (403 puis seulement recherche) ; hors périmètre.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Flux MSRC : VS Code, .NET, Azure CLI, rien de neuf",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : Microsoft Security Update Guide, 17 déc. 2026",
+          "url": "https://msrc.microsoft.com/update-guide/"
+        }
+      ],
+      "choix": "Les entrées .NET, VS Code (CVE-2026-119975) et Azure CLI vues sont des révisions informatives d'avis plus anciens.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [
+        "supply-chain"
+      ],
+      "titre": "Vague npm auto-propagée : chalk, debug, axios compromis",
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "texte": "Source : Deniz Genc, 6 déc. 2026",
+          "url": "https://deniz.in/over-416-npm-package-versions-compromised-in-latest-javascript-supply-chain-wave"
+        }
+      ],
+      "choix": "Au-delà de 7 jours, lu seulement via la recherche, non vérifié.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [
+        "supply-chain"
+      ],
+      "titre": "HashiCorp : jeton de bot volé, secrets CI dérobés",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "texte": "Source : Aikido, 5 déc. 2026",
+          "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+        }
+      ],
+      "choix": "Hors fenêtre et non ouvert à la source.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "Injection de prompt dans les agents de code : synthèse de CVE",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : Stingrai, 2026",
+          "url": "https://www.stingrai.io/blog/ai-coding-assistant-cves-2026"
+        }
+      ],
+      "choix": "Synthèses secondaires aux scores contradictoires, aucun avis éditeur lu.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "Extension Coder pour VS Code : exécution de commande (CVE-2026-69154)",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "texte": "Source : CVE Reports",
+          "url": "https://cvereports.com/reports/CVE-2026-69154"
+        }
+      ],
+      "choix": "Dates incohérentes selon les agrégateurs, pas d'avis NVD lu.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "JetBrains Security, PostgreSQL, Npgsql : rien de neuf",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : JetBrains Security (flux)",
+          "url": "https://blog.jetbrains.com/security/feed/"
+        }
+      ],
+      "choix": "Dernier billet JetBrains Security du 27 nov. ; Npgsql illisibles (403).",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "categorie": "securite",
+      "statut": "ecarte",
+      "motif": "hors-perimetre",
+      "tags": [],
+      "titre": "Ardian : cyberattaque revendiquée par WhiteArmor (581 Go)",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : France Épargne",
+          "url": "https://www.france-epargne.fr/news/cyberattaque-chez-ardian-whitearmor-reclame-10-millions-de-dollars-pour-581-go-de-donnees"
+        }
+      ],
+      "choix": "Finance, hors périmètre ; non ouvert.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d1",
+      "categorie": "distribution",
+      "statut": "publie",
+      "tags": [],
+      "titre": "Cdiscount : données et mots de passe de clients interceptés",
+      "date": "2026-12-16",
+      "details": {
+        "Touché": "Une partie des clients Cdiscount (nombre non publié)",
+        "Correctif": "Mots de passe réinitialisés par l'enseigne",
+        "Gravité": "Données d'identité et mots de passe ; pas de données bancaires selon Cdiscount",
+        "Action": "Changer le mot de passe s'il est réutilisé ailleurs"
+      },
+      "resume": "Cdiscount a prévenu une partie de ses clients le 15 décembre d'une fuite : noms, prénoms, dates de naissance, adresses et mots de passe. Selon l'enseigne, aucune intrusion dans son système d'information n'a été constatée : des informations saisies pendant la navigation sur le site ont pu être interceptées par un tiers. Les données bancaires ne seraient pas concernées, les mots de passe des comptes touchés ont été réinitialisés, et la CNIL doit être prévenue. Le nombre de clients n'est pas publié. Un chercheur cité par franceinfo juge les données probablement déjà en circulation.",
+      "pourquoi": {
+        "type": "compte",
+        "texte": "Interception côté navigateur : la leçon vaut pour tout site marchand que tu développes."
+      },
+      "meta": "franceinfo · 16 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : franceinfo, 16 déc. 2026",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html"
+        },
+        {
+          "texte": "Source : E-commerce Magazine, 16 déc. 2026",
+          "url": "https://www.ecommercemag.fr/retail-1220/cdiscount-une-fuite-de-donnees-personnelles-sans-compromission-des-donnees-bancaires-61809"
+        }
+      ],
+      "choix": "Fait nouveau (15-16 déc.) jamais vu dans le dossier, recoupé par deux sources ; une enseigne d'e-commerce majeure.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ],
+      "verification_non_requise": "Fait annoncé par l'enseigne elle-même dans son message aux clients, recoupé par franceinfo et E-commerce Magazine."
+    },
+    {
+      "id": "d2",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "Yotpo : des marques françaises touchées, consignes aux e-commerçants",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : DPO Partage, 17 déc. 2026",
+          "url": "https://www.dpo-partage.fr/fuite-donnees-yotpo-avis-clients-fidelite-e-commercants-que-faire/"
+        }
+      ],
+      "choix": "Déjà candidat le 17 déc. ; marques citées (Nuxe, Tassimo, Ledger…) hors grande distribution ; seule nouveauté : renouveler le secret d'API Yotpo, à ajouter au candidat existant.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "Courses U / Bazaarvoice : fuite chez le prestataire d'avis",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/"
+        }
+      ],
+      "choix": "Déjà candidat (d4 du 17 déc.), rien de nouveau.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "hors-perimetre",
+      "tags": [],
+      "titre": "Carrefour Israël : vision IA Lumana dans plus de 80 magasins",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : Retail Tech Innovation Hub, 17 déc. 2026",
+          "url": "https://retailtechinnovationhub.com/home/2026/12/17/carrefour-deploys-lumana-ai-video-intelligence-platform-powered-by-nvidia-across-more-than-80-stores"
+        }
+      ],
+      "choix": "Lu : déploiement du franchisé israélien, pas Carrefour France.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [],
+      "titre": "Electro Dépôt : fuite de clients après la cyberattaque du 30 novembre",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "texte": "Source : Fuites Infos, 10 déc. 2026",
+          "url": "https://fuitesinfos.fr/article/2026-12-10-electro-depot"
+        }
+      ],
+      "choix": "Déjà écarté le 11 déc., hors fenêtre de 7 jours.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "Carrefour sur Muse (Meta) : courses via un agent d'IA",
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "texte": "Source : E-commerce Magazine, 7 déc. 2026",
+          "url": "https://www.ecommercemag.fr/retail-1220/carrefour-devient-le-premier-distributeur-francais-disponible-sur-muse-61675"
+        }
+      ],
+      "choix": "Déjà publié le 8 déc.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d7",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Frigos piratés (Danfoss) : aucun fait nouveau",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "texte": "Source : Franceinfo (octobre 2026)",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-magasins-systeme-u-et-intermarche-touches-par-une-cyberattaque-contre-leurs-installations-frigorifiques_8233720.html"
+        }
+      ],
+      "choix": "Sanctions de l'UE déjà publiées le 15 déc. ; aucune suite le 17-18.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d8",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Intermarché, Leclerc, Lidl, Auchan : rien de neuf en SI, IA, cyber",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : LSA, parts de marché octobre",
+          "url": "https://www.lsa-conso.fr/distributeurs-alimentaires/grande-distribution-intermarche-continue-de-caracoler-en-tete-u-et-eleclerc-suivent-auchan-decroche-et-carrefour-souffre-octobre-parts-de-marche-worldpanel.3XQ5OPX33ZF3RICERV7LT6X6B4.html"
+        }
+      ],
+      "choix": "Recherches ciblées sans résultat récent ; pages LSA illisibles (403).",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d9",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "LSA : surveillance par l'IA en magasin, jusqu'où aller ?",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : LSA",
+          "url": "https://www.lsa-conso.fr/metiers/intelligence-artificielle/grande-distribution-carrefour-intermarche-e-leclerc-surveillance-par-lia-jusquou-les-enseignes-peuvent-elles-aller.5ZFVAYUE2ZO6RHDVE7PXFPBWZY.html"
+        }
+      ],
+      "choix": "403, date et contenu non lus.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "Retail media : Bonial vise 2027, Valiuz en libre-service",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : Minted",
+          "url": "https://www.mntd.fr/bonial-lance-son-offre-retail-media-en-france/"
+        }
+      ],
+      "choix": "Pages non ouvertes, dates incohérentes ; simple tendance de marché.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "categorie": "distribution",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [],
+      "titre": "Voyages E.Leclerc : perturbation via le prestataire Orchestra",
+      "date": "2026-11-20",
+      "sources": [
+        {
+          "texte": "Source : FrenchBreaches",
+          "url": "https://frenchbreaches.com/alertes/cyberattaque-orchestra-voyages-leclerc-carrefour-selectour-havas-mwqjgibjsfgntq6dyuk"
+        }
+      ],
+      "choix": "Plus de 7 jours.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "categorie": "dotnet",
+      "statut": "publie",
+      "tags": [],
+      "titre": "Quoi de neuf pour l'IA dans .NET 11 : la pile par couches",
+      "date": "2026-12-17",
+      "resume": "Billet de Luis Quintanilla (Blog .NET, 17 déc.) qui dresse la carte de la pile IA de .NET 11 : le code vise une abstraction, le fournisseur fait le travail. Microsoft.Extensions.AI reste stable pour le chat (IChatClient, ChatOptions.Reasoning, suivi des jetons en cache et de raisonnement, réponses en arrière-plan). Le routage de modèles (RoutingChatClient, FailoverChatClient), IDecisionClient, DocumentExtractionClient et l'ingestion de données restent expérimentaux.\n\nLes abstractions vectorielles passent en stable. Les connecteurs vectoriels de Semantic Kernel sont dépréciés au profit de paquets CommunityToolkit.VectorData.*. Le billet liste aussi des retraits : Microsoft.Extensions.AI.AzureAIInference, la prise en charge de l'API Assistants d'OpenAI et les API expérimentales de réduction d'outils.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Un seul billet pour savoir quelles briques IA de .NET 11 sont stables, lesquelles sont expérimentales et ce qui disparaît avant de migrer."
+      },
+      "meta": "Blog .NET · 2026-12-17 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : Blog .NET, 17 déc. 2026",
+          "url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/"
+        }
+      ],
+      "choix": "Synthèse officielle parue aujourd'hui, avec des dépréciations concrètes (Semantic Kernel, AzureAIInference) ; IDecisionClient (16 déc.) n'est repris qu'en passant.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "categorie": "dotnet",
+      "statut": "publie",
+      "tags": [
+        "agents"
+      ],
+      "titre": "FluentAssertions 8.12 : assertions Uri, maths génériques, skill d'agent",
+      "date": "2026-12-17",
+      "depot": "Reefact/unified-assertions",
+      "resume": "FluentAssertions 8.12.0 est sorti le 17 déc. (NuGet). Nouveautés : des assertions Should() pour System.Uri (BeAbsolute, HaveScheme, HaveHost, HavePath, HaveQueryParameter), la prise en charge des maths génériques sur .NET 8+ (BeApproximately pour tout IFloatingPoint<T>) et une surcharge BeOrderedBy qui prend une direction de tri.\n\nRupture de compatibilité signalée : sur .NET 8+, Half et NFloat reçoivent NumericAssertions<T> au lieu de ComparableTypeAssertions<T>, et perdent par exemple BeRankedEquallyTo et BeSameAs. Le paquet embarque aussi un skill d'agent IA copié pendant la compilation dans .agents/skills/fluentassertions du dépôt, désactivable avec FluentAssertionsSkill=false. La licence reste celle de la v8 (gratuite hors usage commercial).",
+      "pourquoi": {
+        "type": "projet",
+        "texte": "Une API d'assertion de référence ajoute Uri et maths génériques, et écrit un fichier dans le dépôt du consommateur à la compilation (point à trancher pour une surcouche)."
+      },
+      "meta": "FluentAssertions · 2026-12-17 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : Notes de version FluentAssertions, 17 déc. 2026",
+          "url": "https://fluentassertions.com/releases/"
+        },
+        {
+          "texte": "Source : NuGet, FluentAssertions 8.12.0, 17 déc. 2026",
+          "url": "https://www.nuget.org/packages/FluentAssertions/8.12.0"
+        }
+      ],
+      "choix": "Première version FluentAssertions depuis le 14 sept., récente, avec un changement cassant et un comportement de compilation inédit ; le détail vient des notes de version du projet.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "categorie": "outils",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "GitLab 19.7 : revue de code par IA à deux niveaux, secrets en GA",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : GitLab, notes de la version 19.7, 17 déc. 2026",
+          "url": "https://docs.gitlab.com/releases/19/gitlab-19-7-released/"
+        }
+      ],
+      "choix": "Hors périmètre .NET strict (catégorie à confirmer), utile surtout pour la revue et la CI ; aucun lien net avec un projet Reefact.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "Dynamic PGO : régression de Compile() sans correctif confirmé",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "texte": "Source : GitHub dotnet/runtime #127203, 20 oct. 2026",
+          "url": "https://github.com/dotnet/runtime/issues/127203"
+        }
+      ],
+      "choix": "Statut du correctif dans 10.0.16 non confirmé à la source, donc on ne peut pas l'affirmer.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "Visual Studio 18.13.2 (16 déc.) : correctifs d'installation et NuGet",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "texte": "Source : Notes de version Visual Studio 2026 (non ouvertes)",
+          "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes"
+        }
+      ],
+      "choix": "Correctif mineur, antérieur à la fenêtre fraîche et non lu à la source.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "Aspire 17 : Entra ID sans secret ni URI de redirection codée en dur",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "texte": "Source : Blog Aspire, 15 déc. 2026",
+          "url": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/"
+        }
+      ],
+      "choix": "Déjà publié.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "IDecisionClient (expérimental) : demander des décisions à un modèle",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "texte": "Source : Blog .NET, 15 déc. 2026",
+          "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/"
+        }
+      ],
+      "choix": "Déjà publié.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "Stryker.NET 5.2.0 reste la dernière version (29 nov.)",
+      "date": "2026-11-29",
+      "depot": "Reefact/kill-mutants",
+      "sources": [
+        {
+          "texte": "Source : Stryker.NET, notes de version",
+          "url": "https://github.com/stryker-mutator/stryker-net/releases"
+        }
+      ],
+      "choix": "Déjà publié le 4 déc., pas de nouvelle version.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [],
+      "titre": "Shouldly 5.0.0-preview.2 reste la dernière préversion (18 juil.)",
+      "date": "2026-07-18",
+      "depot": "Reefact/unified-assertions",
+      "sources": [
+        {
+          "texte": "Source : NuGet, Shouldly",
+          "url": "https://www.nuget.org/packages/Shouldly"
+        }
+      ],
+      "choix": "Ancien, déjà vu aux rapports précédents.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Bogus 35.6.5 et AutoFixture 5.0.0-preview0012 : inchangés",
+      "date": "2025-10-26",
+      "depot": "Reefact/just-dummies",
+      "sources": [
+        {
+          "texte": "Source : NuGet, Bogus",
+          "url": "https://www.nuget.org/packages/Bogus"
+        }
+      ],
+      "choix": "Aucune sortie récente.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "ErrorOr 2.1.1, FluentResults 4.0.0, OneOf 3.0.271 : inchangés",
+      "date": "2026-05-15",
+      "depot": "Reefact/first-class-errors",
+      "sources": [
+        {
+          "texte": "Source : NuGet, ErrorOr",
+          "url": "https://www.nuget.org/packages/ErrorOr"
+        }
+      ],
+      "choix": "Rien de neuf.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Slugify.Core 5.2.0 : dernière version (26 oct.)",
+      "date": "2026-10-26",
+      "depot": "Reefact/slugger",
+      "sources": [
+        {
+          "texte": "Source : NuGet, Slugify.Core",
+          "url": "https://www.nuget.org/packages/Slugify.Core"
+        }
+      ],
+      "choix": "Rien de neuf.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Enums : le ticket aspnetcore #62338 reste sans correctif",
+      "date": "2026-03-16",
+      "depot": "Reefact/enum-member-name-binding",
+      "sources": [
+        {
+          "texte": "Source : GitHub dotnet/aspnetcore #62338",
+          "url": "https://github.com/dotnet/aspnetcore/issues/62338"
+        }
+      ],
+      "choix": "Aucun fait nouveau dans la fenêtre.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "n13",
+      "categorie": "dotnet",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "FastEndpoints contre Minimal API : pas de test sur .NET 11 final",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : HttpArena",
+          "url": "https://www.http-arena.com/frameworks/fastendpoints/"
+        }
+      ],
+      "choix": "Pas de nouveauté depuis le dernier passage.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i1",
+      "categorie": "ia",
+      "statut": "publie",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Mistral 5 Nano et Flash : poids ouverts, agents de code à bas prix",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "Première place de la une de Hacker News le 17 déc. (plus de 1 100 points) ; annonce de l'éditeur, conçue avec NVIDIA.",
+        "Maturité": "Préversion ; benchmarks internes et de Surge AI, à recouper ; licence à lire avant tout usage en entreprise."
+      },
+      "resume": "Mistral présente en préversion deux modèles à poids ouverts : Nano (95 Md de paramètres, 7 Md actifs, prévu pour un seul GPU Hopper) et Flash (422 Md, 24 Md actifs), conçus avec NVIDIA. Sur 200 tâches issues de pull requests internes, Flash en réussit 77 % contre 60 % pour Mistral Large 4 ; Nano dépasse déjà Large 4 en étant plus de 15 fois plus rapide (chiffres Mistral, non indépendants). Prix API : 0,21 $ / 0,60 $ par million de tokens (entrée/sortie) pour Flash, 0,105 $ / 0,30 $ pour Nano. Poids sur Hugging Face, accès via OpenRouter, l'API Mistral et Mistral Vibe (abonnés payants). Licence « Mistral Ecosystem Open-Weight 5 », dérivée de la licence MIT : gratuite sauf pour les hébergeurs et les grandes entreprises à gros revenus.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Une option européenne, ouverte et très bon marché pour alimenter un agent de code, à tester sur ton propre dépôt."
+      },
+      "meta": "Mistral AI · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : Mistral AI, 17 déc. 2026",
+          "url": "https://mistral.ai/news/mistral-5/"
+        }
+      ],
+      "choix": "Nouveauté fraîche du jour, concrète (prix, poids, licence) et utilisable dans un harnais d'agent existant.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "categorie": "ia",
+      "statut": "publie",
+      "categorie_secondaire": "securite",
+      "tags": [],
+      "titre": "GitLab 19.7 : Skill Analyzer, secrets en GA et activité Claude Code",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "Version mensuelle datée du jour ; suite de la 19.6 (/goal) déjà couverte.",
+        "Maturité": "Secret Scanning disponible en général ; Skill Analyzer et import Claude Code en bêta, Ultimate / Premium."
+      },
+      "resume": "GitLab 19.7 est sortie le 17 décembre. Le Secret Scanning passe en disponibilité générale (sur activation, Ultimate) : secrets génériques, détection dans les valeurs Base64, réduction des faux positifs, et validité vérifiée pour 87 types de jetons de 49 éditeurs (contre 21 types de 4 éditeurs). Nouveau Skill Analyzer (bêta limitée, GitLab.com) : il analyse les fichiers de skills d'agents après chaque pipeline de la branche par défaut et signale les skills malveillants ou risqués. On peut aussi importer l'activité Claude Code depuis Claude Enterprise via l'API Compliance d'Anthropic dans le tableau de bord AI Governance (bêta). Le mode auto devient actif par défaut dans GitLab Duo CLI : attention aux paramètres hérités avant mise à jour.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Si tu utilises GitLab : traiter les skills d'agents comme une chaîne d'approvisionnement à analyser, et vérifier le mode auto avant de mettre à jour."
+      },
+      "meta": "GitLab Releases · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : GitLab, notes de version 19.7, 17 déc. 2026",
+          "url": "https://docs.gitlab.com/releases/19/gitlab-19-7-released/"
+        }
+      ],
+      "choix": "Seul le côté agents/sécurité compte (les tableaux de bord de tickets sont laissés de côté). Version 19.6 non republiée.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ],
+      "verification_non_requise": "Annonce d'un éditeur sur son propre produit."
+    },
+    {
+      "id": "i3",
+      "categorie": "ia",
+      "statut": "publie",
+      "tags": [],
+      "titre": "Agent Host Protocol : sessions d'agents Copilot portables, SDK .NET",
+      "date": "2026-12-16",
+      "details": {
+        "Pourquoi il monte": "Relais InfoQ de la veille ; 527 étoiles sur le dépôt ; adopté par l'application Copilot et GitHub Mobile.",
+        "Maturité": "Aucune release listée sur le dépôt, SDK versionnés séparément ; deux hôtes ont déjà révélé des écarts corrigés : stade précoce."
+      },
+      "resume": "GitHub et Microsoft publient en standard ouvert (licence MIT) l'Agent Host Protocol, né dans VS Code : il détache la session d'un agent du client pour la poursuivre entre éditeur, application Copilot, mobile et cloud. Le protocole repose sur des canaux identifiés par URI (racine, session et chat obligatoires ; terminal, MCP, télémétrie en option) et un état géré par réducteurs, le serveur faisant autorité. Deux hôtes indépendants existent (VS Code en TypeScript, GitHub en Rust). Des bibliothèques sont disponibles, dont une pour .NET publiée sur NuGet (Microsoft.VisualStudioCode.AgentHostProtocol). Essai possible : Experimental > Direct Connections dans l'application Copilot, ou la commande code agent host. InfoQ en rend compte le 16 déc. ; le billet d'origine de GitHub date du 17 nov.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Standard à suivre : si les éditeurs l'adoptent, ta session d'agent ne sera plus liée à une fenêtre ni à un outil."
+      },
+      "meta": "InfoQ · 16 déc. 2026 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : InfoQ, 16 déc. 2026",
+          "url": "https://infoq.com/news/2026/12/github-agent-host-protocol"
+        },
+        {
+          "texte": "Source : GitHub, 17 nov. 2026",
+          "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
+        },
+        {
+          "texte": "Source : dépôt microsoft/agent-host-protocol",
+          "url": "https://github.com/microsoft/agent-host-protocol"
+        }
+      ],
+      "choix": "Angle neuf (protocole de sessions, distinct du MCP et de l'outillage Copilot déjà publiés), avec un SDK .NET concret. Date limite : billet d'origine antérieur au 17 déc.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "categorie": "ia",
+      "statut": "candidat",
+      "tags": [],
+      "titre": "Copilot cloud : tes skills et agents synchronisés via un dépôt dotfiles",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "Entrée du changelog du jour.",
+        "Maturité": "Disponible ; pas de précision sur les offres dans la page."
+      },
+      "resume": "GitHub permet de placer tes skills personnels, agents personnalisés et instructions dans le dossier .copilot d'un dépôt dotfiles ; ils suivent alors toutes tes sessions Copilot dans le cloud (github.com, GitHub Mobile). Il faut un dépôt dotfiles, une structure identique au .copilot local et l'option « Sync your customizations to the cloud ». Disponible sur github.com et Enterprise Cloud ; Enterprise Server à partir de la 3.25. Le même jour, le serveur GitHub MCP gagne l'outil list_code_quality_findings (Team et Enterprise Cloud).",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Pratique si tu travailles avec des agents Copilot cloud et tes propres conventions : une seule source de vérité."
+      },
+      "meta": "GitHub Changelog · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : GitHub Changelog, 17 déc. 2026",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+        },
+        {
+          "texte": "Source : GitHub Changelog (Code Quality via MCP), 17 déc. 2026",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+        }
+      ],
+      "choix": "Utile mais mineur ; à publier seulement si la journée manque de matière Copilot.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "categorie": "ia",
+      "statut": "candidat",
+      "tags": [],
+      "titre": "Claude Code 2.1.352 : /code-review --stack et règles MCP par paramètre",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "Version publiée après la 2.1.349 déjà vue.",
+        "Maturité": "Version stable du CLI ; date exacte non indiquée dans le fichier, observée le 18 déc."
+      },
+      "resume": "Le changelog de Claude Code liste la 2.1.352 : /code-review --stack relit une branche et celles sur lesquelles elle est empilée, avec les constats groupés par branche (et, avec --comment, un commentaire dans la PR de chaque branche) ; règles deny/ask au niveau d'un paramètre d'outil MCP (par exemple mcp__github__create_pull_request(repo:acme*)) ; réglage géré pluginRedirects ; onglets dans /diff pour plusieurs dépôts. Le reste est un lot de corrections de régressions.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Les règles par paramètre MCP permettent de restreindre un outil à certains dépôts sans le désactiver."
+      },
+      "meta": "Claude Code changelog · 17 déc. 2026 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : Claude Code, CHANGELOG.md (2.1.352)",
+          "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+        }
+      ],
+      "choix": "Suite de 2.1.349 déjà connue ; ne mérite qu'un bref mot.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "categorie": "ia",
+      "statut": "candidat",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Cursor devient Grok Build (SpaceXSI), mentions @Build depuis le 7 déc.",
+      "date": "2026-11-30",
+      "details": {
+        "Pourquoi il monte": "Changement de nom d'un des principaux éditeurs d'agents de code.",
+        "Maturité": "Pas lu sur la page officielle de l'éditeur : rapporté par des tiers."
+      },
+      "resume": "D'après plusieurs médias, SpaceXSI a rebaptisé Cursor « Grok Build » le 30 novembre : l'application de bureau devient Grok Build Desktop, l'ancien Grok Build en terminal devient son compagnon et fait tourner le harnais de Cursor avec des modèles tiers. Depuis le 7 décembre il faut mentionner @Build au lieu de @Cursor dans Slack, GitHub, Linear et Jira ; CLI et API continuent de fonctionner. Les plans existants resteraient inchangés ; la présence des modèles OpenAI n'est pas confirmée.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Si ton équipe utilise Cursor, vérifier les automatisations @Cursor et les plans avant la fin d'année."
+      },
+      "meta": "Presse tech · 30 nov. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : Technology.org, 1er déc. 2026",
+          "url": "https://www.technology.org/2026/12/01/cursor-renamed-grok-build-spacexsi-agents-window-build-december-7/"
+        },
+        {
+          "texte": "Source : TestingCatalog",
+          "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/"
+        }
+      ],
+      "choix": "Source officielle non ouverte, date en bordure de fenêtre.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "categorie": "ia",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "Claude Code : conversations vocales et événements MCP en bêta",
+      "date": "2026-12-15",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": "Bêta."
+      },
+      "sources": [
+        {
+          "texte": "Source : Sulat, 16 déc. 2026",
+          "url": "https://news.sulat.com/2026/12/16/claude-code-voice/"
+        }
+      ],
+      "choix": "Doublon de 2.1.349.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "categorie": "ia",
+      "statut": "ecarte",
+      "motif": "hors-perimetre",
+      "tags": [],
+      "titre": "OpenAI Skydive : agent d'ordinateur vocal, macOS seulement",
+      "date": "2026-12-14",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": "Disponible macOS ; Windows annoncé."
+      },
+      "sources": [
+        {
+          "texte": "Source : OpenAI, 14 déc. 2026",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "choix": "Hors périmètre et indisponible en France.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "categorie": "ia",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "GPT-6.3 Astra, nouveau modèle par défaut de Codex",
+      "date": "2026-12-11",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": ""
+      },
+      "sources": [
+        {
+          "texte": "Source : OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ],
+      "choix": "Déjà publié.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "categorie": "ia",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Anthropic : « Unhobbling Agent Harnesses »",
+      "date": "2026-12-10",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": ""
+      },
+      "sources": [
+        {
+          "texte": "Source : InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/"
+        }
+      ],
+      "choix": "Déjà publié.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "categorie": "ia",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [],
+      "titre": "MCP : la prochaine version de la spécification reportée au 30 mars 2027",
+      "date": "2026-11-16",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": ""
+      },
+      "sources": [
+        {
+          "texte": "Source : modelcontextprotocol.io, feuille de route, 16 nov. 2026",
+          "url": "https://modelcontextprotocol.io/development/roadmap"
+        }
+      ],
+      "choix": "Antérieur à la fenêtre de 21 jours ; utile comme repère de calendrier.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "categorie": "ia",
+      "statut": "ecarte",
+      "motif": "hors-perimetre",
+      "tags": [],
+      "titre": "Claude Conjectures : catalogue biologique d'Anthropic",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "540 points sur HN",
+        "Maturité": ""
+      },
+      "sources": [
+        {
+          "texte": "Source : Anthropic, 17 déc. 2026",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ],
+      "choix": "Science, pas outillage de développement.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "i13",
+      "categorie": "ia",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Google Jules s'arrête le 31 décembre 2026",
+      "date": "2026-12-10",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": ""
+      },
+      "sources": [
+        {
+          "texte": "Source : BeevR, 10 déc. 2026",
+          "url": "https://beevr.ai/blog/ai-coding-agent-news-december-2026"
+        }
+      ],
+      "choix": "Non vérifié à la source.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "categorie": "outils",
+      "statut": "publie",
+      "tags": [
+        "agents"
+      ],
+      "titre": "TokenEconomizer (Microsoft) : réduire le coût des agents de code",
+      "date": "2026-12-13",
+      "details": {
+        "Pourquoi il monte": "9,4 k étoiles, 686 forks ; relevé dans le classement de la semaine du 13 déc. ; article arXiv.",
+        "Maturité": "MIT, 583 commits, tests ; releases non visibles ; chiffres des auteurs, pas de reproduction indépendante vue."
+      },
+      "resume": "Dépôt Microsoft sous licence MIT décrit comme un contrôle de coût « boîte noire » fondé sur l'expérience pour les agents de code, sans modifier l'agent. Il combine trois mécanismes : micro-skills (faits mémorisés sur le dépôt), retrait des outils inutilisés et intervention quand l'agent boucle sur des échecs. Un article arXiv rapporte, sur SWE-Bench, une baisse du coût de 18,4 à 30,9 % sur cinq couples agent-modèle, avec un Pass@1 en hausse dans quatre cas. Claude Code, Codex, Copilot CLI et Pi sont pris en charge ; opencode, Cursor Agent et Grok Build sont marqués expérimentaux. Noyau en Python 3.10+, avec la seule bibliothèque standard.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Un outil à essayer sur ton dépôt .NET si la facture de tokens de tes agents commence à compter."
+      },
+      "meta": "GitHub Trending · 13 déc. 2026 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : GitHub microsoft/TokenEconomizer, vu le 18 déc. 2026",
+          "url": "https://github.com/microsoft/TokenEconomizer"
+        }
+      ],
+      "choix": "Éditeur identifiable, protocole de mesure publié, agnostique au langage donc applicable à .NET.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "categorie": "outils",
+      "statut": "publie",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Ratchet : les consignes de CLAUDE.md en règles déterministes",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "586 étoiles, 39 forks, dépôt créé fin novembre.",
+        "Maturité": "Jeune (environ 3 semaines), un seul mainteneur identifié, pas de numéro de version lu : à tester sur un dépôt secondaire."
+      },
+      "resume": "Outil en ligne de commande en Rust (binaire d'environ 4 Mo, licence MIT) qui transforme les consignes de CLAUDE.md, AGENTS.md et SKILL.md en règles vérifiées sans appel à un LLM : ratchet lint contrôle ces fichiers et un garde-fou bloque les actions interdites au moment de l'appel d'outil. Neuf harnais d'agents pris en charge, dont Claude Code, Codex, Cursor et Gemini CLI. Commandes : setup, try (essai à blanc d'une commande), baseline (adoption progressive sur un dépôt existant), ci init (workflow GitHub Actions). Installation par Homebrew ou cargo binstall.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Passe tes conventions d'équipe de « prière au modèle » à garde-fou vérifiable, avec une adoption progressive."
+      },
+      "meta": "GitHub (recherche) · déc. 2026 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : GitHub itsthecsguy/ratchet, vu le 18 déc. 2026",
+          "url": "https://github.com/itsthecsguy/ratchet"
+        }
+      ],
+      "choix": "Découverte : retenu : s'attaque à un vrai point faible (les règles écrites que l'agent ignore) ; signal modeste mais vérifiable.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "categorie": "outils",
+      "statut": "publie",
+      "tags": [
+        "pepite",
+        "agents"
+      ],
+      "titre": "clove : un worktree git prêt en 1 s, dépendances installées",
+      "date": "2026-11-25",
+      "details": {
+        "Pourquoi il monte": "192 étoiles, 530 commits ; répond au besoin des agents en parallèle.",
+        "Maturité": "MIT, macOS (testé sur macOS 26) et Linux btrfs ; mesures de l'auteur ; pas de support Windows natif."
+      },
+      "resume": "Outil en ligne de commande (avec interface terminal et application de bureau, licence MIT) qui crée des worktrees git prêts à l'emploi : une « image dorée » de la branche de base, dépendances installées et caches chauds, est clonée en copy-on-write (APFS sur macOS, btrfs sur Linux), puis seules les étapes de configuration dont les entrées ont changé sont rejouées. Sur un monorepo d'environ 35 000 fichiers, l'auteur annonce environ 1 s et 6 Mo par clone, contre environ 70 s et plusieurs Go avec git worktree add. Windows uniquement via WSL avec Docker Desktop.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Pépite pour qui lance plusieurs agents en parallèle sur des worktrees : le coût d'un worktree tombe à presque rien (hors Windows natif)."
+      },
+      "meta": "GitHub (recherche) · nov. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : GitHub pierre-borckmans/clove, vu le 18 déc. 2026",
+          "url": "https://github.com/pierre-borckmans/clove"
+        }
+      ],
+      "choix": "Découverte : retenu en pépite : idée originale et claire ; limites de plateforme signalées.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ],
+      "hors_fenetre": "Outil jamais traité, dépôt récent et sujet de découverte (pépite du jour) : l'intérêt ne dépend pas de la date de première publication."
+    },
+    {
+      "id": "t5",
+      "categorie": "outils",
+      "statut": "candidat",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Whiteboard (YC W26) : la pull request en RFC visuel",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "46 points sur Show HN le 17 déc.",
+        "Maturité": "Bêta, SaaS fermé, auto-hébergement en alpha."
+      },
+      "resume": "Whiteboard transforme une pull request en document de conception (RFC) interactif : diagrammes d'architecture cliquables jusqu'au diff, diffs sémantiques fondés sur l'arbre syntaxique (AST) (bibliothèque en Rust), audit des sessions d'agents, commentaires synchronisés avec GitHub. CLI wb et MCP pour que l'agent envoie ses traces. Gratuit pour l'open source et les équipes de moins de 5 personnes ; Team gratuite jusqu'au 31 janvier puis 20 $ par utilisateur et par mois. Bêta ; code source promis après durcissement de la sécurité ; langages pris en charge non listés.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Intéressant pour relire de très grosses PR d'agents, mais SaaS en bêta et non vérifiable côté C#."
+      },
+      "meta": "Hacker News · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : whiteboard.build, vu le 18 déc. 2026",
+          "url": "https://whiteboard.build/"
+        },
+        {
+          "texte": "Source : Hacker News (Show HN), 17 déc. 2026",
+          "url": "https://news.ycombinator.com/item?id=50941287"
+        }
+      ],
+      "choix": "Prise en charge de C# non démontrée.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "categorie": "outils",
+      "statut": "candidat",
+      "tags": [
+        "agents"
+      ],
+      "titre": "OpenCode 2.6 : bureau sans Electron (Rust/Rune)",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "868 points sur HN le 17 déc.",
+        "Maturité": "Version majeure récente ; licence à vérifier dans le dépôt."
+      },
+      "resume": "OpenCode v2.6.0 remplace Electron par une pile Rust (Rune) pour son application de bureau et son interface web, plugins GUI expérimentaux, espace d'automatisations, auto-compaction (environ 367 k tokens pour les modèles Claude à 1 M de contexte), sous-agents sur deux niveaux, onglets détachables. Licence non précisée sur la page du changelog (© Anomaly).",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Alternative ouverte aux agents de code propriétaires ; surtout une refonte d'interface."
+      },
+      "meta": "Hacker News · 17 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : OpenCode, changelog v2.6.0, 17 déc. 2026",
+          "url": "https://opencode.ai/changelog/v2.6.0"
+        }
+      ],
+      "choix": "L'enjeu (taille, performance) intéresse moins qu'un nouvel outil.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "categorie": "outils",
+      "statut": "candidat",
+      "tags": [
+        "agents"
+      ],
+      "titre": "SakanaCode : agent de code open source de Sakana AI en Rust",
+      "date": "2026-12-10",
+      "details": {
+        "Pourquoi il monte": "Éditeur identifié ; 276 étoiles.",
+        "Maturité": "Expérimental, sans release."
+      },
+      "resume": "Sakana AI publie SakanaCode (Apache-2.0) : CLI sakana, cœur Rust indépendant de l'interface, SDK de plugins, sandbox Linux via Landlock et bubblewrap, application macOS. Présenté comme expérimental, sans version publiée ni liste de modèles lisible sur la page. 276 étoiles.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Un agent de plus ; à suivre si Sakana documente les modèles et les versions."
+      },
+      "meta": "GitHub (recherche) · 10 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : GitHub SakanaAI/SakanaCode, vu le 18 déc. 2026",
+          "url": "https://github.com/SakanaAI/SakanaCode"
+        }
+      ],
+      "choix": "Trop peu d'informations pour juger.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "categorie": "outils",
+      "statut": "candidat",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Ponytail : skill « le meilleur code est celui qu'on n'écrit pas »",
+      "date": "2026-12-18",
+      "details": {
+        "Pourquoi il monte": "Classement hebdomadaire GitHub (relevé tiers).",
+        "Maturité": "Pas de release listée ; benchmark de l'auteur."
+      },
+      "resume": "Ponytail est un ensemble de consignes (SKILL.md et AGENTS.md compact, MIT) qui pousse l'agent à n'écrire que le code nécessaire, avec commandes de revue et d'audit ; 20 agents pris en charge. L'auteur annonce environ 53 % de code et 45 % de tokens en moins sur son propre benchmark. Le dépôt affiche environ 215 k étoiles (7 133 gagnées cette semaine selon un agrégateur), un chiffre à recouper.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Signal de popularité énorme mais gains non indépendants ; proche de ton intérêt pour les pratiques concrètes."
+      },
+      "meta": "GitHub Trending · 18 déc. 2026 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : GitHub DietrichGebert/ponytail, vu le 18 déc. 2026",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        },
+        {
+          "texte": "Source : gitstock, 18 déc. 2026",
+          "url": "https://gitstock.org/trending/weekly/2026-12-18"
+        }
+      ],
+      "choix": "Popularité à recouper avant publication.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "categorie": "outils",
+      "statut": "ecarte",
+      "motif": "exclu-config",
+      "tags": [
+        "agents"
+      ],
+      "titre": "context-mode : garder la sortie des outils hors du contexte",
+      "date": "2026-12-18",
+      "details": {
+        "Pourquoi il monte": "6 461 étoiles gagnées cette semaine.",
+        "Maturité": "Préversion, licence non OSI."
+      },
+      "sources": [
+        {
+          "texte": "Source : GitHub mksglu/context-mode, vu le 18 déc. 2026",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "choix": "Pile JS/Node et licence restrictive.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "categorie": "outils",
+      "statut": "ecarte",
+      "motif": "trop-mineur",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Prison : agents de code dans des micro-VM par projet",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": "Preuve de concept."
+      },
+      "sources": [
+        {
+          "texte": "Source : GitHub gjazali/prison",
+          "url": "https://github.com/gjazali/prison"
+        }
+      ],
+      "choix": "Trop mineur.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "categorie": "outils",
+      "statut": "ecarte",
+      "motif": "non-verifiable",
+      "tags": [],
+      "titre": "ForgeScope : analyse d'impact Java/C#, revue de patch et CI",
+      "date": "2026-11-19",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": "Limites déclarées par l'auteur."
+      },
+      "sources": [
+        {
+          "texte": "Source : GitHub brunnojob/ForgeScope",
+          "url": "https://github.com/brunnojob/ForgeScope"
+        }
+      ],
+      "choix": "Non vérifiable.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "categorie": "outils",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Renovate fête ses 10 ans (Mend)",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": ""
+      },
+      "sources": [
+        {
+          "texte": "Source : Mend, 17 déc. 2026",
+          "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/"
+        }
+      ],
+      "choix": "Pas de nouveauté.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "categorie": "outils",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "Passenger : IDE C# open source avec débogueur à rebours",
+      "date": "2026-12-10",
+      "details": {
+        "Pourquoi il monte": "",
+        "Maturité": ""
+      },
+      "sources": [
+        {
+          "texte": "Source : GitHub Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger"
+        }
+      ],
+      "choix": "Déjà publié.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "categorie": "outils",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [
+        "agents"
+      ],
+      "titre": "Rust Anything : migration vers Rust avec rejeu de comportement",
+      "date": "2026-12-17",
+      "details": {
+        "Pourquoi il monte": "17,3 k étoiles",
+        "Maturité": "MIT, supporte C#"
+      },
+      "sources": [
+        {
+          "texte": "Source : InfoQ, 17 déc. 2026",
+          "url": "https://infoq.com/news/2026/12/automated-rust-transcoding"
+        }
+      ],
+      "choix": "Déjà vu.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "cr1",
+      "categorie": "craftsmanship",
+      "statut": "publie",
+      "tags": [],
+      "titre": "Rust Anything : migrer par enregistrement et rejeu du comportement",
+      "date": "2026-12-17",
+      "resume": "Rust Anything, outil libre d'Erkam Yaman présenté par InfoQ le 17 décembre, migre un code existant vers Rust par petites unités. Il enregistre entrées, sorties, effets de bord et erreurs de l'application d'origine (fuzzing ou tests existants), puis laisse un agent de code écrire le port. Un portage n'est accepté que si chaque cas enregistré est identique et si fmt, clippy et les tests passent ; les stubs et tables codées en dur sont rejetés. Sur Prettier : 17 224 exécutions identiques, CLI de 3,63 s à 0,20 s. Chiffres issus du dépôt, sans validation indépendante.",
+      "pourquoi": {
+        "type": "utile",
+        "texte": "Un test de caractérisation outillé, transposable à une migration .NET pilotée par agent."
+      },
+      "meta": "InfoQ · 2026-12-17 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : InfoQ, 17 déc. 2026",
+          "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/"
+        }
+      ],
+      "choix": "Le motif (enregistrer le comportement, imposer l'égalité, étrangler progressivement) vaut au-delà de Rust ; frais et jamais traité.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "categorie": "architecture",
+      "statut": "publie",
+      "tags": [
+        "opinion"
+      ],
+      "titre": "Vertical slices ou Clean Architecture : 50 exécutions avec Claude Code",
+      "date": "2026-12-12",
+      "resume": "Milan Jovanović a construit deux fois la même API de réservation de salles, en Clean Architecture et en vertical slices, puis donné cinq tâches à Claude Code, chacune répétée cinq fois (50 exécutions). Toutes ont passé les tests. Coût moyen des cinq tâches : 3,33 $ en slices contre 3,70 $ en couches, soit environ 10 % de moins, avec 81 fichiers lus contre 144 et 28 fichiers modifiés contre 52. Limites reconnues : petites applications, un seul outil (Claude Code), bug simple au même coût, et l'auteur promeut son propre template.",
+      "pourquoi": {
+        "type": "compte",
+        "texte": "Compare deux organisations de code .NET avec chiffres, utile pour structurer un dépôt travaillé par agents."
+      },
+      "meta": "Milan Jovanović · 2026-12-12 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : Milan Jovanović, 12 déc. 2026",
+          "url": "https://milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents"
+        }
+      ],
+      "choix": "Découverte : sujet de fond .NET jamais traité, publiable (moins de 90 jours) ; échantillon modeste, dit comme tel.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "categorie": "conferences",
+      "statut": "publie",
+      "tags": [
+        {
+          "tag": "rappel",
+          "seuil": "J-30"
+        }
+      ],
+      "titre": "NDC Oslo 2027 : J-30, le CFP ferme le 17 janvier 2027",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "31 mai au 4 juin 2027",
+        "lieu": "Oslo Spektrum, Oslo (Norvège)",
+        "cfp": "17 janvier 2027, 23h59 CET",
+        "site": "https://ndcoslo.com/"
+      },
+      "resume": "L'appel à propositions (CFP) de NDC Oslo 2027 est ouvert sur Sessionize jusqu'au 17 janvier 2027 à 23h59 (CET). La conférence se tient du 31 mai au 4 juin 2027 à l'Oslo Spektrum. Talks d'une heure et lightning talks sont acceptés ; thèmes .NET, agents IA, cloud, sécurité, tests ; 3 à 4 propositions conseillées. Voyage et hébergement pris en charge, sauf pour les intervenants qui ne font que des lightning talks et pour les locaux. La page ndcoslo.com/call-for-papers affiche « fermé » (périmée) ; Sessionize fait foi.",
+      "pourquoi": {
+        "type": "compte",
+        "texte": "Date limite dans 30 jours, thèmes .NET, IA et DDD au programme."
+      },
+      "meta": "Sessionize · 2026-12-18 · te concerne : oui",
+      "sources": [
+        {
+          "texte": "Source : Sessionize NDC Oslo 2027, vérifié le 18 déc. 2026",
+          "url": "https://sessionize.com/ndc-oslo-2027/"
+        },
+        {
+          "texte": "Source : NDC Oslo",
+          "url": "https://ndcoslo.com/"
+        }
+      ],
+      "choix": "Seuil J-30 exact (17 janv. moins 18 déc.) ; la page officielle contredit Sessionize, je l'indique.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "publie",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "categorie": "conferences",
+      "statut": "candidat",
+      "tags": [],
+      "titre": "AI-fokus 2027 (Stockholm) : dernier jour du CFP, ce soir",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "17 et 18 mai 2027",
+        "lieu": "Stockholm Waterfront Congress Centre, Stockholm",
+        "cfp": "18 décembre 2026, 23h59 (UTC+1)",
+        "site": "https://www.ai-fokus.se/"
+      },
+      "resume": "L'appel à propositions (CFP) d'AI-fokus 2027 ferme le 18 décembre 2026 à 23h59 (heure d'Europe de l'Ouest) selon Sessionize, qui affichait « 18 heures restantes » ; le même texte mentionne aussi « 15 décembre » comme dernier jour, contradiction non levée. La page officielle ai-fokus.se ne donne aucune date. Conférence les 17 et 18 mai 2027 au Stockholm Waterfront Congress Centre ; voyage normalement non pris en charge ; pas de sessions commerciales.",
+      "pourquoi": {
+        "type": "compte",
+        "texte": "Dernière chance aujourd'hui pour proposer un talk IA."
+      },
+      "meta": "Sessionize · 2026-12-18 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : Sessionize AI-fokus 2027, vérifié le 18 déc. 2026",
+          "url": "https://sessionize.com/ai-fokus-2027/"
+        },
+        {
+          "texte": "Source : AI-fokus",
+          "url": "https://www.ai-fokus.se/"
+        }
+      ],
+      "choix": "J-0 n'entre pas dans la règle (J-7 à J-1) : candidat, à toi de juger ; l'outil le signale pourtant comme dû.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [
+        "rappel"
+      ],
+      "titre": "AI Engineer Europe 2027 : CFP au 31 décembre, J-13 (pas de rappel)",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "17 au 19 février 2027",
+        "lieu": "ExCeL, Londres",
+        "cfp": "31 décembre 2026, 23h59 heure du Pacifique",
+        "site": "https://ai.engineer/europe/2027"
+      },
+      "sources": [
+        {
+          "texte": "Source : AI Engineer Europe 2027, vérifié le 18 déc. 2026",
+          "url": "https://ai.engineer/europe/2027"
+        }
+      ],
+      "choix": "J-13 : aucun seuil de la règle (J-30, J-14, J-7 à J-1) ne tombe aujourd'hui.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [
+        "rappel"
+      ],
+      "titre": "DDD Europe 2027 : CFP au 16 janvier 2027, J-29 (pas de rappel dû)",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "3 et 4 juin 2027 (ateliers 31 mai au 2 juin)",
+        "lieu": "Amsterdam",
+        "cfp": "16 janvier 2027",
+        "site": "https://2027.dddeurope.com/cfp/"
+      },
+      "sources": [
+        {
+          "texte": "Source : DDD Europe 2027, vérifié le 18 déc. 2026",
+          "url": "https://2027.dddeurope.com/cfp/"
+        }
+      ],
+      "choix": "J-29 : aucun seuil de la règle (J-30, J-14, J-7 à J-1) ne tombe aujourd'hui.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [
+        "rappel"
+      ],
+      "titre": "Devoxx France 2027 : CFP au 10 janvier 2027, J-23 (pas de rappel dû)",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "7 au 9 avril 2027",
+        "lieu": "Palais des Congrès, Paris",
+        "cfp": "10 janvier 2027",
+        "site": "https://www.devoxx.fr/en/speak"
+      },
+      "sources": [
+        {
+          "texte": "Source : Devoxx France 2027, vérifié le 18 déc. 2026",
+          "url": "https://www.devoxx.fr/en/speak"
+        }
+      ],
+      "choix": "J-23 : aucun seuil de la règle (J-30, J-14, J-7 à J-1) ne tombe aujourd'hui.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [
+        "rappel"
+      ],
+      "titre": "DWX 2027 (Mannheim) : CFP au 10 janvier 2027, J-23 (pas de rappel)",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "28 juin au 1er juillet 2027",
+        "lieu": "m:con Congress Center Rosengarten, Mannheim",
+        "cfp": "10 janvier 2027, 23h59 CET",
+        "site": "https://sessionize.com/dwx-2027/"
+      },
+      "sources": [
+        {
+          "texte": "Source : DWX 2027 (Mannheim), vérifié le 18 déc. 2026",
+          "url": "https://sessionize.com/dwx-2027/"
+        }
+      ],
+      "choix": "J-23 : aucun seuil de la règle (J-30, J-14, J-7 à J-1) ne tombe aujourd'hui.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [
+        "rappel"
+      ],
+      "titre": "Infinite AI Conference 2027 : CFP au 10 janvier, J-23 (pas de rappel)",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "28 au 30 juin 2027",
+        "lieu": "m:con Congress Center Rosengarten, Mannheim",
+        "cfp": "10 janvier 2027, 23h59 CET",
+        "site": "https://sessionize.com/iaic-2027/"
+      },
+      "sources": [
+        {
+          "texte": "Source : Infinite AI Conference 2027, vérifié le 18 déc. 2026",
+          "url": "https://sessionize.com/iaic-2027/"
+        }
+      ],
+      "choix": "J-23 : aucun seuil de la règle (J-30, J-14, J-7 à J-1) ne tombe aujourd'hui.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [
+        "rappel"
+      ],
+      "titre": "dxday 2027, édition IA (Bologne) : CFP au 10 janvier, J-23",
+      "date": "2026-12-18",
+      "conference": {
+        "dates": "12 avril 2027",
+        "lieu": "Savoia Regency Hotel, Bologne",
+        "cfp": "10 janvier 2027",
+        "site": "https://sessionize.com/dxday-2027-AI-edition/"
+      },
+      "sources": [
+        {
+          "texte": "Source : dxday 2027, édition IA (Bologne), vérifié le 18 déc. 2026",
+          "url": "https://sessionize.com/dxday-2027-AI-edition/"
+        }
+      ],
+      "choix": "J-23 : aucun seuil de la règle (J-30, J-14, J-7 à J-1) ne tombe aujourd'hui.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "cr2",
+      "categorie": "craftsmanship",
+      "statut": "candidat",
+      "tags": [
+        "opinion",
+        "talk"
+      ],
+      "titre": "Venkat Subramaniam : responsabilité et paradigmes à l'ère de l'IA",
+      "date": "2026-12-16",
+      "resume": "Podcast InfoQ du 16 décembre avec Venkat Subramaniam, interrogé par Olimpiu Pop. Thèse : on délègue le code à l'IA mais pas la responsabilité ; il faut savoir lire le code généré et écrire des tests qui échouent quand le code viole une contrainte. Il conseille d'apprendre un paradigme plutôt qu'un langage et de choisir le langage selon les besoins d'architecture. Il raconte une fonctionnalité livrée en une soirée, corrigée après une revue complète. Entretien d'opinion, sans donnée mesurée.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Opinion d'un formateur reconnu sur lecture et vérification du code généré."
+      },
+      "meta": "InfoQ · 2026-12-16 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : InfoQ, 16 déc. 2026",
+          "url": "https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/"
+        }
+      ],
+      "choix": "Paru la veille de la fenêtre et sans fait nouveau mesurable : candidat seulement.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "cr3",
+      "categorie": "craftsmanship",
+      "statut": "candidat",
+      "tags": [],
+      "titre": "Noter les tests e2e pilotés par IA : fiabilité, perception, intention",
+      "date": "2026-12-03",
+      "resume": "Article InfoQ du 3 décembre (Amanul Chowdhury) présentant PRISM, un banc d'essai de tests web de bout en bout. Chaque exécution reçoit trois notes (fiabilité, synchronisation sémantique, alignement d'intention) dont on fait le produit. Sur 7 systèmes et 300 exécutions chacun : Kane CLI 0,767, Momentic 0,765, Playwright scripté 0,460 ; Hercules a validé à tort 26 scénarios. Limites données : pas d'intervalle d'incertitude, jeu de défis écrit par les auteurs, environnement privé.",
+      "pourquoi": {
+        "type": "surveiller",
+        "texte": "Montre que le « faux succès » est le vrai risque des tests pilotés par IA."
+      },
+      "meta": "InfoQ · 2026-12-03 · te concerne : peut-être",
+      "sources": [
+        {
+          "texte": "Source : InfoQ, 3 déc. 2026",
+          "url": "https://www.infoq.com/articles/scoring-ai-test-automation/"
+        }
+      ],
+      "choix": "Jamais traité, mais web et hors .NET, benchmark non reproductible : candidat.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "candidat",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categorie": "architecture",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [],
+      "titre": "Thoughtworks Radar vol. 34 : mutation testing en Trial",
+      "date": "2026-04-15",
+      "sources": [
+        {
+          "texte": "Source : Thoughtworks",
+          "url": "https://www.thoughtworks.com/en-us/about-us/news/2026/combat-ai-cognitive-debt-radar-v34"
+        }
+      ],
+      "choix": "Plus de 90 jours.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "cr4",
+      "categorie": "craftsmanship",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [],
+      "titre": "GitHub : relire les pull requests d'agents",
+      "date": "2026-05-07",
+      "sources": [
+        {
+          "texte": "Source : GitHub Blog, 7 mai 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/"
+        }
+      ],
+      "choix": "Plus de 90 jours.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categorie": "architecture",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "Verraes : Software Design in the Agentic Age",
+      "date": "2026-07-02",
+      "sources": [
+        {
+          "texte": "Source : Verraes, 2 juil. 2026",
+          "url": "https://verraes.net/2026/07/software-design-in-the-agentic-age/"
+        }
+      ],
+      "choix": "Déjà au dossier.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "cr5",
+      "categorie": "craftsmanship",
+      "statut": "ecarte",
+      "motif": "hors-perimetre",
+      "tags": [],
+      "titre": "Fowler : Owning the story and outsourcing visuals to AI",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : martinfowler.com, 17 déc. 2026",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html"
+        }
+      ],
+      "choix": "Hors périmètre.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "categorie": "architecture",
+      "statut": "ecarte",
+      "motif": "hors-perimetre",
+      "tags": [],
+      "titre": "InfoQ : l'avantage humain des équipes tech à l'ère de l'IA",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "texte": "Source : InfoQ, 17 déc. 2026",
+          "url": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/"
+        }
+      ],
+      "choix": "Management, pas conception.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "categorie": "architecture",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [
+        "api"
+      ],
+      "titre": "ASP.NET Core 11 : OpenAPI 3.2 par défaut",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "texte": "Source : Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/breaking-changes/11/openapi-version-default-3-2"
+        }
+      ],
+      "choix": "Déjà vu.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "categorie": "architecture",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [
+        "api"
+      ],
+      "titre": "Contrats d'API : oasdiff, Spectral et Pact comparés",
+      "date": "2026-08-21",
+      "sources": [
+        {
+          "texte": "Source : DEV Community",
+          "url": "https://dev.to/deepaksatyam/openapi-contract-testing-in-2026-oasdiff-vs-spectral-vs-pactflow-and-what-i-built-21an"
+        }
+      ],
+      "choix": "Trop ancien et partisan.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "Agile France 2027 : CFP jusqu'au 10 janvier 2027",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : Sessionize Agile France 2027",
+          "url": "https://sessionize.com/agile-france-2027/"
+        }
+      ],
+      "choix": "Déjà au dossier ; J-23, pas de seuil.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "MiXiT 2027 : CFP jusqu'au 23 janvier 2027",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : Sessionize MiXiT 2027",
+          "url": "https://sessionize.com/mixit-2027/"
+        }
+      ],
+      "choix": "Déjà traité le 4 décembre.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "deja-publie",
+      "tags": [],
+      "titre": "Techorama 2027 (Anvers) : CFP jusqu'au 29 janvier 2027",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : Sessionize Techorama 2027",
+          "url": "https://sessionize.com/techorama-2027-belgium/"
+        }
+      ],
+      "choix": "Publié le 7 décembre.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "DotNetDay 2027 : 24 août à Zurich",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : DotNetDay",
+          "url": "https://dotnetday.ch/"
+        }
+      ],
+      "choix": "Rien de neuf.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "doublon",
+      "tags": [],
+      "titre": "Devoxx Poland 2027 : CFP jusqu'à fin février 2027",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : Devoxx Poland",
+          "url": "https://devoxx.pl/"
+        }
+      ],
+      "choix": "Déjà vu.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "categorie": "conferences",
+      "statut": "ecarte",
+      "motif": "hors-fenetre",
+      "tags": [],
+      "titre": "NDC London 2027 et Agile Testing Days 2027",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : NDC London",
+          "url": "https://ndclondon.com/call-for-papers"
+        },
+        {
+          "texte": "Source : Agile Testing Days",
+          "url": "https://agiletestingdays.com/call-for-papers/"
+        }
+      ],
+      "choix": "Rien d'actionnable.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "categorie": "architecture",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Modular monolith : retours de terrain 2026",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : DEV Community",
+          "url": "https://dev.to/chizurumchidimma/why-we-ditched-microservices-for-a-modular-monolith-lessons-learned-in-production-2ffn"
+        }
+      ],
+      "choix": "REX génériques exclus par la config.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    },
+    {
+      "id": "cr6",
+      "categorie": "craftsmanship",
+      "statut": "ecarte",
+      "motif": "rien-de-neuf",
+      "tags": [],
+      "titre": "Flux Pierrain et ThinkingLabs : rien depuis le 17 décembre",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "texte": "Source : Thomas Pierrain (Medium)",
+          "url": "https://medium.com/@tpierrain/it-works-on-my-machine-claude-edition-6097ce85fe84"
+        }
+      ],
+      "choix": "Rien de neuf.",
+      "historique": [
+        {
+          "date": "2026-12-18T06:20:00+01:00",
+          "statut": "ecarte",
+          "par": "tache"
+        }
+      ]
+    }
+  ],
+  "pied": [
+    "**Sources :** CERT-FR, BleepingComputer, Unit 42, franceinfo, Blog .NET, fluentassertions.com, Mistral, GitLab, GitHub, InfoQ, Sessionize, sites officiels des conférences.",
+    "**Hypothèses :** voir le journal ; plusieurs sources illisibles (403) remplacées par d'autres sources du même fait.",
+    "Généré le 18 décembre 2026 à 06:40 (Paris)."
+  ]
+}
