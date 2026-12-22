@@ -1,0 +1,1158 @@
+{
+ "date": "2026-12-22",
+ "config": {
+  "commit": "5f369ec"
+ },
+ "executions": [
+  {
+   "type": "planifiee",
+   "debut": "2026-12-22T06:06:00+01:00",
+   "note": "création : recherche par quatre sous-agents (sécurité et distribution, .NET et projets, IA, outils et architecture, conférences) ; aucune vérification indépendante nécessaire (sources de référence ou annonces d'éditeur) ; relecture du français : sous-agent relecteur indépendant, 9 corrections appliquées"
+  }
+ ],
+ "journal": {
+  "recherches": {
+   "securite": 19,
+   "distribution": 11,
+   "dotnet": 10,
+   "projets": 10,
+   "ia": 12,
+   "outils": 13,
+   "craftsmanship": 9,
+   "architecture": 9,
+   "conferences": 20
+  },
+  "passes": [
+   {
+    "recherches": {
+     "securite": 19,
+     "distribution": 11,
+     "dotnet": 10,
+     "projets": 10,
+     "ia": 12,
+     "outils": 13,
+     "craftsmanship": 9,
+     "architecture": 9,
+     "conferences": 20
+    }
+   }
+  ],
+  "pages_ouvertes": 70,
+  "sources_illisibles": [
+   "github.com/changelog Opus 5.6 dans Copilot (404, titre seul)",
+   "trendoday.com (404)",
+   "gh api dotnet/skills, managedcode/dotnet-skills, archgate/cli (accès refusé)",
+   "aiengineer.europe.ai.engineer, dxday.org (hôte injoignable)",
+   "devoxxfr2027.cfp.dev (n'a pas chargé)",
+   "pages officielles Infinite AI et dxday (non lues, Sessionize seul)",
+   "articles 20min et Generation-NT sur Ikea (non ouverts)",
+   "flux Microsoft tronqués à 100 000 caractères (articles récents en tête)"
+  ],
+  "verifications": [
+   {
+    "nom": "JetBrains Security",
+    "resultat": "rien de neuf (dernier avis le 27/11)"
+   },
+   {
+    "nom": "JetBrains .NET Tools",
+    "resultat": "rien de neuf (dernier article le 14/12)"
+   },
+   {
+    "nom": "GitLab Patch Releases",
+    "resultat": "non relu aujourd'hui ; 19.6.4 critique du 15/12 déjà publié, rien de plus récent trouvé par recherche"
+   },
+   {
+    "nom": "GitLab Releases",
+    "resultat": "non relu aujourd'hui ; rien de neuf trouvé par recherche"
+   },
+   {
+    "nom": "Blog .NET",
+    "resultat": "3 articles examinés : CameraView v9 (21/12, écarté, MAUI), les deux autres antérieurs et déjà vus"
+   },
+   {
+    "nom": "Blog Visual Studio",
+    "resultat": "rien de neuf (dernier article le 17/12)"
+   },
+   {
+    "nom": "Blog Aspire",
+    "resultat": "rien de neuf (dernier article le 17/12)"
+   },
+   {
+    "nom": "Blog NuGet",
+    "resultat": "flux identique au Blog .NET : rien de neuf"
+   },
+   {
+    "nom": "Microsoft Security Update Guide (MSRC)",
+    "resultat": "non relu aujourd'hui ; dernier lot Patch Tuesday du 8/12 déjà traité, IIS hors bande déjà publié"
+   },
+   {
+    "nom": "CERT-FR : alertes",
+    "resultat": "aucune alerte entre le 20 et le 22/12 (dernière : ALE-024, SonicWall, 18/12)"
+   },
+   {
+    "nom": "CERT-FR : avis (filtré)",
+    "resultat": "non relu aujourd'hui ; 0 retenu"
+   },
+   {
+    "nom": "Blog de Mathias Verraes",
+    "resultat": "1 article examiné (atelier du 18/12, écarté)"
+   },
+   {
+    "nom": "ThinkingLabs (Thierry de Pauw)",
+    "resultat": "rien de neuf (dernier billet le 20/11)"
+   },
+   {
+    "nom": "Thomas Pierrain (Medium)",
+    "resultat": "1 article examiné (19/12), déjà publié"
+   },
+   {
+    "nom": "PostgreSQL News",
+    "resultat": "rien de neuf (dernier article le 18/12)"
+   },
+   {
+    "nom": "Npgsql",
+    "resultat": "non relu aujourd'hui (GitHub en 403 la veille) ; rien de neuf connu depuis le 20/11"
+   },
+   {
+    "nom": "Npgsql EF Core",
+    "resultat": "non relu aujourd'hui (GitHub en 403 la veille) ; rien de neuf connu depuis le 20/11"
+   },
+   {
+    "nom": "BleepingComputer",
+    "resultat": "non relu aujourd'hui ; le fait npm du 21/12 vient d'un agrégateur"
+   },
+   {
+    "nom": "The New Stack",
+    "resultat": "non relu aujourd'hui"
+   },
+   {
+    "nom": "CISA KEV (failles exploitées)",
+    "resultat": "aucun ajout trouvé après le 18/12 (extraits de recherche, flux JSON non relu)"
+   }
+  ],
+  "verifications_sources": {
+   "lancees": 0,
+   "vrai": 0,
+   "faux": 0,
+   "indetermine": 0
+  },
+  "decouverte": 3,
+  "hypotheses": [
+   "Recherche menée par quatre sous-agents ; la fenêtre ne contient presque rien de nouveau côté .NET et sécurité (aucune alerte récente), les sujets publiés sont donc surtout IA, outils et architecture.",
+   "Plusieurs flux n'ont pas été relus directement aujourd'hui (GitLab, MSRC, CERT-FR avis, Npgsql, BleepingComputer, The New Stack, CISA KEV) : consignés comme tels, couverts par la recherche.",
+   "Aucun rappel de conférence dû : J-14 d'AI Engineer Europe publié le 17/12, J-30 des autres déjà publiés ; prochain rappel AI Engineer Europe (J-7) le 24/12.",
+   "Les autres candidats du rapport précédent n'ont pas été réexaminés un par un (jour non calme, 12 sujets publiés hors prioritaires) ; deux repris (n1, t3).",
+   "Le tarif très précoce de DDD Europe (900 € jusqu'au 31/12) n'est pas confirmé sur le site officiel.",
+   "Aucune vérification indépendante : les sujets publiés viennent de l'éditeur lui-même ou d'une source de référence."
+  ]
+ },
+ "a_retenir": [
+  {
+   "section": "dotnet",
+   "paragraphes": [
+    "Journée calme côté .NET. On ressort le benchmark de Milan Jovanović : [unions C# 15 contre Result](#n1), mesuré sur .NET 11. L'écart de vitesse disparaît dès qu'un appel est asynchrone."
+   ],
+   "sujets": [
+    "n1"
+   ]
+  },
+  {
+   "section": "ia",
+   "paragraphes": [
+    "Lundi, Anthropic a sorti [Opus 5.6 et Sonnet 5.6](#i1) : prix inchangés, mais la réflexion est désormais obligatoire, ce qui peut casser un appel qui la coupait. [CodeRabbit](#i4) a mesuré la revue de code des deux modèles, avec des chiffres d'éditeur à prendre avec recul. InfoQ présente [Copilot Fusion](#i2), qui orchestre plusieurs modèles."
+   ],
+   "sujets": [
+    "i1",
+    "i4",
+    "i2"
+   ]
+  },
+  {
+   "section": "craftsmanship",
+   "paragraphes": [
+    "Microsoft publie chaque mois le score de ses tests de mutation sur [testfx](#cr1) : 77 %, avec les modules les plus fragiles désignés. Une source d'idées pour ton projet kill-mutants."
+   ],
+   "sujets": [
+    "cr1"
+   ]
+  },
+  {
+   "section": "architecture",
+   "paragraphes": [
+    "[Architecture Weekly](#p1) détaille un travail avec des agents et le pattern Outbox ; [Pinterest](#p2) a scindé son moteur d'abus en trois chemins d'exécution."
+   ],
+   "sujets": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "section": "outils",
+   "paragraphes": [
+    "Deux découvertes du Show HN de lundi : [Vespin](#t1), pour piloter des agents, et [Motionscript](#t2), pour décrire des vidéos explicatives. Côté .NET, on signale aussi [RazorConsole](#t3), une bibliothèque plus ancienne (octobre 2025) pour construire des interfaces terminal en Razor."
+   ],
+   "sujets": [
+    "t1",
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "section": "distribution",
+   "paragraphes": [
+    "[Fnac Darty](#d1) confirme une fuite de données de clients Darty (identité, e-mail, adresse) par une faille applicative. Aucune enseigne que tu suis n'est touchée aujourd'hui."
+   ],
+   "sujets": [
+    "d1"
+   ]
+  }
+ ],
+ "sujets": [
+  {
+   "id": "i1",
+   "categorie": "ia",
+   "statut": "publie",
+   "titre": "Claude Opus 5.6 et Sonnet 5.6 : réflexion obligatoire, prix inchangés",
+   "date": "2026-12-21",
+   "resume": "Anthropic lance **Opus 5.6** et **Sonnet 5.6**, disponibles dans l'API, sur AWS, Google Cloud et Microsoft Foundry (identifiants `claude-opus-5-6` et `claude-sonnet-5-6`). Les prix ne bougent pas : 4 $ / 20 $ par million de tokens pour Opus, 2 $ / 10 $ pour Sonnet.\n\nChangement de comportement à connaître : la réflexion (*thinking*) est toujours active et une requête qui tente de la désactiver renvoie une erreur. En migrant depuis Sonnet 5.5 sans réflexion, Anthropic conseille de régler l'effort sur *low* et d'augmenter `max_tokens`. Dans Claude Code, Sonnet 5.6 consomme environ 10 % de plus par défaut.\n\nCertaines requêtes (biologie, cryptanalyse, recherche sur le pré-entraînement) sont redirigées vers un modèle précédent. Les limites d'usage des offres payantes éligibles sont doublées jusqu'au 3 janvier.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Si tes outils ou tes appels d'API passent par Claude, la réflexion obligatoire peut casser un appel qui la désactivait."
+   },
+   "meta": "Anthropic · 2026-12-21 · te concerne : oui",
+   "sources": [
+    {
+     "texte": "Source : Anthropic, 21 décembre 2026",
+     "url": "https://www.anthropic.com/news/claude-opus-5-6"
+    }
+   ],
+   "details": {
+    "Prix Opus 5.6": "4 $ entrée, 20 $ sortie (par million de tokens)",
+    "Prix Sonnet 5.6": "2 $ entrée, 10 $ sortie",
+    "À migrer": "réflexion toujours active ; effort low et max_tokens plus haut depuis Sonnet 5.5 sans réflexion"
+   },
+   "choix": "Annonce de modèle la plus fraîche du jour, par l'éditeur lui-même, avec un changement d'API qui peut casser du code existant ; tu suis Claude de près.",
+   "verification_non_requise": "annonce d'Anthropic sur ses propres produits",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i2",
+   "categorie": "ia",
+   "statut": "publie",
+   "titre": "Copilot Fusion : GitHub orchestre plusieurs modèles par tour",
+   "date": "2026-12-20",
+   "resume": "D'après InfoQ, **Copilot Fusion** choisit à chaque tour un « plan » : un schéma de workflow, un modèle et un niveau de raisonnement pour chaque rôle. Trois schémas : *Single*, *Cascade* (un modèle économique, un juge, puis un modèle plus fort si la note est inférieure à 3) et *Critique* (rédaction, jusqu'à trois critiques, révision). Trois niveaux : Standard, High, Max.\n\nLe modèle racine garde la conversation pour ne pas casser le cache de prompt. Selon Artificial Analysis, cité par l'article, Fusion Max coûterait 67 % de moins par tâche que Claude Code avec Opus 5.5 Max ; ce chiffre n'est pas confirmé de façon indépendante. Retours mitigés : consommation de crédits plus élevée, choix de modèles inégaux. Pas de date de sortie précisée.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Si tu utilises Copilot dans Visual Studio ou VS Code, l'orchestration automatique de modèles peut changer ta facture et tes résultats."
+   },
+   "meta": "InfoQ · 2026-12-20 · te concerne : peut-être",
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 20 décembre 2026",
+     "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/"
+    }
+   ],
+   "tags": [
+    "agents"
+   ],
+   "choix": "Actualité d'agents de code de la semaine, dans la fenêtre IA ; pas de page officielle GitHub trouvée, donc résumé limité à ce que rapporte InfoQ.",
+   "verification_non_requise": "aucune affirmation à risque : fonctionnement d'un produit rapporté par une source de référence",
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i3",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Nouveautés IA de .NET 11 : Microsoft.Extensions.AI 11.1 et SDK MCP",
+   "date": "2026-12-17",
+   "meta": "Blog .NET · 2026-12-17 · te concerne : oui",
+   "sources": [
+    {
+     "texte": "Source : Blog .NET, 17 décembre 2026",
+     "url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/"
+    }
+   ],
+   "choix": "Déjà publié le 18 décembre ; seule une grosse nouveauté justifierait de le reprendre.",
+   "historique": [
+    {
+     "date": "2026-12-22T06:45:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ],
+   "motif": "deja-publie",
+   "tags": []
+  },
+  {
+   "id": "i4",
+   "categorie": "ia",
+   "statut": "publie",
+   "titre": "CodeRabbit : Opus 5.6 trouve 73 % des défauts à effort minimal",
+   "date": "2026-12-21",
+   "resume": "CodeRabbit publie un benchmark de revue de code pour Opus 5.6 et Sonnet 5.6, sur un jeu d'évaluation revu (*pull requests* (PR) plus grandes et plus réalistes, quatre niveaux d'effort) : les résultats ne se comparent pas aux précédents.\n\nÀ effort *low*, Opus 5.6 trouve 73,0 % des problèmes connus ; Opus 5.5 en trouvait 64,5 % à *xhigh*. Entre *low* et *xhigh*, l'écart n'est que d'environ 1,3 point. Sur les bugs critiques : 82,5 % contre 57,8 %.\n\nContrepartie : plus de commentaires par PR (20,3 contre 12,3) et une précision plus faible (38,5 % contre 54,7 %). Lacunes restantes : contexte du dépôt entier, intégration continue (CI), gestion des erreurs. Ce sont des chiffres d'éditeur, qui vend un produit concurrent de la revue native.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Si tu fais relire tes PR par une IA, le bon niveau d'effort change le coût et le bruit des commentaires."
+   },
+   "meta": "CodeRabbit · 2026-12-21 · te concerne : peut-être",
+   "sources": [
+    {
+     "texte": "Source : CodeRabbit, 21 décembre 2026",
+     "url": "https://www.coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review"
+    }
+   ],
+   "tags": [
+    "agents"
+   ],
+   "choix": "Découverte : source jamais vue dans ta veille et angle revue de code assistée ; chiffres d'éditeur signalés comme tels.",
+   "verification_non_requise": "résultats de mesure annoncés par leur auteur, présentés comme tels",
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "categorie": "dotnet",
+   "statut": "publie",
+   "titre": "Unions C# 15 contre Result : mesures sur .NET 11 (Milan Jovanović)",
+   "date": "2026-11-21",
+   "resume": "Benchmark de quatre types de retour pour un handler de commande, sur .NET 11.0.0 : classe Result, union de records, union générique, union sans boxing. Sans async, les unions gagnent quelques nanosecondes (2 à 3 ns contre 5 à 8 ns) et allouent de 0 à 32 octets contre 48. Derrière un handler async, la différence disparaît. Le billet ne cite ni ErrorOr, ni OneOf, ni FluentResults.",
+   "pourquoi": {
+    "type": "projet",
+    "texte": "Les unions natives de C# 15 rivalisent avec les types Result ; la performance n'est pas l'argument."
+   },
+   "meta": "Milan Jovanović · 2026-11-21 · te concerne : oui",
+   "sources": [
+    {
+     "texte": "Source : Milan Jovanović, 21 novembre 2026",
+     "url": "https://milanjovanovic.tech/blog/csharp-union-types-performance"
+    }
+   ],
+   "depot": "Reefact/first-class-errors",
+   "choix": "Repris du rapport du 21 décembre : l'article reste dans la fenêtre de 90 jours, jamais publié, et recoupe directement first-class-errors ; il comble une journée pauvre en .NET (🧊 car paru il y a plus de 30 jours).",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "repris du rapport du 2026-12-21"
+    }
+   ],
+   "hors_fenetre": "Sujet de fond jamais publié, recoupe directement first-class-errors (unions C# 15 contre Result) ; repris d'un rapport précédent faute de .NET frais aujourd'hui."
+  },
+  {
+   "id": "cr1",
+   "categorie": "craftsmanship",
+   "statut": "publie",
+   "titre": "Microsoft mesure ses tests de mutation sur testfx : 77 % de score",
+   "date": "2026-12-21",
+   "resume": "Le dépôt `microsoft/testfx` (le framework de tests de Microsoft) publie chaque mois un rapport de tests de mutation. Celui de décembre donne un score combiné de **77,25 %** sur 46 modules mesurés (sur 50) : 39 193 mutants tués, 8 472 survivants, 3 446 sans couverture et 1 273 en dépassement de délai.\n\nLes scores les plus faibles sont `hang-dump` (35 %), `video-recorder` (57 %) et `extension-msbuild` (57 %). Les modules `platform-core-1` à `-4` échouent à la dernière exécution du 21 décembre, et les passages des 14 et 21 décembre sont partiels (4 modules sur 8).\n\nC'est un exemple concret de mutation testing industrialisé sur un grand dépôt .NET, avec un suivi des points chauds.",
+   "pourquoi": {
+    "type": "projet",
+    "texte": "Un cas réel de suivi mensuel des mutants sur un gros dépôt .NET : une piste de fonctionnalité de rapport pour ton projet kill-mutants."
+   },
+   "meta": "GitHub microsoft/testfx · 2026-12-21 · te concerne : oui",
+   "sources": [
+    {
+     "texte": "Source : GitHub microsoft/testfx, ticket 12876 (données au 21 décembre 2026)",
+     "url": "https://github.com/microsoft/testfx/issues/12876"
+    }
+   ],
+   "depot": "Reefact/kill-mutants",
+   "details": {
+    "Ticket ouvert": "2026-12-10 par un bot, données jusqu'au 2026-12-21",
+    "Score": "77,25 % sur 46 modules"
+   },
+   "choix": "Seul signal récent sur les tests de mutation en .NET, ton thème de projet ; date de la dernière mise à jour du rapport.",
+   "verification_non_requise": "rapport automatique lu à sa source (dépôt de l'auteur)",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "categorie": "architecture",
+   "statut": "publie",
+   "titre": "Architecture Weekly : spécifications, agents et pattern Outbox",
+   "date": "2026-12-21",
+   "resume": "Oskar Dudycz décrit son flux de travail avec des agents de code : brainstorming, spécification façon RFC, plan en petites tâches, boucle d'implémentation avec agents relecteurs. Il critique la métaphore de « l'usine logicielle » et insiste sur l'ingénierie de contexte (supprimer le code mort, supprimer specs et plans après l'implémentation).\n\nIl a arrêté la chaîne quand les tests générés sont devenus illisibles, puis a passé plus d'une journée à les rendre lisibles : scénarios, temps injectable, plantages simulés de façon déterministe.\n\nLa seconde moitié traite du pattern Outbox avec le framework Emmett (Node.js) : l'event store sert d'outbox, avec publication immédiate après le commit et repli en tâche de fond. L'article est sponsorisé par Google ; l'auteur dit garder le contrôle éditorial.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "La réflexion sur l'Outbox se transpose à .NET, et la méthode de travail avec agents est directement applicable."
+   },
+   "meta": "Architecture Weekly · 2026-12-21 · te concerne : oui",
+   "sources": [
+    {
+     "texte": "Source : Architecture Weekly, 21 décembre 2026",
+     "url": "https://www.architecture-weekly.com/p/spec-driven-development-google-antigravity"
+    }
+   ],
+   "choix": "Billet de praticien frais, jamais publié, qui mêle méthode de travail et patron d'architecture ; le sponsoring est signalé.",
+   "verification_non_requise": "billet d'auteur, sans affirmation factuelle à risque",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "categorie": "architecture",
+   "statut": "publie",
+   "titre": "Pinterest sépare son moteur d'abus en trois chemins d'exécution",
+   "date": "2026-12-21",
+   "resume": "InfoQ raconte la reconstruction de Guardian, le système de détection d'abus en temps réel de Pinterest. L'architecture monolithique est séparée en trois chemins : analytique, traitement continu et rejeu historique.\n\nTechnologies : StarRocks, Flink, Iceberg, et ANTLR4 pour traduire le langage maison GSQL V2 vers chaque moteur. Les colonnes indexées passent d'environ 20 000 à 1 000, certaines requêtes de plusieurs secondes à moins d'une seconde, et le rejeu couvre 30 jours.\n\nL'ancienne base asynchrone avait atteint des centaines de téraoctets, hors de toute gouvernance des données.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Un exemple de séparation des charges par chemin d'exécution, utile si tu dois un jour scinder un composant qui fait tout."
+   },
+   "meta": "InfoQ · 2026-12-21 · te concerne : peut-être",
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 21 décembre 2026",
+     "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/"
+    }
+   ],
+   "tags": [
+    "rex"
+   ],
+   "choix": "Retour d'expérience chiffré, publié dans la journée ; un peu éloigné de ta pile, d'où une place basse.",
+   "verification_non_requise": "retour d'expérience rapporté par InfoQ, source de référence",
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "categorie": "outils",
+   "statut": "publie",
+   "titre": "Vespin : un espace de travail pour toi et tes agents de code",
+   "date": "2026-12-21",
+   "resume": "**Vespin** est un espace de travail pour un humain et ses agents. Un agent « chef de cabinet » délègue à des agents persistants (backend, frontend, QA). On y trouve une boîte de réception des demandes d'agents, des tâches, une mémoire de conventions, des automatisations (planification, GitHub, Sentry, webhooks) et un accès par MCP (Model Context Protocol) et par ligne de commande.\n\nIl s'appuie sur tes propres abonnements Claude, Codex, Gemini ou Cursor, sur ta machine ou dans son cloud. Application Mac (macOS 14 ou plus) et web ; iPhone « bientôt ». Projet jeune, licence Apache-2.0, soutenu par Y Combinator selon sa page. Signal : Show HN du 21 décembre.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Pas lié à .NET, mais un exemple de plus d'orchestration d'agents ; à regarder si tu en fais tourner plusieurs."
+   },
+   "meta": "vespin.dev · 2026-12-21 · te concerne : peut-être",
+   "sources": [
+    {
+     "texte": "Source : vespin.dev, Show HN du 21 décembre 2026",
+     "url": "https://vespin.dev/"
+    }
+   ],
+   "tags": [
+    "agents"
+   ],
+   "details": {
+    "Licence": "Apache-2.0",
+    "Maturité": "jeune, pas de statut indiqué",
+    "Plateformes": "macOS 14+, web"
+   },
+   "choix": "Découverte : outil d'orchestration d'agents jamais vu ici, venu de Hacker News ; maturité incertaine, d'où la prudence dans le résumé.",
+   "verification_non_requise": "outil présenté par son propre site",
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "categorie": "outils",
+   "statut": "publie",
+   "titre": "Motionscript : décrire une vidéo explicative au lieu de l'animer",
+   "date": "2026-12-21",
+   "resume": "**Motionscript** est un éditeur et moteur de motion graphics pour vidéos explicatives. On décrit des scènes, des calques et des commandes (« devient ceci en N secondes ») plutôt que des images clés.\n\nComposants : formes, texte, graphiques, diagrammes, LaTeX, code colorisé, vue 3D, éléments d'interface logicielle. Application de bureau gratuite sans compte et éditeur web ; les offres cloud payantes ajoutent la synchronisation et un assistant IA.\n\nLe SDK (TypeScript/React) est sous Apache-2.0, l'éditeur est propriétaire. Bêta publique, Show HN du 21 décembre. L'application de bureau s'utilise sans toucher à JavaScript.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Hors de ta pile, mais pratique pour illustrer une démo ou une formation sans monter une vidéo à la main."
+   },
+   "meta": "motionscript.dev · 2026-12-21 · te concerne : peut-être",
+   "sources": [
+    {
+     "texte": "Source : motionscript.dev, Show HN du 21 décembre 2026",
+     "url": "https://motionscript.dev"
+    }
+   ],
+   "tags": [
+    "pepite"
+   ],
+   "details": {
+    "Licence": "SDK Apache-2.0, éditeur propriétaire",
+    "Maturité": "bêta publique"
+   },
+   "choix": "Découverte : pépite originale hors de ton périmètre ; le SDK est en JavaScript, thème que tu notes mal, mais l'application s'utilise sans.",
+   "verification_non_requise": "outil présenté par son propre site",
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "categorie": "outils",
+   "statut": "publie",
+   "titre": "RazorConsole : interfaces terminal (TUI) en Razor et Spectre.Console",
+   "date": "2026-12-18",
+   "resume": "Bibliothèque .NET pour construire des applications terminal avec des templates Razor et Spectre.Console. 1 744 étoiles, licence MIT, créée en octobre 2025, dernier push le 18 décembre. Un agent de code C# (MandoCode) l'utilise déjà.\nPas une nouveauté de la semaine : le signal vient d'un récapitulatif, pas d'une annonce récente.",
+   "pourquoi": {
+    "type": "utile",
+    "texte": "Pratique pour des CLI .NET interactives."
+   },
+   "meta": "GitHub · 2026-12-18 · te concerne : oui",
+   "sources": [
+    {
+     "texte": "Source : GitHub RazorConsole/RazorConsole, 2026-12-18",
+     "url": "https://github.com/RazorConsole/RazorConsole"
+    }
+   ],
+   "details": {
+    "Licence": "MIT",
+    "Étoiles": "1744",
+    "Création": "2025-10-02"
+   },
+   "tags": [
+    "agents"
+   ],
+   "choix": "Repris du rapport du 21 décembre : seul outil réellement .NET du jour, jamais publié, dans la fenêtre de fond.",
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache",
+     "note": "repris du rapport du 2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "categorie": "distribution",
+   "statut": "publie",
+   "titre": "Fnac Darty : des données de clients Darty extraites par une faille",
+   "date": "2026-12-21",
+   "resume": "Fnac Darty confirme qu'un attaquant a exploité une faille applicative pour extraire des données d'une base hébergée sur un serveur du groupe. Sont concernés les noms, prénoms, adresses e-mail et adresses postales ; ni coordonnées bancaires ni mots de passe, selon l'entreprise.\n\nL'incident est déclaré maîtrisé : serveurs isolés et sécurisés, surveillance renforcée, déclaration à la CNIL. Le courrier aux clients concernés date du 21 décembre et vise des clients Darty ; rien ne confirme que ceux de la Fnac soient touchés.\n\nNe sont pas précisés : la date de l'intrusion, la faille exploitée et le nombre de personnes. Un incident distinct chez un prestataire de Darty Cuisine est signalé, mais Darty ne l'a pas confirmé.",
+   "pourquoi": {
+    "type": "compte",
+    "texte": "Pas une enseigne que tu suis, mais le même scénario qu'ailleurs : une faille applicative suffit à vider une base clients."
+   },
+   "meta": "Le Monde Informatique · 2026-12-21 · te concerne : non",
+   "sources": [
+    {
+     "texte": "Source : Le Monde Informatique, 21 décembre 2026",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
+    }
+   ],
+   "choix": "Seul incident de distribution frais et confirmé par l'entreprise ; hors de tes enseignes suivies, d'où une seule place.",
+   "verification_non_requise": "incident confirmé par l'entreprise et rapporté par une source de référence (Le Monde Informatique), sans chiffre central",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "publie",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i5",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Opus 5.6 et Sonnet 5.6 dans Claude Code : 2.1.354 requis",
+   "choix": "Couvert par le sujet i1 ; seule une source tierce donne le numéro de version.",
+   "motif": "doublon",
+   "sources": [
+    {
+     "texte": "Source : harness-engineering.fr, 21 décembre 2026",
+     "url": "https://harness-engineering.fr/en/blog/claude-code-opus-5-6-sonnet-5-6/"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i6",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Opus 5.6 et Sonnet 5.6 dans GitHub Copilot",
+   "choix": "Page de détail en 404 : on n'a que le titre du changelog ; le sujet i1 couvre les modèles.",
+   "motif": "trop-mineur",
+   "sources": [
+    {
+     "texte": "Source : GitHub Changelog, 21 décembre 2026",
+     "url": "https://github.blog/changelog/?label=copilot"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "i7",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "Identité et autorisation des agents (QCon AI NY, OpenAI)",
+   "choix": "Bon sujet de fond, mais déjà trois sujets IA publiés plus frais ; il reste à lire pour la sécurité des agents.",
+   "sources": [
+    {
+     "texte": "Source : InfoQ, 18 décembre 2026",
+     "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/"
+    }
+   ],
+   "date": "2026-12-18",
+   "resume": "Selon InfoQ, l'authentification est le problème facile et l'autorisation le difficile. Deux schémas échouent : le compte de service partagé, et l'agent qui reçoit les accès de l'ingénieur.\n\nIl faut des droits limités dans le temps qui ne peuvent que se restreindre en cascade, avec une révocation vérifiée auprès du droit parent. Les secrets restent hors du contexte du modèle, gérés par un superviseur extérieur au bac à sable, et les humains gardent les actions de fusion et de publication.",
+   "pourquoi": {
+    "type": "surveiller",
+    "texte": "Utile dès que tu branches des agents ou des serveurs MCP sur des systèmes réels."
+   },
+   "meta": "InfoQ · 2026-12-18 · te concerne : peut-être",
+   "tags": [
+    "agents"
+   ],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "titre": "Stryker.NET 5.2.0 : correctifs et moins de faux timeouts",
+   "choix": "Version du 29 novembre, déjà vieille de 23 jours pour une actualité ; notes lues dans un résumé non recoupé, donc candidat.",
+   "sources": [
+    {
+     "texte": "Source : NuGet dotnet-stryker, 29 novembre 2026",
+     "url": "https://www.nuget.org/packages/dotnet-stryker/"
+    }
+   ],
+   "date": "2026-11-29",
+   "resume": "Stryker.NET 5.2.0 corrige `SolutionDir`, une condition de course sur le logger et le code de retour de la ligne de commande en cas d'erreur de compilation (désormais 1). Le mutateur LINQ ne mute plus que les expressions d'invocation et l'interpolation de chaînes est mieux mutée.\n\nElle réduit les faux timeouts avec le runner Microsoft Testing Platform en multithread. Les notes viennent d'un résumé de la page GitHub, que l'on n'a pas pu recouper avec la page elle-même.",
+   "pourquoi": {
+    "type": "projet",
+    "texte": "Stryker.NET est le concurrent à suivre pour ton projet kill-mutants."
+   },
+   "meta": "NuGet · 2026-11-29 · te concerne : oui",
+   "depot": "Reefact/kill-mutants",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "candidat",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "CameraView v9 (CommunityToolkit.Maui.Camera 9.0.0)",
+   "choix": "MAUI uniquement, loin de ta pile.",
+   "motif": "hors-perimetre",
+   "sources": [
+    {
+     "texte": "Source : Blog .NET, 21 décembre 2026",
+     "url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/"
+    }
+   ],
+   "date": "2026-12-21",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "Aspire 17.0.2 : image stable du tableau de bord",
+   "choix": "Version de patch sans impact pour tes projets.",
+   "motif": "trop-mineur",
+   "sources": [
+    {
+     "texte": "Source : GitHub microsoft/aspire, 16 décembre 2026",
+     "url": "https://github.com/microsoft/aspire/releases"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "IDecisionClient dans Microsoft.Extensions.AI 11.1.0",
+   "choix": "Déjà publié dans un rapport précédent ; repris dans le sujet i3.",
+   "motif": "deja-publie",
+   "sources": [
+    {
+     "texte": "Source : Blog .NET, 15 décembre 2026",
+     "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "AwesomeAssertions 9.6.0 et licence de FluentAssertions",
+   "choix": "Dernière version du 20 août, aucune nouveauté depuis ; la question de licence est connue.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : NuGet AwesomeAssertions",
+     "url": "https://www.nuget.org/packages/AwesomeAssertions"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "cr2",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Tests de mutation sur du code d'agents (varoa.net)",
+   "choix": "Déjà publié le 17 décembre.",
+   "motif": "deja-publie",
+   "sources": [
+    {
+     "texte": "Source : varoa.net, 7 décembre 2026",
+     "url": "https://varoa.net/2026/12/07/are-your-tests-slop.html"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "68 paquets npm malveillants publiés le 21 décembre",
+   "choix": "Seule source : un agrégateur, pas de comportement décrit, et l'écosystème npm est loin de ta pile.",
+   "motif": "non-verifiable",
+   "sources": [
+    {
+     "texte": "Source : Fencer Intel, 21 décembre 2026",
+     "url": "https://intel.fencer.dev/malware/i/npm-malware-2026-12-21"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "Redis : comptes GitHub compromis, secrets de CI exposés",
+   "choix": "Déjà publié dans un rapport précédent.",
+   "motif": "deja-publie",
+   "sources": [
+    {
+     "texte": "Source : Aikido, 16 décembre 2026",
+     "url": "https://www.aikido.dev/blog/redis-github-accounts-compromised"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "IIS : CVE-2026-105519 et NemesIIS exploités",
+   "choix": "Déjà publié et suivi (alerte CERT-FR ALE-020).",
+   "motif": "deja-publie",
+   "sources": [
+    {
+     "texte": "Source : MSRC, 10 décembre 2026",
+     "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "GitLab : CVE-2026-151084 (ExifTool)",
+   "choix": "Déjà publié (correctif du 15 décembre).",
+   "motif": "deja-publie",
+   "sources": [
+    {
+     "texte": "Source : The Hacker News, 16 décembre 2026",
+     "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "TeamCity : CVE-2026-136858 (usurpation d'agent de build)",
+   "choix": "Déjà publié dans un rapport précédent.",
+   "motif": "deja-publie",
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "NuGet.org : publication par étapes (staged publishing)",
+   "choix": "Annoncé le 7 décembre, source secondaire seulement (Socket), page de Microsoft non lue.",
+   "motif": "hors-fenetre",
+   "sources": [
+    {
+     "texte": "Source : Socket, 7 décembre 2026",
+     "url": "https://socket.dev/blog/nuget-staged-publishing"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "Ikea : fuite chez le prestataire Yotpo",
+   "choix": "Déjà publié.",
+   "motif": "deja-publie",
+   "sources": [
+    {
+     "texte": "Source : thesiteoueb.net",
+     "url": "https://www.thesiteoueb.net/actualite/article-9883-piratages-chez-fnac-darty-et-ikea-la-serie-noire-continue-dans-la-grande-distribution-vos-infos-sont-elles-exposees.html"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "Intermarché : captures de supervision de froid publiées par des pirates",
+   "choix": "Article de ZATAZ mis à jour le 7 décembre, date de première parution illisible.",
+   "motif": "hors-fenetre",
+   "sources": [
+    {
+     "texte": "Source : ZATAZ",
+     "url": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Verraes : atelier « Innovation for an Uncertain Future »",
+   "choix": "Atelier pour dirigeants, sans contenu DDD technique.",
+   "motif": "hors-perimetre",
+   "sources": [
+    {
+     "texte": "Source : verraes.net, 18 décembre 2026",
+     "url": "https://verraes.net/feed.atom"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "AI Engineer Europe 2027 : CFP au 31 décembre",
+   "choix": "J-14 déjà publié le 17 décembre ; le prochain rappel (J-7) tombe le 24 décembre.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : site de la conférence",
+     "url": "https://ai.engineer/europe/2027"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "Devoxx France 2027 : CFP au 10 janvier",
+   "choix": "Rien de neuf depuis le rappel J-30.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : site de la conférence",
+     "url": "https://www.devoxx.fr/en/speak"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "NDC Oslo 2027 : CFP au 17 janvier",
+   "choix": "Rien de neuf depuis le rappel J-30 ; confirmé 23h59 CET.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : site de la conférence",
+     "url": "https://ndcoslo.com/call-for-papers"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "DDD Europe 2027 : CFP au 16 janvier",
+   "choix": "Rien de neuf ; le CFP des ateliers est clos, le tarif très précoce à 900 € n'est pas confirmé sur le site.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : site de la conférence",
+     "url": "https://2027.dddeurope.com/cfp/"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "DWX, Infinite AI et dxday 2027 : CFP au 10 janvier",
+   "choix": "Rien de neuf depuis le rappel J-30 ; sites officiels de Infinite AI et dxday non lus.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : site de la conférence",
+     "url": "https://sessionize.com/dwx-2027/"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "BC TechDays 2027 (Anvers) : 15-18 juin, CFP au 5 avril",
+   "choix": "Pas de déclencheur nouveau et hors de ton périmètre direct.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : site de la conférence",
+     "url": "https://sessionize.com/bctechdays2027"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "Devoxx Pologne 2027 : 16-18 juin, CFP fin février",
+   "choix": "CFP sans date précise ; rien d'actionnable avant février.",
+   "motif": "rien-de-neuf",
+   "sources": [
+    {
+     "texte": "Source : site de la conférence",
+     "url": "https://devoxx.pl/"
+    }
+   ],
+   "tags": [],
+   "historique": [
+    {
+     "date": "2026-12-22T06:40:00+01:00",
+     "statut": "ecarte",
+     "par": "tache"
+    }
+   ]
+  }
+ ],
+ "pied": [
+  "**Sources :** Anthropic, InfoQ, CodeRabbit, blog .NET, GitHub, Architecture Weekly, Le Monde Informatique, vespin.dev, motionscript.dev, NuGet, sites officiels des conférences.",
+  "**Hypothèses :** voir le journal ; plusieurs flux non relus directement aujourd'hui.",
+  "Généré le 22 décembre 2026 à 06:45 (Paris)."
+ ]
+}
