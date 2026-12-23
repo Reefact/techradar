@@ -109,6 +109,11 @@
    "date": "2026-12-22",
    "path": "reports/2026/20261222.html",
    "publies": 11
+  },
+  {
+   "date": "2026-12-23",
+   "path": "reports/2026/20261223.html",
+   "publies": 14
   }
  ],
  "projets": {
@@ -448,6 +453,11 @@
    "date": "2026-12-22",
    "titre": "RazorConsole : interfaces terminal (TUI) en Razor et Spectre.Console",
    "url": "https://github.com/RazorConsole/RazorConsole"
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Scalar 1.88 et 1.89 : liens de réponse OpenAPI, menu IA, bouton MCP",
+   "url": "https://scalar.com/resources/changelog/api-reference"
   }
  ],
  "conferences": [
@@ -15925,6 +15935,832 @@
    "statut": "ecarte",
    "titre": "Devoxx Pologne 2027 : 16-18 juin, CFP fin février",
    "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s1",
+   "categorie": "securite",
+   "statut": "publie",
+   "titre": "LeaderboardCoup : 9 000 faux « skills » d'agents volent des identifiants"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n1",
+   "categorie": "dotnet",
+   "statut": "publie",
+   "titre": "Aspire 17 : exécuter les conteneurs sans Docker Desktop (Podman, WSLc)"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n21",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "FluentAssertions 8.12 : un skill d'agent IA livré dans le package NuGet",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i21",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Copilot cloud : explorateur de fichiers, terminal, ports et Tailscale",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i2",
+   "categorie": "ia",
+   "statut": "publie",
+   "titre": "Claude Code : Agent Proxy auto-hébergé et fin du mode auto le 16 février"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i3",
+   "categorie": "ia",
+   "statut": "publie",
+   "titre": "OpenRouter vérifie le « zéro rétention » avec des prompts-pièges"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t21",
+   "categorie": "outils",
+   "statut": "ecarte",
+   "titre": "Passenger : IDE .NET gratuit, débogage à rebours, piloté par MCP",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t22",
+   "categorie": "outils",
+   "statut": "ecarte",
+   "titre": "go-linux : un noyau Linux dans un processus Go, sans Docker",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr21",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Tests as data : le contrat de test pour encadrer les agents IA",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr2",
+   "categorie": "craftsmanship",
+   "statut": "publie",
+   "titre": "Anthropic : revue de code pilotée par les résultats, reverts ÷ 3"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p21",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Vertical slices ou couches pour agents IA : benchmark sur 5 tâches",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p22",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Le jargon du DDD (« Bounded », « Aggregate ») jugé selon ses règles",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p23",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Dudycz : pourquoi pas de Dynamic Consistency Boundaries dans Emmett",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c21",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "MiXiT 2027 (Lyon) : CFP ouvert jusqu'au 23 janvier",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "d21",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "E.Leclerc : accès non autorisé à une base de la carte de fidélité",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s21",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "pymilvus 3.0.6 piégé sur PyPI : vol de secrets dès l'import"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s22",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "Dicker Data : tenants Microsoft CSP piratés via des Temporar"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s23",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "CI de dépôts open source piégée par des PR non fusionnées"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s24",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "Ivanti suspend tout son cloud ITSM après une attaque"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n22",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "titre": "Visual Studio 18.13 : Copilot Chat par défaut, 18.13.2 le 16 décembre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i22",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "DeepMind : un agent surveille 30 millions d'appels d'outils de code"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i23",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "GPT-6.3 Astra dans Codex : mode Persistent et limites triplées"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i24",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "JetBrains Kite : un agent Slack pour Junie, Claude Code ou Codex"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t23",
+   "categorie": "outils",
+   "statut": "candidat",
+   "titre": "Kiri : un runtime de conteneurs en Rust face à Docker Desktop"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t24",
+   "categorie": "outils",
+   "statut": "candidat",
+   "titre": "Sprites 2 : des bacs à sable Linux persistants pour agents"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t25",
+   "categorie": "outils",
+   "statut": "candidat",
+   "titre": "OpenSpans : un routeur de traces d'agents vers Langfuse ou Datadog"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t26",
+   "categorie": "outils",
+   "statut": "candidat",
+   "titre": "Dagu : un moteur de workflows YAML en un binaire, avec serveur MCP"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p24",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Agoda : un monolithe modulaire, revue de PR en baisse de 64 %",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p25",
+   "categorie": "architecture",
+   "statut": "candidat",
+   "titre": "API : 25 changements cassants sans changement de version en 8 jours"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p26",
+   "categorie": "architecture",
+   "statut": "candidat",
+   "titre": "Découvrir un système legacy avec des agents IA : le cas Apache OFBiz"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p27",
+   "categorie": "architecture",
+   "statut": "candidat",
+   "titre": "EventStorming et LLM : Dudycz extrait un board Miro sans hasard"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c22",
+   "categorie": "conferences",
+   "statut": "candidat",
+   "titre": "Techorama 2027 (Anvers) : CFP jusqu'au 29 janvier"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i25",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "Identité et autorisation des agents (QCon AI NY, OpenAI)"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n23",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "titre": "Stryker.NET 5.2.0 : correctifs et moins de faux timeouts",
+   "depot": "Reefact/kill-mutants"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n24",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "Mises à jour de sécurité .NET de décembre : 10.0.16 et 11.0.1, 26 CVE",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n25",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "Entra ID dans Aspire 17 : sans secret ni URI de redirection codée",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n26",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "CameraView v9 (CommunityToolkit.Maui.Camera 9.0.0)",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n27",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "The Workaround That Outlived the Problem (blog Visual Studio)",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n28",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "Rider 2026.3 (.NET 11, C# 15, JetBrains Air)",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n29",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "AwesomeAssertions 9.6.0 (20 août)",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n30",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "Shouldly 5.0.0-preview.2",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n31",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "Binding des enums : JsonStringEnumMemberName ignoré (query, route, head…",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n32",
+   "categorie": "dotnet",
+   "statut": "ecarte",
+   "titre": "Veille des projets : Bogus, AutoFixture, ErrorOr, Slugify, OpenAPI",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s25",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "13 paquets NuGet piégés (faux tests techniques .NET)",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s26",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "37 paquets npm malveillants (confusion de dépendances, 21-22 décembre)",
+   "motif": "non-verifiable"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s27",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "Campagne « Al Hulud » ciblant les configurations d'agents IA",
+   "motif": "non-verifiable"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s28",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "IIS CVE-2026-105519 et NemesIIS",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s29",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "Redis : comptes GitHub compromis et secrets de CI exposés",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s30",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "Coder : extension VS Code (CVE-2026-69154)",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s31",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "PgBouncer 1.26.2 : version de sécurité",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s32",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "Pannes Cloudflare, GitHub et Microsoft de décembre",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s33",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "Sompo, USPS, Yazio, Coinbase, LastPass, Apple zero-day, ServiceNow KEV",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s34",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "Red Hat Dependency Analytics (CVE-2026-18389)",
+   "motif": "doublon"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "d22",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "ShopperAI lève 9 M$ et signe avec un franchisé Carrefour",
+   "motif": "trop-mineur"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "d23",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "Cdiscount : fuite de données clients (15 décembre)",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "d24",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "Fnac Darty et Ikea : bilan des cyberattaques",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "d25",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "Carrefour sur Muse (Meta), Auchan et Lidl, Mousquetaires et Claude",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr22",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Agents Pattern-Match Your Test Smells (TDD Buddy)",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr23",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Notes d'Agile Testing Days : biais et tests à l'ère des LLM",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr24",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Articles sur le Result pattern et sur Conventional Comments",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr25",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Datadog : migration de production pilotée par les tests",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p28",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Verraes : atelier « Innovation for an Uncertain Future »",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p29",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Podcast InfoQ : System Design in AI Native",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p30",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Pinterest reconstruit sa plateforme anti-abus (InfoQ)",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i26",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Spécification MCP du 28 juillet 2026 (version sans état)",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i27",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "GitHub Copilot en disponibilité générale dans Xcode 27.3",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i28",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Boris Cherny : Claude écrit tout le code de Claude Code",
+   "motif": "trop-mineur"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i29",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "JetBrains AI Assistant : fin de maintenance au 8 janvier 2027",
+   "motif": "non-verifiable"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t27",
+   "categorie": "outils",
+   "statut": "ecarte",
+   "titre": "PolyAct, Shmem, Fennec, Takt, Relay, stablyai/orca, gstack",
+   "motif": "trop-mineur"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t28",
+   "categorie": "outils",
+   "statut": "ecarte",
+   "titre": "Decepticon et Pentest-Swarm-AI (agents de piratage autonomes)",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c23",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "AI Engineer Europe 2027 : CFP au 31 décembre (J-8)",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c24",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "Devoxx France, DWX et NDC Oslo 2027 : CFP au 10 et 17 janvier",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c25",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "DDD Europe 2027 : CFP au 16 janvier",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c26",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "Devoxx Pologne 2027 (16-18 juin) et Microsoft Build 2027 (rumeur)",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c27",
+   "categorie": "conferences",
+   "statut": "ecarte",
+   "titre": "NDC London 2027, BDX I/O, SoCraTes, KCDC",
+   "motif": "rien-de-neuf"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i4",
+   "categorie": "ia",
+   "statut": "publie",
+   "titre": "Codex CLI 0.179 et 0.180 : approbations et sandbox changent"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i5",
+   "categorie": "ia",
+   "statut": "publie",
+   "titre": "Microsoft Agent Framework 1.29 : fin de net8 et net9, A2A en RC"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t1",
+   "categorie": "outils",
+   "statut": "publie",
+   "titre": "Scalar 1.88 et 1.89 : liens de réponse OpenAPI, menu IA, bouton MCP"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr3",
+   "categorie": "craftsmanship",
+   "statut": "publie",
+   "titre": "Mark Seemann : les unités de mesure de F# détournent des Value Objects"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr4",
+   "categorie": "craftsmanship",
+   "statut": "publie",
+   "titre": "Kent Beck : « Human Need: Mastery », un agent qui fait progresser"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr5",
+   "categorie": "craftsmanship",
+   "statut": "publie",
+   "titre": "CodeScene : des agents refactorent 300 000 lignes de C en trois semaines"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p1",
+   "categorie": "architecture",
+   "statut": "publie",
+   "titre": "LinkedIn : « Database Pin » pour migrer d'Oracle à MySQL"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p2",
+   "categorie": "architecture",
+   "statut": "publie",
+   "titre": "Dudycz : PgBouncer, modes de pooling et verrous de session"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p3",
+   "categorie": "architecture",
+   "statut": "publie",
+   "titre": "Laycock : pourquoi les bons développeurs se méfient des agents"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s35",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "IIS2Bleed (HTTP.sys) : lecture de web.config et de la machineKey, au KEV"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s36",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "ASP.NET Core Identity : déni de service sur les passkeys (CVE-2026-13658"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s37",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "Vite CVE-2026-140097 exploitée : un implant vise les outils d'IA de dev"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s38",
+   "categorie": "securite",
+   "statut": "candidat",
+   "titre": "Nx Console : GitHub publie son rapport final, 4 300 dépôts copiés"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n33",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "titre": "EF Core 11 : ce qui vaut la mise à niveau, et les pièges"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "n34",
+   "categorie": "dotnet",
+   "statut": "candidat",
+   "titre": ".NET 11 : FullJoin, unions dans System.Text.Json, validation asynchrone"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i30",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "MCP : failles OAuth des SDK et exécution de code dans Inspector"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i31",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "Copilot code review : facturation à l'organisation dès le 30 décembre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i32",
+   "categorie": "ia",
+   "statut": "candidat",
+   "titre": "Willison : auditer une bibliothèque de sécurité avec Codex (safehttpx)"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t29",
+   "categorie": "outils",
+   "statut": "candidat",
+   "titre": "LinqContraband : un analyseur Roslyn pour les anti-patterns EF Core"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t30",
+   "categorie": "outils",
+   "statut": "candidat",
+   "titre": "Roslynator 5.1.0 : package de test xunit.v3, faux positifs corrigés"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr26",
+   "categorie": "craftsmanship",
+   "statut": "candidat",
+   "titre": "Property-based et table-driven : deux bugs que les tests manuels ratent"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr27",
+   "categorie": "craftsmanship",
+   "statut": "candidat",
+   "titre": "OpenAI à QCon SF : tests en couches, revue des tests lents"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr28",
+   "categorie": "craftsmanship",
+   "statut": "candidat",
+   "titre": "Fowler : du code « sale » coûte 31 % de tokens en plus aux agents"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "c28",
+   "categorie": "conferences",
+   "statut": "candidat",
+   "titre": "Techorama 2027 (Anvers) : CFP jusqu'au 29 janvier"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "s39",
+   "categorie": "securite",
+   "statut": "ecarte",
+   "titre": "HashiCorp : comptes bots piratés, clés de signature visées",
+   "motif": "non-verifiable"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i33",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Claude Code 2.1.352 : règles MCP par paramètre et /code-review --stack",
+   "motif": "doublon"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i34",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Cursor : agents cloud partagés par l'équipe dans Slack et Teams",
+   "motif": "doublon"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "i35",
+   "categorie": "ia",
+   "statut": "ecarte",
+   "titre": "Benchmarks de revue de code IA (CodeReviewBench)",
+   "motif": "trop-mineur"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "t31",
+   "categorie": "outils",
+   "statut": "ecarte",
+   "titre": "Aspire 17, IDecisionClient, vLLM, PAL C# : déjà publiés",
+   "motif": "deja-publie"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr29",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Kent Beck : Trust Is the Binding Constraint",
+   "motif": "trop-mineur"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "cr30",
+   "categorie": "craftsmanship",
+   "statut": "ecarte",
+   "titre": "Nikado : outil visuel pour la méthode Mikado",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p31",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Cloudflare : Git pour agents, 40 millions de dépôts",
+   "motif": "hors-perimetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "p32",
+   "categorie": "architecture",
+   "statut": "ecarte",
+   "titre": "Technology Radar 34, dette liée à l'IA, architecture évolutive",
+   "motif": "hors-fenetre"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "d26",
+   "categorie": "distribution",
+   "statut": "ecarte",
+   "titre": "Carrefour et OpenAI, Carrefour sur Muse, Casino et Epiximi",
+   "motif": "hors-fenetre"
   }
  ],
  "urls": {
@@ -16085,6 +16921,12 @@
    "id": "s4",
    "statut": "publie"
   },
+  "https://actu.orange.fr/economie/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises-CNT000002ui5vo.html": {
+   "date": "2026-12-23",
+   "id": "d21",
+   "statut": "ecarte",
+   "motif": "deja-publie"
+  },
   "https://actu.orange.fr/france/e-leclerc-victime-d-une-cyberattaque-les-donnees-de-millions-de-clients-potentiellement-exposees-l-express-via-6medias-CNT000002ui5cK.html": {
    "date": "2026-12-21",
    "id": "d1",
@@ -16121,6 +16963,11 @@
    "id": "cr9",
    "statut": "ecarte",
    "motif": "trop-mineur"
+  },
+  "https://adversa.ai/blog/top-mcp-security-resources-december-2026/": {
+   "date": "2026-12-23",
+   "id": "i30",
+   "statut": "candidat"
   },
   "https://adversa.ai/blog/top-mcp-security-resources-november-2026/": {
    "date": "2026-11-30",
@@ -16293,6 +17140,12 @@
    "id": "cr7",
    "statut": "candidat"
   },
+  "https://arxiv.org/abs/2611.26942": {
+   "date": "2026-12-23",
+   "id": "i35",
+   "statut": "ecarte",
+   "motif": "trop-mineur"
+  },
   "https://arxiv.org/html/2603.15911v1": {
    "date": "2026-12-08",
    "id": "cr27",
@@ -16327,6 +17180,11 @@
    "id": "n2",
    "statut": "candidat"
   },
+  "https://aviatrix.ai/threat-research-center/attackers-run-malicious-code-gemini-cli-unmerged-pull-requests-2026/": {
+   "date": "2026-12-23",
+   "id": "s23",
+   "statut": "candidat"
+  },
   "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/": {
    "date": "2026-12-03",
    "id": "i1",
@@ -16354,6 +17212,11 @@
    "id": "i13",
    "statut": "ecarte",
    "motif": "non-verifiable"
+  },
+  "https://beinsure.com/news/openai-updates-codex-with-gpt-6-3-astra/": {
+   "date": "2026-12-23",
+   "id": "i23",
+   "statut": "candidat"
   },
   "https://blog.cloudflare.com/project-quantum-leap/": {
    "date": "2026-12-04",
@@ -16388,6 +17251,11 @@
    "id": "i15",
    "statut": "ecarte",
    "motif": "deja-publie"
+  },
+  "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/": {
+   "date": "2026-12-23",
+   "id": "i31",
+   "statut": "candidat"
   },
   "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/": {
    "date": "2026-12-04",
@@ -16570,6 +17438,11 @@
    "id": "n6",
    "statut": "candidat"
   },
+  "https://blog.ostorlab.co/pymilvus-malicious-release-ghsa-3qrm-jmpj-x547.html": {
+   "date": "2026-12-23",
+   "id": "s21",
+   "statut": "candidat"
+  },
   "https://blog.ploeh.dk/2026/10/02/redesign-without-fear/": {
    "date": "2026-11-25",
    "id": "cr6",
@@ -16615,6 +17488,11 @@
    "id": "cr10",
    "statut": "ecarte",
    "motif": "hors-perimetre"
+  },
+  "https://blog.ploeh.dk/2026/12/21/units-of-measure-and-alternatives/": {
+   "date": "2026-12-23",
+   "id": "cr3",
+   "statut": "publie"
   },
   "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/": {
    "date": "2026-11-24",
@@ -16707,6 +17585,11 @@
   "https://chszlab.github.io/AgenticAlgorithmEngineering/": {
    "date": "2026-11-26",
    "id": "t8",
+   "statut": "publie"
+  },
+  "https://claude.com/changelog/also-shipped-december-14-2026": {
+   "date": "2026-12-23",
+   "id": "i2",
    "statut": "publie"
   },
   "https://claude.com/resources/articles/async-tools": {
@@ -16815,6 +17698,12 @@
    "statut": "ecarte",
    "motif": "trop-mineur"
   },
+  "https://codewithmukesh.com/blog/result-pattern-dotnet/": {
+   "date": "2026-12-23",
+   "id": "cr24",
+   "statut": "ecarte",
+   "motif": "rien-de-neuf"
+  },
   "https://coding-is-like-cooking.info/2026/11/how-to-use-test-driven-development-with-ai-agents-without-lowering-code-quality/": {
    "date": "2026-11-25",
    "id": "cr1",
@@ -16887,10 +17776,22 @@
    "statut": "ecarte",
    "motif": "rien-de-neuf"
   },
+  "https://cursor.com/changelog/multiplayer-slack": {
+   "date": "2026-12-23",
+   "id": "i34",
+   "statut": "ecarte",
+   "motif": "doublon"
+  },
   "https://cursor.com/docs/release-notes": {
    "date": "2026-12-02",
    "id": "i4",
    "statut": "candidat"
+  },
+  "https://cve.day/CVE-2026-18389": {
+   "date": "2026-12-23",
+   "id": "s34",
+   "statut": "ecarte",
+   "motif": "doublon"
   },
   "https://cveawg.mitre.org/api/cve/CVE-2026-144233": {
    "date": "2026-12-04",
@@ -17035,6 +17936,12 @@
    "statut": "ecarte",
    "motif": "hors-fenetre"
   },
+  "https://dev.to/libsentra/37-malicious-npm-packages-a-supply-chain-alert-1jpi": {
+   "date": "2026-12-23",
+   "id": "s26",
+   "statut": "ecarte",
+   "motif": "non-verifiable"
+  },
   "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4": {
    "date": "2026-12-14",
    "id": "t6",
@@ -17061,6 +17968,11 @@
   "https://dev.to/marcojak/app-center-analytics-and-diagnostics-end-in-march-2027-heres-where-to-move-20km": {
    "date": "2026-12-03",
    "id": "t6",
+   "statut": "candidat"
+  },
+  "https://dev.to/marketbrief247pixel/25-silent-breaking-api-changes-in-8-days-what-our-daily-openapi-diffs-caught-across-cloudflare": {
+   "date": "2026-12-23",
+   "id": "p25",
    "statut": "candidat"
   },
   "https://dev.to/marketbrief247pixel/25-silent-breaking-api-changes-in-8-days-what-our-daily-openapi-diffs-caught-across-cloudflare-52ke": {
@@ -17138,6 +18050,11 @@
   },
   "https://devblogs.microsoft.com/aspire/aspire-configuration-sources/": {
    "date": "2026-12-04",
+   "id": "n1",
+   "statut": "publie"
+  },
+  "https://devblogs.microsoft.com/aspire/aspire-containers-without-docker/": {
+   "date": "2026-12-23",
    "id": "n1",
    "statut": "publie"
   },
@@ -17339,6 +18256,12 @@
   "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/": {
    "date": "2026-12-04",
    "id": "n5",
+   "statut": "ecarte",
+   "motif": "hors-perimetre"
+  },
+  "https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/": {
+   "date": "2026-12-23",
+   "id": "n27",
    "statut": "ecarte",
    "motif": "hors-perimetre"
   },
@@ -17578,6 +18501,11 @@
    "id": "d2",
    "statut": "ecarte",
    "motif": "trop-mineur"
+  },
+  "https://flaviocopes.com/property-based-table-driven-tests/": {
+   "date": "2026-12-23",
+   "id": "cr26",
+   "statut": "candidat"
   },
   "https://flaviocopes.com/tdd-with-coding-agents/": {
    "date": "2026-12-08",
@@ -17936,6 +18864,17 @@
    "id": "t60",
    "statut": "publie"
   },
+  "https://github.com/Zaneris/passenger/releases": {
+   "date": "2026-12-23",
+   "id": "t21",
+   "statut": "ecarte",
+   "motif": "deja-publie"
+  },
+  "https://github.com/advisories/GHSA-47j5-f64q-w7xc": {
+   "date": "2026-12-23",
+   "id": "s36",
+   "statut": "candidat"
+  },
   "https://github.com/advisories/GHSA-rhfc-r2wr-85hh": {
    "date": "2026-12-21",
    "id": "s1",
@@ -17963,11 +18902,22 @@
    "statut": "ecarte",
    "motif": "trop-mineur"
   },
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.352": {
+   "date": "2026-12-23",
+   "id": "i33",
+   "statut": "ecarte",
+   "motif": "doublon"
+  },
   "https://github.com/archestra-ai/archestra": {
    "date": "2026-12-04",
    "id": "t11",
    "statut": "ecarte",
    "motif": "non-verifiable"
+  },
+  "https://github.com/aspnet/Announcements/issues/539": {
+   "date": "2026-12-23",
+   "id": "s36",
+   "statut": "candidat"
   },
   "https://github.com/atc-net/atc/releases/tag/Atc.Rest.AwesomeAssertions%40v4.0.0": {
    "date": "2026-12-02",
@@ -17979,6 +18929,12 @@
    "date": "2026-11-24",
    "id": "t9",
    "statut": "candidat"
+  },
+  "https://github.com/bchavez/Bogus": {
+   "date": "2026-12-23",
+   "id": "n32",
+   "statut": "ecarte",
+   "motif": "rien-de-neuf"
   },
   "https://github.com/bitsinfra/gnomon": {
    "date": "2026-12-10",
@@ -18022,6 +18978,11 @@
   "https://github.com/crmne/takt": {
    "date": "2026-12-16",
    "id": "t9",
+   "statut": "candidat"
+  },
+  "https://github.com/dagucloud/dagu": {
+   "date": "2026-12-23",
+   "id": "t26",
    "statut": "candidat"
   },
   "https://github.com/datnguyenquy94/news-radar/issues/1284": {
@@ -18103,6 +19064,11 @@
    "id": "n3",
    "statut": "publie"
   },
+  "https://github.com/dotnet/roslynator/releases": {
+   "date": "2026-12-23",
+   "id": "t30",
+   "statut": "candidat"
+  },
   "https://github.com/dotnet/runtime/issues/127203": {
    "date": "2026-12-18",
    "id": "n3",
@@ -18173,6 +19139,11 @@
    "date": "2026-11-30",
    "id": "t2",
    "statut": "publie"
+  },
+  "https://github.com/georgepwall1991/LinqContraband": {
+   "date": "2026-12-23",
+   "id": "t29",
+   "statut": "candidat"
   },
   "https://github.com/getarcaneapp/arcane": {
    "date": "2026-12-03",
@@ -18265,6 +19236,11 @@
    "id": "t2",
    "statut": "publie"
   },
+  "https://github.com/libracoder/kiri": {
+   "date": "2026-12-23",
+   "id": "t23",
+   "statut": "candidat"
+  },
   "https://github.com/m4rri4nne/quality-gate-frame": {
    "date": "2026-12-14",
    "id": "t6",
@@ -18307,6 +19283,11 @@
   "https://github.com/microsoft/TokenEconomizer": {
    "date": "2026-12-18",
    "id": "t2",
+   "statut": "publie"
+  },
+  "https://github.com/microsoft/agent-framework/releases": {
+   "date": "2026-12-23",
+   "id": "i5",
    "statut": "publie"
   },
   "https://github.com/microsoft/agent-host-protocol": {
@@ -18392,6 +19373,11 @@
    "statut": "ecarte",
    "motif": "trop-mineur"
   },
+  "https://github.com/openai/codex/releases/tag/rust-v0.179.0": {
+   "date": "2026-12-23",
+   "id": "i4",
+   "statut": "publie"
+  },
   "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf": {
    "date": "2026-11-25",
    "id": "i8",
@@ -18401,6 +19387,11 @@
   "https://github.com/openqodex/openqodex": {
    "date": "2026-12-21",
    "id": "t5",
+   "statut": "candidat"
+  },
+  "https://github.com/openspans/openspans": {
+   "date": "2026-12-23",
+   "id": "t25",
    "statut": "candidat"
   },
   "https://github.com/perryTS/code": {
@@ -18444,6 +19435,12 @@
    "date": "2026-12-11",
    "id": "t2",
    "statut": "publie"
+  },
+  "https://github.com/ringlochid/polyact-cli": {
+   "date": "2026-12-23",
+   "id": "t27",
+   "statut": "ecarte",
+   "motif": "trop-mineur"
   },
   "https://github.com/roostorg/community/issues/133": {
    "date": "2026-12-14",
@@ -18525,6 +19522,12 @@
    "date": "2026-12-09",
    "id": "t41",
    "statut": "publie"
+  },
+  "https://github.com/trending/python?since=weekly": {
+   "date": "2026-12-23",
+   "id": "t28",
+   "statut": "ecarte",
+   "motif": "hors-perimetre"
   },
   "https://github.com/trending?since=daily": {
    "date": "2026-12-01",
@@ -18646,6 +19649,11 @@
    "date": "2026-12-03",
    "id": "i3",
    "statut": "publie"
+  },
+  "https://htek.dev/articles/visual-studio-weekly-2026-12-21": {
+   "date": "2026-12-23",
+   "id": "n22",
+   "statut": "candidat"
   },
   "https://huggingface.co/Amazon-FMR/Ergo": {
    "date": "2026-12-09",
@@ -19074,6 +20082,16 @@
    "statut": "ecarte",
    "motif": "trop-mineur"
   },
+  "https://martinfowler.com/fragments/2026-12-21.html": {
+   "date": "2026-12-23",
+   "id": "cr28",
+   "statut": "candidat"
+  },
+  "https://martinfowler.com/rachels-ramblings/good-devs-wary.html": {
+   "date": "2026-12-23",
+   "id": "p3",
+   "statut": "publie"
+  },
   "https://matklad.github.io/2026/10/29/pub-calls-pub.html": {
    "date": "2026-12-07",
    "id": "cr12",
@@ -19422,9 +20440,9 @@
    "statut": "candidat"
   },
   "https://newsletter.kentbeck.com/p/human-need-mastery": {
-   "date": "2026-12-21",
-   "id": "cr6",
-   "statut": "candidat"
+   "date": "2026-12-23",
+   "id": "cr4",
+   "statut": "publie"
   },
   "https://newsletter.kentbeck.com/p/human-needs-genie-needs": {
    "date": "2026-12-08",
@@ -19449,6 +20467,12 @@
    "statut": "ecarte",
    "motif": "trop-mineur"
   },
+  "https://newsletter.kentbeck.com/p/trust-is-the-binding-constraint": {
+   "date": "2026-12-23",
+   "id": "cr29",
+   "statut": "ecarte",
+   "motif": "trop-mineur"
+  },
   "https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did": {
    "date": "2026-11-26",
    "id": "cr12",
@@ -19460,6 +20484,12 @@
    "id": "cr26",
    "statut": "ecarte",
    "motif": "non-verifiable"
+  },
+  "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/": {
+   "date": "2026-12-23",
+   "id": "d21",
+   "statut": "ecarte",
+   "motif": "deja-publie"
   },
   "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management": {
    "date": "2026-12-07",
@@ -19535,10 +20565,21 @@
    "id": "s4",
    "statut": "publie"
   },
+  "https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/": {
+   "date": "2026-12-23",
+   "id": "i3",
+   "statut": "publie"
+  },
   "https://opensource.microsoft.com/blog/2026/10/01/from-standards-to-software-microsofts-ongoing-work-on-openapi-and-developer-tooling/": {
    "date": "2026-11-27",
    "id": "p3",
    "statut": "publie"
+  },
+  "https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/": {
+   "date": "2026-12-23",
+   "id": "s39",
+   "statut": "ecarte",
+   "motif": "non-verifiable"
   },
   "https://orlp.net/blog/utf8-dfa/": {
    "date": "2026-12-01",
@@ -19695,6 +20736,11 @@
    "id": "i7",
    "statut": "candidat"
   },
+  "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/": {
+   "date": "2026-12-23",
+   "id": "s1",
+   "statut": "publie"
+  },
   "https://research.meta.ai/blog/muse-ember-1.1": {
    "date": "2026-12-11",
    "id": "i6",
@@ -19729,6 +20775,11 @@
   "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata": {
    "date": "2026-11-27",
    "id": "s1",
+   "statut": "publie"
+  },
+  "https://scalar.com/resources/changelog/api-reference": {
+   "date": "2026-12-23",
+   "id": "t1",
    "statut": "publie"
   },
   "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
@@ -19885,6 +20936,12 @@
    "statut": "ecarte",
    "motif": "hors-fenetre"
   },
+  "https://shattered.io/jetbrains-air-ide-2026-3-ai-assistant-ends-jan-8-dec-11/": {
+   "date": "2026-12-23",
+   "id": "i29",
+   "statut": "ecarte",
+   "motif": "non-verifiable"
+  },
   "https://shiftmag.dev/two-years-later-i-know-what-i-got-wrong-about-typed-domain-errors-and-what-id-keep-12915/": {
    "date": "2026-12-16",
    "id": "cr1",
@@ -19905,6 +20962,11 @@
    "id": "t15",
    "statut": "ecarte",
    "motif": "deja-publie"
+  },
+  "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/": {
+   "date": "2026-12-23",
+   "id": "i32",
+   "statut": "candidat"
   },
   "https://simonwillison.net/2026/Dec/5/datasette-agent/": {
    "date": "2026-12-07",
@@ -19949,6 +21011,12 @@
    "id": "s11",
    "statut": "ecarte",
    "motif": "hors-fenetre"
+  },
+  "https://socradar.io/blog/redis-github-breach-ci-secrets/": {
+   "date": "2026-12-23",
+   "id": "s29",
+   "statut": "ecarte",
+   "motif": "deja-publie"
   },
   "https://spring.io/security": {
    "date": "2026-11-23",
@@ -20099,6 +21167,12 @@
    "statut": "ecarte",
    "motif": "deja-publie"
   },
+  "https://techstartups.com/2026/12/21/israeli-startup-shopperai-raises-9m-signs-carrefour-franchisee-deal-to-bring-ai-agents-to-physical-retail": {
+   "date": "2026-12-23",
+   "id": "d22",
+   "statut": "ecarte",
+   "motif": "trop-mineur"
+  },
   "https://techyorker.com/refactoring-best-practices-a-safe-step-by-step-guide/": {
    "date": "2026-12-21",
    "id": "cr13",
@@ -20110,6 +21184,12 @@
    "id": "i11",
    "statut": "ecarte",
    "motif": "non-verifiable"
+  },
+  "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": {
+   "date": "2026-12-23",
+   "id": "i28",
+   "statut": "ecarte",
+   "motif": "trop-mineur"
   },
   "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": {
    "date": "2026-12-02",
@@ -20251,6 +21331,11 @@
    "id": "i6",
    "statut": "publie"
   },
+  "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html": {
+   "date": "2026-12-23",
+   "id": "i3",
+   "statut": "publie"
+  },
   "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html": {
    "date": "2026-11-30",
    "id": "s7",
@@ -20288,6 +21373,11 @@
   "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
    "date": "2026-12-01",
    "id": "s5",
+   "statut": "candidat"
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
+   "date": "2026-12-23",
+   "id": "s37",
    "statut": "candidat"
   },
   "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": {
@@ -20353,6 +21443,11 @@
    "date": "2026-12-07",
    "id": "s2",
    "statut": "publie"
+  },
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": {
+   "date": "2026-12-23",
+   "id": "s35",
+   "statut": "candidat"
   },
   "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
    "date": "2026-12-07",
@@ -20506,6 +21601,11 @@
    "statut": "ecarte",
    "motif": "rien-de-neuf"
   },
+  "https://thenewstack.io/jetbrains-kite-slack-agent/": {
+   "date": "2026-12-23",
+   "id": "i24",
+   "statut": "candidat"
+  },
   "https://thenewstack.io/meta-muse-glimmer-1-5-local/": {
    "date": "2026-12-21",
    "id": "i4",
@@ -20609,6 +21709,12 @@
    "statut": "ecarte",
    "motif": "hors-perimetre"
   },
+  "https://thinkinglabs.io/notes/2026/11/17/agiletd-mapping-biases-to-testing-in-the-LLM-era-maaike-brinkhof.html": {
+   "date": "2026-12-23",
+   "id": "cr23",
+   "statut": "ecarte",
+   "motif": "hors-perimetre"
+  },
   "https://thinkinglabs.io/notes/2026/11/20/agiletd-context-driven-testing-why-it-matters-more-than-ever-maaike-brinkhof.html": {
    "date": "2026-12-11",
    "id": "cr12",
@@ -20703,6 +21809,12 @@
    "id": "cr10",
    "statut": "publie"
   },
+  "https://understandlegacycode.com/blog/visual-tool-mikado-method": {
+   "date": "2026-12-23",
+   "id": "cr30",
+   "statut": "ecarte",
+   "motif": "hors-fenetre"
+  },
   "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/": {
    "date": "2026-12-16",
    "id": "s10",
@@ -20786,6 +21898,17 @@
    "statut": "ecarte",
    "motif": "doublon"
   },
+  "https://vinish.dev/github-copilot-xcode-generally-available-xcode-27-3": {
+   "date": "2026-12-23",
+   "id": "i27",
+   "statut": "ecarte",
+   "motif": "hors-perimetre"
+  },
+  "https://vinish.dev/github-may-2026-security-incident-root-cause-nx-console": {
+   "date": "2026-12-23",
+   "id": "s38",
+   "statut": "candidat"
+  },
   "https://virtualddd.com/": {
    "date": "2026-12-21",
    "id": "p1",
@@ -20812,6 +21935,12 @@
    "id": "p47",
    "statut": "ecarte",
    "motif": "hors-perimetre"
+  },
+  "https://visafe.net/en/articles/coder-vs-code-extension-cve-2026-69154-cho-phep-workspace-doc-hai-chay-lenh-646gTJfN/": {
+   "date": "2026-12-23",
+   "id": "s30",
+   "statut": "ecarte",
+   "motif": "hors-fenetre"
   },
   "https://visualstudiomagazine.com/articles/2026/12/04/visual-studio-adds-fonts-and-colors-grid-previews-shortcut-editor.aspx": {
    "date": "2026-12-07",
@@ -20996,6 +22125,11 @@
    "id": "p2",
    "statut": "candidat"
   },
+  "https://www.architecture-weekly.com/p/sharing-is-not-always-caring-pgbouncer": {
+   "date": "2026-12-23",
+   "id": "p2",
+   "statut": "publie"
+  },
   "https://www.architecture-weekly.com/p/spec-driven-development-google-antigravity": {
    "date": "2026-12-22",
    "id": "p1",
@@ -21065,6 +22199,12 @@
    "id": "s4",
    "statut": "candidat"
   },
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/": {
+   "date": "2026-12-23",
+   "id": "s33",
+   "statut": "ecarte",
+   "motif": "hors-perimetre"
+  },
   "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
    "date": "2026-12-04",
    "id": "s5",
@@ -21131,6 +22271,11 @@
    "statut": "ecarte",
    "motif": "hors-perimetre"
   },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
+   "date": "2026-12-23",
+   "id": "s22",
+   "statut": "candidat"
+  },
   "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/": {
    "date": "2026-11-26",
    "id": "s15",
@@ -21147,6 +22292,11 @@
    "id": "i8",
    "statut": "ecarte",
    "motif": "doublon"
+  },
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+   "date": "2026-12-23",
+   "id": "s24",
+   "statut": "candidat"
   },
   "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/": {
    "date": "2026-12-07",
@@ -21203,6 +22353,11 @@
    "id": "s8",
    "statut": "ecarte",
    "motif": "hors-perimetre"
+  },
+  "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
+   "date": "2026-12-23",
+   "id": "s1",
+   "statut": "publie"
   },
   "https://www.boursorama.com/bourse/actualites/carrefour-veut-faire-de-ses-hypermarches-un-moteur-de-croissance-d-ici-2030-b9bd14ca93c90af78ee99d3cbd53d5ec": {
    "date": "2026-11-23",
@@ -21352,6 +22507,12 @@
    "id": "d1",
    "statut": "publie"
   },
+  "https://www.clubic.com/actualite-645211-e-leclerc-cyberattaque-carte-fidelite-donnees-clients-exposees.html": {
+   "date": "2026-12-23",
+   "id": "d21",
+   "statut": "ecarte",
+   "motif": "deja-publie"
+  },
   "https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html": {
    "date": "2026-11-30",
    "id": "i10",
@@ -21368,6 +22529,12 @@
    "id": "d1",
    "statut": "publie"
   },
+  "https://www.cnews.fr/france/2026-12-22/ikea-darty-leclerc-journalistes-quel-est-le-bilan-des-toutes-dernieres": {
+   "date": "2026-12-23",
+   "id": "d24",
+   "statut": "ecarte",
+   "motif": "deja-publie"
+  },
   "https://www.coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review": {
    "date": "2026-12-22",
    "id": "i4",
@@ -21379,10 +22546,22 @@
    "statut": "ecarte",
    "motif": "rien-de-neuf"
   },
+  "https://www.console.dev/": {
+   "date": "2026-12-23",
+   "id": "t22",
+   "statut": "ecarte",
+   "motif": "deja-publie"
+  },
   "https://www.cp24.com/news/world/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/": {
    "date": "2026-12-15",
    "id": "d1",
    "statut": "publie"
+  },
+  "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html": {
+   "date": "2026-12-23",
+   "id": "s27",
+   "statut": "ecarte",
+   "motif": "non-verifiable"
   },
   "https://www.cve.org/CVERecord?id=CVE-2026-18389": {
    "date": "2026-12-21",
@@ -21403,6 +22582,11 @@
   "https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/": {
    "date": "2026-12-17",
    "id": "d4",
+   "statut": "candidat"
+  },
+  "https://www.dandoescode.com/blog/ef-core-11-the-features-actually-worth-upgrading-for": {
+   "date": "2026-12-23",
+   "id": "n33",
    "statut": "candidat"
   },
   "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01": {
@@ -21447,6 +22631,11 @@
    "id": "cr10",
    "statut": "ecarte",
    "motif": "non-verifiable"
+  },
+  "https://www.devopschat.co/articles/google-monitored-30-million-ai-coding-agent-actions-heres-what-it-caught": {
+   "date": "2026-12-23",
+   "id": "i22",
+   "statut": "candidat"
   },
   "https://www.devopschat.co/articles/one-engineer-just-rebuilt-code-review-around-his-ai-outages-heres-why-it-matters-for-reviewers": {
    "date": "2026-12-21",
@@ -21691,6 +22880,12 @@
    "statut": "ecarte",
    "motif": "rien-de-neuf"
   },
+  "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet": {
+   "date": "2026-12-23",
+   "id": "s28",
+   "statut": "ecarte",
+   "motif": "deja-publie"
+  },
   "https://www.iamexpat.nl/expat-info/dutch-news/500000-hema-customers-hit-data-leak-what-was-exposed": {
    "date": "2026-12-15",
    "id": "d2",
@@ -21708,6 +22903,11 @@
    "id": "i13",
    "statut": "ecarte",
    "motif": "hors-fenetre"
+  },
+  "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/": {
+   "date": "2026-12-23",
+   "id": "p26",
+   "statut": "candidat"
   },
   "https://www.infoq.com/articles/architecture-as-code-finos-calm/": {
    "date": "2026-12-14",
@@ -21753,10 +22953,16 @@
    "id": "cr3",
    "statut": "publie"
   },
+  "https://www.infoq.com/news/2026/07/datadog-ai-production-migration/": {
+   "date": "2026-12-23",
+   "id": "cr25",
+   "statut": "ecarte",
+   "motif": "hors-fenetre"
+  },
   "https://www.infoq.com/news/2026/09/agentic-refactoring-case-study": {
-   "date": "2026-12-17",
-   "id": "cr14",
-   "statut": "candidat"
+   "date": "2026-12-23",
+   "id": "cr5",
+   "statut": "publie"
   },
   "https://www.infoq.com/news/2026/09/netflix-conductor-4-workflow/": {
    "date": "2026-11-27",
@@ -21885,6 +23091,11 @@
    "id": "cr2",
    "statut": "publie"
   },
+  "https://www.infoq.com/news/2026/11/qcon-sf-openai-lessons/": {
+   "date": "2026-12-23",
+   "id": "cr27",
+   "statut": "candidat"
+  },
   "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/": {
    "date": "2026-11-30",
    "id": "cr2",
@@ -21904,6 +23115,11 @@
    "date": "2026-12-22",
    "id": "i7",
    "statut": "candidat"
+  },
+  "https://www.infoq.com/news/2026/12/ai-code-review/": {
+   "date": "2026-12-23",
+   "id": "cr2",
+   "statut": "publie"
   },
   "https://www.infoq.com/news/2026/12/amazon-ergo/": {
    "date": "2026-12-09",
@@ -21947,6 +23163,12 @@
    "date": "2026-12-15",
    "id": "p1",
    "statut": "publie"
+  },
+  "https://www.infoq.com/news/2026/12/cloudflare-git/": {
+   "date": "2026-12-23",
+   "id": "p31",
+   "statut": "ecarte",
+   "motif": "hors-perimetre"
   },
   "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/": {
    "date": "2026-12-03",
@@ -22010,9 +23232,9 @@
    "motif": "hors-perimetre"
   },
   "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/": {
-   "date": "2026-12-21",
-   "id": "p2",
-   "statut": "candidat"
+   "date": "2026-12-23",
+   "id": "p1",
+   "statut": "publie"
   },
   "https://www.infoq.com/news/2026/12/lyft-fake-payment-provider/": {
    "date": "2026-12-15",
@@ -22085,6 +23307,12 @@
   "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/": {
    "date": "2026-12-04",
    "id": "cr7",
+   "statut": "ecarte",
+   "motif": "hors-perimetre"
+  },
+  "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/": {
+   "date": "2026-12-23",
+   "id": "p29",
    "statut": "ecarte",
    "motif": "hors-perimetre"
   },
@@ -22793,6 +24021,11 @@
    "statut": "ecarte",
    "motif": "trop-mineur"
   },
+  "https://www.ottorinobruni.com/whats-new-dotnet-11-libraries-apis-linq-json-practical-examples/": {
+   "date": "2026-12-23",
+   "id": "n34",
+   "statut": "candidat"
+  },
   "https://www.ouest-france.fr/societe/cyberattaque/decathlon-un-pirate-revendique-une-cyberattaque-et-le-vol-de-donnees-personnelles-de-plus-de-163-000-clients-bee105b8-e749-11f1-bd4e-6f30b8f49e21": {
    "date": "2026-11-26",
    "id": "d8",
@@ -22915,6 +24148,12 @@
   "https://www.rfc-editor.org/rfc/rfc9745.html": {
    "date": "2026-12-08",
    "id": "p12",
+   "statut": "ecarte",
+   "motif": "hors-fenetre"
+  },
+  "https://www.secure.com/news/malicious-nuget-packages-fake-job-tests": {
+   "date": "2026-12-23",
+   "id": "s25",
    "statut": "ecarte",
    "motif": "hors-fenetre"
   },
@@ -23051,9 +24290,20 @@
    "statut": "ecarte",
    "motif": "doublon"
   },
+  "https://www.tddbuddy.com/blog/agents-pattern-match-your-smells/": {
+   "date": "2026-12-23",
+   "id": "cr22",
+   "statut": "ecarte",
+   "motif": "hors-fenetre"
+  },
   "https://www.technology.org/2026/12/01/cursor-renamed-grok-build-spacexsi-agents-window-build-december-7/": {
    "date": "2026-12-18",
    "id": "i6",
+   "statut": "candidat"
+  },
+  "https://www.techorama.be/": {
+   "date": "2026-12-23",
+   "id": "c22",
    "statut": "candidat"
   },
   "https://www.techtarget.com/news/nemesiis-attacks-hit-3000-servers-within-days-of-microsoft-patch/876989/": {
